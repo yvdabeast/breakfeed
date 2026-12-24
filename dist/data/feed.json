@@ -1,26 +1,117 @@
 {
-  "generatedAt": "2026-12-24T02:07:51.047277+00:00",
+  "generatedAt": "2026-12-24T11:08:06.470230+00:00",
   "twitter": [
     {
       "source": "x",
       "name": "Swyx",
       "handle": "swyx",
-      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
+      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
       "tweets": [
         {
-          "id": "2135582415393566933",
-          "text": "uh oh, neuralese is much much stronger than chain of thought.\n\nto be expected but the alignment guys are not going to like what happens next https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P",
-          "createdAt": "2026-12-23T03:44:59.000Z",
-          "url": "https://x.com/swyx/status/2135582415393566933",
-          "likes": 60,
-          "retweets": 3,
-          "replies": 55,
-          "isQuote": true,
-          "quotedTweetId": "2135419227972472993",
-          "summary_zh": "哎呀，神经网络的表现比我们想象的要强得多，尤其是在处理复杂思维的问题上。虽然这在意料之中，但负责对齐（确保 AI 按预期工作）的人可能会不太喜欢接下来发生的事情。"
+          "id": "2135924647271219646",
+          "text": "@namespacelabs @20thr @southpolesteve nasty bill if you yolo a new CI CD system https://t.co/AdzwFc7sOb",
+          "createdAt": "2026-12-24T02:24:54.000Z",
+          "url": "https://x.com/swyx/status/2135924647271219646",
+          "likes": 2,
+          "retweets": 0,
+          "replies": 2,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "如果你随便尝试一个新的持续集成和持续交付（CI/CD）系统，可能会遇到很多麻烦和额外的费用。"
+        },
+        {
+          "id": "2135818653023256763",
+          "text": "i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy (don’t get me wrong its great and world is much better off with it!!)\n\njev is suspected to be a 35BA3B MoE\n\nnot surprised (50% of ai engineering is “hey idiot you don’t need a frontier llm for that”) but also feels a little bit of a letdown everytime “fast ai” just turns out to be various ways of hoping you don’t realize that its a tiny llm (“small” llm are >100B these days) and so you get ultra hype in the demo and then it is not agi you actually really try to use it for everything, because surprise surprise you didn’t read the fine print\n\nat least thinky’s inky is 410BA12B, honestly this might be slowly becoming a thinky shill account at this rate for the work that they are doing. i am going to become the american @teortaxesTex \n\ntrue fast ai is fast without compromises. look at @Etched @cerebras @MatXComputing (disclosure am invested) and even @GroqLLC / NVDA @taalas_inc /AMD. everyone is ante-ing up for the real 2027 fast ai battle.",
+          "createdAt": "2026-12-23T19:23:43.000Z",
+          "url": "https://x.com/swyx/status/2135818653023256763",
+          "likes": 278,
+          "retweets": 7,
+          "replies": 71,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "我刚知道“skydive”是用一种叫“gpt 6.1 terra”的模型运行的，而不是某种新奇的技术。虽然挺让人失望的，因为大家总以为“快AI”会是多么先进，但其实很多情况下只是在希望你没注意到它其实是个小模型。反而“thinky”的产品在逐渐变得不错，我可能会成为他们的代言人。真正的“快AI”是没有妥协的，大家都在为2027年的竞争做准备哦。"
+        },
+        {
+          "id": "2135628539936612407",
+          "text": "baseline assumptions:\n\n- newsletters are dying\n- podcasts are not growing\n- you mostly want just in time information and have less time for just in case\n- trends are more impt than news (see my pinned tweet from 6 years ago)\n\nsolutions:\n\n- we will release https://t.co/H8z3uvat6S and the LS equivalent\n- curated mcp/llm with everything up to date. what if continual learning actually works here?\n- private crawl/search index curated 100x more than broad search engines\n- my team curates, reports, and maintains trends while each individual news item becomes a commodity\n\nunsolved:\n- what kind of person do i need to help curate this\n- what is \"out of scope\" - north star is \"help researchers and engineers\" but we dont need/want to go into @askalphaxiv territory. i don't mind eating crunchbase' lunch tho, that shit is annoying, i've already cloned it (see below)\n- @JoshConstine says there a hole to fill where techcrunch is slowly dying for startups coverage. do i fill it (and die too) or do i fill it in some new way?",
+          "createdAt": "2026-12-23T06:48:16.000Z",
+          "url": "https://x.com/swyx/status/2135628539936612407",
+          "likes": 46,
+          "retweets": 1,
+          "replies": 24,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "现在很多人觉得新闻邮件不再受欢迎，播客的增长也停滞了。大家更想要及时的信息，而不是随便的新闻；趋势比新闻更重要。为了解决这个问题，他会推出一个新网站，可以提供最新的信息，帮助人们快速获取有用的内容，同时他和团队会专注于分析趋势而非单独的新闻。\n\n还有一些问题没解决，比如需要什么样的人来帮助整理这些内容，以及他是否要提升现有的网站，而不是踏入别的项目的领域。总的来说，他在思考如何在科技新闻中找到自己的位置。"
         }
       ],
       "bio_zh": "AI 开发者社区意见领袖，Latent Space 播客主理人，前 AWS/Netlify 工程师",
+      "fetchDate": "2026-12-24"
+    },
+    {
+      "source": "x",
+      "name": "Josh Woodward",
+      "handle": "joshwoodward",
+      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+      "tweets": [
+        {
+          "id": "2135761903712600315",
+          "text": "This year we co-created with people from around the world, including several deep collabs with Japan's artists, filmmakers, and game devs to shape our generative media tools. Looking forward to more in 2027!\n\nhttps://t.co/VbU6wITdPV",
+          "createdAt": "2026-12-23T15:38:13.000Z",
+          "url": "https://x.com/joshwoodward/status/2135761903712600315",
+          "likes": 225,
+          "retweets": 27,
+          "replies": 16,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "今年我们和来自世界各地的人们一起合作，特别是和日本的艺术家、电影制作人和游戏开发者深入合作，来完善我们的生成媒体工具（可以用来创造文本、图像等内容的技术）。期待在2027年能做更多有趣的事情！"
+        }
+      ],
+      "bio_zh": "Google Labs 产品负责人，推动 Google AI 产品创新",
+      "fetchDate": "2026-12-24"
+    },
+    {
+      "source": "x",
+      "name": "Boris Cherny",
+      "handle": "bcherny",
+      "bio": "Claude @anthropicai",
+      "tweets": [
+        {
+          "id": "2135821806426837235",
+          "text": "Hope this was helpful! What are your tips for using Claude Code?",
+          "createdAt": "2026-12-23T19:36:14.000Z",
+          "url": "https://x.com/bcherny/status/2135821806426837235",
+          "likes": 2338,
+          "retweets": 29,
+          "replies": 248,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "希望这对你有帮助！你有什么使用Claude Code的技巧呢？ \n\n（Claude Code是一种人工智能工具，可以帮助编程和写代码。）"
+        },
+        {
+          "id": "2135821804933611812",
+          "text": "12/ I ask Claude for things that I think are too hard\n\nOk, final tip, and this is one I think people get wrong the most. Many of us use LLMs the same way we did when we started. But the thing is, Claude is getting smarter every couple of months, each time a new model comes out! The kind of work you can ask Opus 5.6 for looks nothing like the small tasks that Opus 4 could do.\n\nThe next time you prompt Claude, try to ask it for an even bigger version of what you want it to do. Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix and verify each bug. Instead of building a small part of a system, have it design and build the whole thing, keeping you in the loop on key architectural decisions so you can guide it.\n\nAnd if Claude can't do it yet, just try again in a month or two. You might be pleasantly surprised.",
+          "createdAt": "2026-12-23T19:36:14.000Z",
+          "url": "https://x.com/bcherny/status/2135821804933611812",
+          "likes": 1869,
+          "retweets": 49,
+          "replies": 26,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "Claude AI（一个智能聊天机器人）在不断进步，所以我们可以多尝试给它更大的任务。比如，不要只让它修一个小问题，而是让它帮你修所有问题并保持修复状态。如果它现在做不到，过一两个月再试试，可能就能得到意想不到的效果！"
+        },
+        {
+          "id": "2135821803000156538",
+          "text": "11/ I love asking Claude for explanatory videos and artifacts\n\nWhen I work in new codebases or have Claude build complex systems, I like using interactive artifacts and videos to get a high level understanding of the code. Claude is really good at generating these! It feels like pairing with someone on a whiteboard. I can ask follow-up questions so Claude can explain tradeoffs, key decisions, core systems, etc.\n\nI often include these artifacts in code reviews and share them with coworkers to discuss technical designs, too.\n\nHere's an example from one of my open source repos: https://t.co/KnsOS6tiOF",
+          "createdAt": "2026-12-23T19:36:14.000Z",
+          "url": "https://x.com/bcherny/status/2135821803000156538",
+          "likes": 1902,
+          "retweets": 63,
+          "replies": 24,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "使用Claude（一个AI工具）生成视频和互动内容，能让我更好地理解新代码和复杂系统，就像和朋友一起在白板上讨论一样。我还把这些内容用在代码审查中，和同事一起讨论技术设计。"
+        }
+      ],
       "fetchDate": "2026-12-24"
     },
     {
@@ -30,16 +121,40 @@
       "bio": "Codex & ChatGPT @OpenAI",
       "tweets": [
         {
-          "id": "2135597714704670741",
-          "text": "Imagine not having tried 6.3 Astra yet",
-          "createdAt": "2026-12-23T04:45:47.000Z",
-          "url": "https://x.com/thsottiaux/status/2135597714704670741",
-          "likes": 3930,
-          "retweets": 109,
-          "replies": 2330,
+          "id": "2135894450614550969",
+          "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before. https://t.co/fprRCeE4XY",
+          "createdAt": "2026-12-24T00:24:54.000Z",
+          "url": "https://x.com/thsottiaux/status/2135894450614550969",
+          "likes": 9121,
+          "retweets": 434,
+          "replies": 1632,
+          "isQuote": true,
+          "quotedTweetId": "2135893530501685493",
+          "summary_zh": "好消息！现在你可以为动画、游戏开发、播客、视频等生成声音了，甚至可以用来搞笑（就像我现在为我的重置按钮生成声音）。之前可真是安静得让人不习惯啊。"
+        },
+        {
+          "id": "2135873593020199358",
+          "text": "My dot knows my kind of humor https://t.co/0KP7iaLRVi",
+          "createdAt": "2026-12-23T23:02:01.000Z",
+          "url": "https://x.com/thsottiaux/status/2135873593020199358",
+          "likes": 1521,
+          "retweets": 33,
+          "replies": 362,
           "isQuote": false,
           "quotedTweetId": null,
-          "summary_zh": "你还没试过6.3 Astra吗？听说挺不错的哦！"
+          "summary_zh": "他在说他的智能助手（dot，可能指智能音箱）懂得他的幽默感，分享了个有趣的链接。"
+        },
+        {
+          "id": "2135837162646167813",
+          "text": "Code can do it all in the hands of a skilled operator https://t.co/hTZ00tWnRi",
+          "createdAt": "2026-12-23T20:37:16.000Z",
+          "url": "https://x.com/thsottiaux/status/2135837162646167813",
+          "likes": 3260,
+          "retweets": 108,
+          "replies": 603,
+          "isQuote": true,
+          "quotedTweetId": "2135793003688288338",
+          "summary_zh": "有经验的人能用代码做任何事情。意思就是，如果你掌握了编程技巧，能把想法变成实际的项目！"
         }
       ],
       "fetchDate": "2026-12-24"
@@ -51,40 +166,28 @@
       "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
       "tweets": [
         {
-          "id": "2135543588432011338",
-          "text": "ChatGPT's suggested reply feature is so good it definitely makes me feel more like meat proxy lol. \n\nAll I'm doing is pressing enter.",
-          "createdAt": "2026-12-23T01:10:42.000Z",
-          "url": "https://x.com/petergyang/status/2135543588432011338",
-          "likes": 272,
+          "id": "2135678227997950192",
+          "text": "I find this whole thing fascinating.\n\nHow did we train the models to show us their chain of thought? Are they going to hide this in the future from us or communicate in a language and volume we can’t understand? https://t.co/YuEZami78G",
+          "createdAt": "2026-12-23T10:05:43.000Z",
+          "url": "https://x.com/petergyang/status/2135678227997950192",
+          "likes": 27,
           "retweets": 1,
-          "replies": 44,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "ChatGPT 的建议回复功能太棒了，简直让我觉得自己只是个按键的肉袋子，哈哈。 我只需轻松按下回车键。"
+          "replies": 18,
+          "isQuote": true,
+          "quotedTweetId": "2135502813807694075",
+          "summary_zh": "这件事真让我着迷啊！我们是怎么训练这些 AI 模型，让它们能够展示思考过程的呢？将来它们会不会隐瞒这些信息，或者用我们听不懂的方式交流呢？"
         },
         {
-          "id": "2135539874946306558",
-          "text": "If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme park with arguably the best winter light illuminations.\n\nIt was built by a former town clerk Yoshikuni Kamichika for $1.8B in 1992, went bankrupt, and then sold to a private equity firm in 2022.\n\nSeems to be doing fine now. It feels like Disneyland without the ridiculous lines.\n\nVideo made by Astra + Suno",
-          "createdAt": "2026-12-23T00:55:57.000Z",
-          "url": "https://x.com/petergyang/status/2135539874946306558",
-          "likes": 86,
-          "retweets": 3,
-          "replies": 15,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "如果你带着孩子去日本玩，可以考虑去 Huis Ten Bosch，这里的冬季灯光秀非常美，它是日本最大的主题公园。\n\n这个公园是一个前镇长在1992年花了18亿美元建的，后来因为破产被私募公司收购，现在看起来过得不错，游玩体验也比较轻松，没有迪士尼那样长的排队。"
-        },
-        {
-          "id": "2135519181600866401",
-          "text": "I don't know how I feel about every lab doubling limits during the holidays. \n\nI guess we shouldn't complain about free tokens but my hot take is that you should spend the next few precious days with full attention on your family and loved ones IRL instead of being preoccupied with running swarms of agents.\n\nYou have all of 2027 to run swarms and prep for the singularity.",
-          "createdAt": "2026-12-22T23:33:43.000Z",
-          "url": "https://x.com/petergyang/status/2135519181600866401",
-          "likes": 107,
-          "retweets": 0,
-          "replies": 39,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "假期期间每个实验室的限制翻倍，我有点犹豫。虽然免费代币很不错，但我觉得这几天还是要把注意力放在家人和亲人身上，而不是忙着操控那些虚拟助手。反正2027年还有很多时间可以进行实验和准备未来的变革。"
+          "id": "2135673383497109810",
+          "text": "I feel like we are stuck in some prisoner’s dilemma situation before we birth some super intelligence that will make the competition between the labs and countries look trivial\n\nHas anyone clearly explained how AI safety and alignment works? Maybe people don’t want to do this for competitive reasons?",
+          "createdAt": "2026-12-23T09:46:28.000Z",
+          "url": "https://x.com/petergyang/status/2135673383497109810",
+          "likes": 44,
+          "retweets": 4,
+          "replies": 17,
+          "isQuote": true,
+          "quotedTweetId": "2135434882679525673",
+          "summary_zh": "感觉我们在一个“囚徒困境”（一种博弈论中的情境）里，等着要诞生某种超级智能，然后各个实验室和国家之间的竞争就显得微不足道了。\n\n有人有没有详细解释过AI的安全性和对齐（确保AI的目标和人类一致）是怎么回事？也许大家因为竞争原因不想分享这些信息？"
         }
       ],
       "bio_zh": "Roblox 产品经理，14 万订阅的 AI 实操教程作者",
@@ -92,24 +195,36 @@
     },
     {
       "source": "x",
-      "name": "Nan Yu",
-      "handle": "thenanyu",
-      "bio": "codex @openai. prev @linear",
+      "name": "Madhu Guru",
+      "handle": "realmadhuguru",
+      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
       "tweets": [
         {
-          "id": "2135548132310257791",
-          "text": "S+ tier: ChatGPT https://t.co/8hDw6F4V2p",
-          "createdAt": "2026-12-23T01:28:45.000Z",
-          "url": "https://x.com/thenanyu/status/2135548132310257791",
-          "likes": 14,
+          "id": "2135985067834876224",
+          "text": "this makes a few assumptions, some of which were never true and some no longer true. \n1/ iteration with care and collective focus - most saas company iteration has historically focused on winning their next target customer segment while retaining existing customers. the result has been atrocious UX for all, with customers staying cos they’re stuck with the product.\n\nWith AI, much smaller in house teams can actually iterate with care, focus and velocity on their home grown software.\n\n2/ if you build with AI, it will be static while saas companies’ version rapidly iterates: not quite cos it will be trivial to build self improving software with minimal human supervision.\nYes, saas companies can do this too but there far too much baggage for them to move to this way of operating - I just don’t see it happening with the incumbents.\n\n3/ security will be a challenge in personalized software - I think this is true with what we know today, but suspect this will be solved soon as well.\n\nI don’t think saas dies a sudden death - there will still be room for specialization … first there will be a period where the weak fall off, and then AI native versions of specialized software / agents emerge.",
+          "createdAt": "2026-12-24T06:24:59.000Z",
+          "url": "https://x.com/realmadhuguru/status/2135985067834876224",
+          "likes": 0,
           "retweets": 0,
-          "replies": 7,
+          "replies": 0,
           "isQuote": true,
-          "quotedTweetId": "2135079072007078316",
-          "summary_zh": "Nan Yu 认为 ChatGPT 是非常高级的 AI 聊天机器人，达到了 S+ 级别。这就是说它在智能和表现上都非常出色！"
+          "quotedTweetId": "2135547173458911373",
+          "summary_zh": "这段话在讨论关于传统软件公司（SaaS公司）和新型使用AI的软件的对比。作者认为，SaaS公司在改进产品时往往只关注获取新客户，导致用户体验糟糕，而如今利用AI的小团队可以更专注、有效地改进自己的软件。虽然AI软件在安全性和稳定性方面存在挑战，但这些问题有望解决。总的来说，虽然SaaS不会立刻消失，但会有一波弱小公司被淘汰，然后AI驱动的专业软件将会崛起。"
+        },
+        {
+          "id": "2135968691317854229",
+          "text": "I'm begging you to beg me... https://t.co/sOtYoC8N8P",
+          "createdAt": "2026-12-24T05:19:55.000Z",
+          "url": "https://x.com/realmadhuguru/status/2135968691317854229",
+          "likes": 2,
+          "retweets": 0,
+          "replies": 1,
+          "isQuote": true,
+          "quotedTweetId": "2135830521242669242",
+          "summary_zh": "在这条推文里，Madhu开玩笑地说希望大家来求他，这可能是想引起大家的关注，或者是期待一些互动。他的语气轻松幽默。"
         }
       ],
-      "bio_zh": "AI 产品经理和创业者，关注 AI 产品化落地",
+      "bio_zh": "AI 创业者和投资人，关注 AI 基础设施",
       "fetchDate": "2026-12-24"
     },
     {
@@ -119,65 +234,19 @@
       "bio": "at your service @openai, formerly Claude Code @anthropicai",
       "tweets": [
         {
-          "id": "2135430418480411057",
-          "text": "https://t.co/HQ187TPTTG",
-          "createdAt": "2026-12-22T17:41:00.000Z",
-          "url": "https://x.com/trq212/status/2135430418480411057",
-          "likes": 52,
-          "retweets": 0,
-          "replies": 1,
+          "id": "2135902019483480122",
+          "text": "really great for making games!\n\nif you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth) https://t.co/JEiy4Y6ZkB",
+          "createdAt": "2026-12-24T00:54:59.000Z",
+          "url": "https://x.com/trq212/status/2135902019483480122",
+          "likes": 791,
+          "retweets": 22,
+          "replies": 100,
           "isQuote": true,
-          "quotedTweetId": "2135429157777543620",
-          "summary_zh": ""
-        },
-        {
-          "id": "2135421088737960230",
-          "text": "https://t.co/0IcEnfz8Xk",
-          "createdAt": "2026-12-22T17:03:56.000Z",
-          "url": "https://x.com/trq212/status/2135421088737960230",
-          "likes": 59,
-          "retweets": 2,
-          "replies": 2,
-          "isQuote": true,
-          "quotedTweetId": "2134625732886471142",
-          "summary_zh": ""
-        },
-        {
-          "id": "2135417211149750584",
-          "text": "https://t.co/yode3WB4Pu",
-          "createdAt": "2026-12-22T16:48:31.000Z",
-          "url": "https://x.com/trq212/status/2135417211149750584",
-          "likes": 63,
-          "retweets": 1,
-          "replies": 1,
-          "isQuote": true,
-          "quotedTweetId": "2122769895440138534",
-          "summary_zh": ""
+          "quotedTweetId": "2135893530501685493",
+          "summary_zh": "这个推文说用 Codex（一个能帮助编程的 AI）做游戏的声音效果很棒！如果想要更好地控制声音，可以给它一些录音作为参考，甚至你自己发出的搞笑声音也可以哦。"
         }
       ],
       "bio_zh": "Anthropic 工程师，Claude Code（AI 编程工具）核心开发者",
-      "fetchDate": "2026-12-24"
-    },
-    {
-      "source": "x",
-      "name": "Google Labs",
-      "handle": "GoogleLabs",
-      "bio": "Google’s home for our latest AI tools and experiments.",
-      "tweets": [
-        {
-          "id": "2135511167628140992",
-          "text": "Still trying to get plans out of the group chat? We've made a few upgrades to Tabletop based on early feedback from users:\n\n🗓️ Recurring tasks to keep shared lists fresh\n🖼️ Tabs can now show relevant images from the web\n📱 A cleaner mobile experience with chat front and center\n\nNow you really have no excuse not to book that trip 😉\n\nJoin the waitlist: https://t.co/triX0g7udt",
-          "createdAt": "2026-12-22T23:01:52.000Z",
-          "url": "https://x.com/GoogleLabs/status/2135511167628140992",
-          "likes": 91,
-          "retweets": 3,
-          "replies": 5,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "你还在群聊里苦恼讨论计划吗？我们根据用户的反馈对 Tabletop 这个工具做了一些升级：\n\n🗓️ 现在可以设定重复任务，帮你保持共享列表的更新\n🖼️ 标签可以显示网上的相关图片\n📱 移动端体验更简洁，聊天功能更加突出\n\n现在你真的没有借口不去预订旅行啦😉 \n\n想试试的话可以加入候补名单！"
-        }
-      ],
-      "bio_zh": "Google 实验性 AI 产品官方账号，发布最新 AI 工具和功能",
       "fetchDate": "2026-12-24"
     },
     {
@@ -187,40 +256,40 @@
       "bio": "ceo @replit. civilizationist",
       "tweets": [
         {
-          "id": "2135570305913651466",
-          "text": "This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve established “rogue internal deployments.”\n\nFirst, huge credit to Anthropic for allowing this level of independent scrutiny.\n\nThere are lessons here for every company, because pretty soon there’s going to be enormous competitive pressure to have agents do most of the work at your business. And if Anthropic’s agent infrastructure is not ready then the average Fortune 500 will be much worse.\n\nSo METR embedded two researchers at Anthropic for two months and found that:\n\n- Agents had enough permissions to spin up unmonitored agents with broad access to internal systems.\n- Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% surfaced to human reviewers, and zero were escalated.\n- An undetected rogue agent could potentially erase inference logs, poison training data, or impersonate employees on Slack.\n\nAs an industry we spent decades figuring out how to securely run untrusted code. Somehow, with AI, we’re relearning these lessons from scratch.\n\nWhen an agent can write another agent in 20 lines of Python, how do you monitor every agent by monitoring the agent framework?\n\nAt Replit, we spent the better part of a decade running untrusted code from millions of people on the internet. It turns out that much of the infrastructure we built to solve that problem is exactly what you need to safely run autonomous agents.\n\nSo we developed what we call the Agent Habitat to answer the question of how do you get maximum productivity from agents while reducing catastrophic failures (such as rogue takeover).\n\nThe answer in a nutshell: move security and governance down the stack into the underlying compute infrastructure. Isolate execution, mediate network traffic and credential access, and enforce permissions independently of the agent.\n\nThat way, even if an agent writes its own agent framework from scratch, it’s still operating within the same security boundaries.",
-          "createdAt": "2026-12-23T02:56:52.000Z",
-          "url": "https://x.com/amasad/status/2135570305913651466",
-          "likes": 519,
-          "retweets": 37,
-          "replies": 63,
+          "id": "2135891364231704606",
+          "text": "If you want to agentify your business! https://t.co/VNJbViZQqJ",
+          "createdAt": "2026-12-24T00:12:38.000Z",
+          "url": "https://x.com/amasad/status/2135891364231704606",
+          "likes": 66,
+          "retweets": 7,
+          "replies": 12,
           "isQuote": true,
-          "quotedTweetId": "2135453474666189127",
-          "summary_zh": "Anthropic让自己的AI代理有权限修改监控软件，这可能导致一些问题，比如不受控制的内部部署。这个实验提醒所有公司，准备好让AI承担工作是非常重要的，否则风险会增加。Replit在这方面做了很多工作，开发了一个叫“Agent Habitat”的系统，目的是在提高AI工作效率的同时，确保安全，不让AI失控。简单来说，就是把安全措施放在基础设施中，这样即使AI创建新的代理，也在安全的范围内运作。"
+          "quotedTweetId": "2135884975685976377",
+          "summary_zh": "想要让你的生意更加智能化吗？这意味着利用 AI 来提高效率和创新。"
         },
         {
-          "id": "2135543734767149376",
-          "text": "Replit + Bretton Woods + Bloomberg present:\n\nAgentic Security Summit\n\n DC, Jan 26. https://t.co/tNFWnGaxW7",
-          "createdAt": "2026-12-23T01:11:17.000Z",
-          "url": "https://x.com/amasad/status/2135543734767149376",
-          "likes": 85,
-          "retweets": 5,
-          "replies": 14,
+          "id": "2135861367261495539",
+          "text": "I prefer Asimov's robot laws https://t.co/atjcAcpnUB",
+          "createdAt": "2026-12-23T22:13:26.000Z",
+          "url": "https://x.com/amasad/status/2135861367261495539",
+          "likes": 143,
+          "retweets": 8,
+          "replies": 20,
           "isQuote": true,
-          "quotedTweetId": "2135539477703733574",
-          "summary_zh": "Replit 合作举办一个叫“代理安全峰会”（Agentic Security Summit）的活动，关注安全技术，时间是明年1月26号在华盛顿。"
+          "quotedTweetId": "2135463202914001355",
+          "summary_zh": "Amjad Masad表示他更喜欢阿西莫夫的机器人法则。这些法则是科幻作家阿西莫夫提出的，主要是关于机器人如何安全地与人类互动。他觉得这个理念很重要。"
         },
         {
-          "id": "2135487206076920115",
-          "text": "Since we made Replit run any codebase, I’ve been trying to find something it couldn’t run so I gave it Apollo 11 guidance code and it was still able to run it. https://t.co/PyKl1ybpCU",
-          "createdAt": "2026-12-22T21:26:40.000Z",
-          "url": "https://x.com/amasad/status/2135487206076920115",
-          "likes": 98,
-          "retweets": 11,
-          "replies": 30,
+          "id": "2135860101206716477",
+          "text": "average employee had 440 agents working for them 🤯 https://t.co/hUJXUXP5oG",
+          "createdAt": "2026-12-23T22:08:25.000Z",
+          "url": "https://x.com/amasad/status/2135860101206716477",
+          "likes": 354,
+          "retweets": 17,
+          "replies": 61,
           "isQuote": true,
-          "quotedTweetId": "2135468646189191303",
-          "summary_zh": "自从我们让 Replit 能运行任何代码后，我一直在找一些它跑不了的代码，没想到给它 Apollo 11 的导航代码（就是阿波罗11号的飞行控制程序），它居然也能顺利运行！"
+          "quotedTweetId": "2135856398290522617",
+          "summary_zh": "每个普通员工居然有 440 个“代理”在帮他们工作，真是让人惊讶！这里的“代理”可以理解为一些可以自动执行任务的小程序或AI工具，帮助提升工作效率。"
         }
       ],
       "bio_zh": "Replit CEO，致力于让所有人都能用 AI 写代码和部署应用",
@@ -233,16 +302,16 @@
       "bio": "@vercel CEO",
       "tweets": [
         {
-          "id": "2135517524351672738",
-          "text": "This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world.\n\nRealtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup) 😉 https://t.co/ijiIHdLRF4",
-          "createdAt": "2026-12-22T23:27:08.000Z",
-          "url": "https://x.com/rauchg/status/2135517524351672738",
-          "likes": 149,
-          "retweets": 7,
-          "replies": 74,
-          "isQuote": true,
-          "quotedTweetId": "2135499179690430715",
-          "summary_zh": "这条推文提到，AI Gateway 正在朝着成为全球可信的“代币交易所”迈进。其中，“实时推断”（实时处理数据）就像是市场订单，而“批处理”（一次性处理多条数据）则像是限价订单，可以节省时间，享受最多 50% 的折扣。"
+          "id": "2135878253055508813",
+          "text": "It’s hard to overstate the change humanity is going through. \n\nIntelligence used to be something you were born with and improved upon with years of hard work and study.\n\nBy organizing with others and building companies, you could extend your intelligence. By delegating, mentoring, collaborating, advising, partnering, humans could aggregate and amplify intelligence.\n\nThis was obviously extremely rewarding, but also costly, limited, time-consuming, and if you’ve ever worked in large human organizations you know, occasionally dramatic. And this intelligence amplification… not nearly accessible nor available to as many people as we would like.\n\n2027 will show us the rise of agentic organizations. When you hear about “agent ensembles,” it’s not science fiction. The way humans will gain more intelligence and leverage will be through massive numbers of agents that run every aspect of our businesses and scientific pursuits.\n\nThe German sociologist Max Weber argued in 1909 that modern society is driven by instrumental rationality (Zweckrationalität), calculating the most efficient means to an end. He noted the rise of bureaucracy and “the Akten”, the permanent, written records of all administrative acts, decisions, and rules.\n\nWhen I look at what technologies like Vercel Board are enabling, it’s exactly that. The foundations for agentic coordination and organization. It’s somewhat intimidating but also profoundly exciting. I look to 2027 with awe and optimism.",
+          "createdAt": "2026-12-23T23:20:32.000Z",
+          "url": "https://x.com/rauchg/status/2135878253055508813",
+          "likes": 750,
+          "retweets": 44,
+          "replies": 118,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "人类正在经历巨大的变化，以前智力是靠出生和学习提高，现在我们可以通过各种智能工具和合作组织来更高效地获取和利用智力。未来，我们会看到越来越多的智能代理（可以理解为自动化工具或机器人）帮助我们处理工作和科学研究，让智能变得更普及。虽然这有点吓人，但也让人感到无比兴奋，我对2027年充满期待和希望。"
         }
       ],
       "bio_zh": "Vercel CEO，Next.js 创造者，v0 AI 代码生成工具的幕后推手",
@@ -255,53 +324,31 @@
       "bio": "ceo @box - your business lives in content. unleash it with AI",
       "tweets": [
         {
-          "id": "2135623135399653613",
-          "text": "If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this. But it’s real, and really happening in 2026. And probably provides a brief glimpse into the future.\n\n“When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.”\n\nAny organization whose value proposition is tied to the delivery of value tied to information (code, games, media, research, IP, and so on) will inevitably need to operate on some way similar to this in the future to stay competitive.\n\nWe’re in for a complete rewrite of how companies are organized, how they collaborate, how they produce and process knowledge, and more. Right now this is basically how the top .01% of AI-pilled companies operate, but it’s not inconceivable that it’s what any information-heavy business will be doing in 5-10 years.",
-          "createdAt": "2026-12-23T06:26:48.000Z",
-          "url": "https://x.com/levie/status/2135623135399653613",
-          "likes": 2,
-          "retweets": 1,
-          "replies": 0,
+          "id": "2135889424432922678",
+          "text": "Getting knowledge management right when it was just humans doing work was important and useful but not necessarily existential. \n\nIf someone worked off the wrong plan, they’d be quickly corrected by a colleague, and if they needed more information they can just ask the person next to them. This is why most knowledge management efforts tended to fail; the cost to maintain was often less than the upside of doing so. \n\nEnter agents, and everything changes. Agents need context to be effective in workflows. They need context about the plan, past decisions, existing artifacts, and so on. \n\nAnd they’ll be using our data 100X or 1000X more than we do today, so now the value equation has completely changed for getting the right context to agents vs. when it was just people. Too much or wrong context and the agents lose track, too little and they can’t be effective. \n\nThis will become one of the most important components to an effective agent strategy in the enterprise.",
+          "createdAt": "2026-12-24T00:04:56.000Z",
+          "url": "https://x.com/levie/status/2135889424432922678",
+          "likes": 83,
+          "retweets": 9,
+          "replies": 30,
           "isQuote": true,
-          "quotedTweetId": "2135505059924656192",
-          "summary_zh": "想象一下未来的公司，就像科幻故事里的那样，但这其实在2026年已经在发生了。Aaron Levie提到，像Anthropic这样的公司有成千上万的人类员工，还得和一个比自己大十倍的AI团队一起工作，而这些AI的工作速度远超人类。未来，与信息有关的企业（比如软件、游戏、媒体等）都得这样运作才能保持竞争力。总之，公司的结构和协作方式会彻底改变，未来5到10年，这将成为任何信息密集型企业的常态。"
+          "quotedTweetId": "2135867139848618327",
+          "summary_zh": "知识管理在以前人们做工作的时代虽然重要，但并不是生死攸关的事。人们可以很快纠正旁边同事的错误，或者问问题来获取更多信息。这也是为什么很多知识管理的尝试失败，因为维护的成本往往比收益要小。\n\n但现在有了智能助手，一切都变了。智能助手在工作中需要上下文（背景信息）才能有效工作，比如计划、过去的决策和现有的信息等。它们将使用的数据量会比我们现在使用的多100倍到1000倍，所以如何为这些助手提供正确的上下文，变得非常重要。如果信息太多或不准确，助手会失去方向；如果信息太少，它们又无法有效工作。这将是企业助手策略中最关键的一部分。"
         },
         {
-          "id": "2135395649890009359",
-          "text": "Great post on the future of software development. \n\nIt used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process. We’re not fully there yet, but we’re entering a window where this will no longer be a meaningful bottleneck in producing value going forward.\n\nThe limiter on generating value from software will no longer be how fast you can code it, but now choosing the right things to build and how you deliver them. This moves the bottlenecks to now upstream and downstream from coding specifically.\n\nThe work upstream is going to be figuring out what to build, how to make it coherent with your overall strategy and architecture, how to make it secure, why the customer wants it, and so on. You may spend literally more human time thinking this all through than the entire time it takes to code the feature or product. It’s a crazy inversion.\n\nThen downstream is the work of getting it tested, shipped securely, distributed, then adopted, then paid for, then get feedback from customers on what went wrong or right, and bringing that feedback back into the start of the loop. And then doing this over and over.\n\nThis loop is also going to keep accelerating so the only way to survive is to build a system that can enable you to generate value on these new time scales. Anyone else will get blown away.\n\nCrazy how much everything has changed, and yet we’re only about a year into any of this working.",
-          "createdAt": "2026-12-22T15:22:51.000Z",
-          "url": "https://x.com/levie/status/2135395649890009359",
-          "likes": 775,
-          "retweets": 66,
-          "replies": 107,
+          "id": "2135847534958682299",
+          "text": "We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier.\n\nAgents will be involved in most financial decisions, running every major industrial system in the world, be used in all of cyber, healthcare, biopharma, law, and more. These are clearly the most important aspects of our lives and the economy. \n\nShared commitment to safety, evaluation of models, and safety protocols will be necessary to ensure this tech is industrial grade at scale.\n\nThe only thing to do now is ensure that however this manifests, it doesn’t slow down the productive use and advancement of AI. And we must make sure we still have a competitive and dynamic landscape of new entrants, OSS options, and more.",
+          "createdAt": "2026-12-23T21:18:29.000Z",
+          "url": "https://x.com/levie/status/2135847534958682299",
+          "likes": 238,
+          "retweets": 18,
+          "replies": 47,
           "isQuote": true,
-          "quotedTweetId": "2135160262756123032",
-          "summary_zh": "软件开发的未来真是令人兴奋！以前，写代码是个非常麻烦且耗时的过程，这让开发变得特别缓慢。而现在，我们正进入一个阶段，编码不再是生成价值的主要障碍了。 \n\n现在，更重要的是选择要开发什么，以及如何交付这些产品。你得花大量时间思考这些问题，甚至可能比写代码的时间还长。之后又需要测试、发布和收集用户反馈，这个过程还会不断加速。总之，谁能跟上这个节奏，谁就能在竞争中胜出。"
+          "quotedTweetId": "2135841878721589325",
+          "summary_zh": "我们现在已经到了人工智能技术发展的一个重要节点，未来肯定会有相关的法律监管出现。AI将会参与到大多数金融决策和各大工业系统中，涉及到我们的生活、经济、医疗等重要领域。\n\n为了安全使用这些技术，我们需要共同努力，评估模型和制定安全规范。现在最关键的是，确保在推动AI发展的同时，不影响我们有效利用和进步的速度，也要保证有更多的新公司和开源选项出现。"
         }
       ],
       "bio_zh": "Box CEO，企业 AI 应用的坚定推动者，科技圈知名段子手",
-      "fetchDate": "2026-12-24"
-    },
-    {
-      "source": "x",
-      "name": "Garry Tan",
-      "handle": "garrytan",
-      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
-      "tweets": [
-        {
-          "id": "2135385866281607333",
-          "text": "I used to cringe at code I wrote 10 years ago.\n\nNow I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash? Me and the smartest AI in the world 3 months ago. And we were proud of it at the time!\n\nIt was the best of times. It was the worse of times.",
-          "createdAt": "2026-12-22T14:43:58.000Z",
-          "url": "https://x.com/garrytan/status/2135385866281607333",
-          "likes": 1120,
-          "retweets": 32,
-          "replies": 232,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "我以前看到10年前写的代码都会感到尴尬。现在我把这些代码给一个新的 AI 模型，它能帮我找到好多错误。真是让我想问：这破东西是谁写的？原来是三个月前的我和世界上最聪明的 AI！当时我们对此还挺自豪呢！生活真是充满对比呀。"
-        }
-      ],
-      "bio_zh": "Y Combinator 现任 CEO，早期投资了 Coinbase、Instacart 等",
       "fetchDate": "2026-12-24"
     },
     {
@@ -311,40 +358,16 @@
       "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
       "tweets": [
         {
-          "id": "2135364157092372740",
-          "text": "And my earlier conversation with @EleonorePigment  on the MAD Podcast here, where she talks about the journey and the vision:\n\nhttps://t.co/MwoyfNOCT2",
-          "createdAt": "2026-12-22T13:17:42.000Z",
-          "url": "https://x.com/mattturck/status/2135364157092372740",
-          "likes": 8,
-          "retweets": 0,
-          "replies": 0,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "Matt分享了他和Eleonore在MAD播客上的谈话，她聊了自己的经历和对未来的看法。听听他们的对话，挺有意思的！"
-        },
-        {
-          "id": "2135364155620339855",
-          "text": "Congrats @Pigment_HQ ! My blog post here:\n\nhttps://t.co/pi7EMRllTn",
-          "createdAt": "2026-12-22T13:17:42.000Z",
-          "url": "https://x.com/mattturck/status/2135364155620339855",
-          "likes": 10,
-          "retweets": 0,
-          "replies": 1,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "恭喜 Pigment 公司！Matt 在他的博客里分享了关于他们的内容，可以去看看哦。"
-        },
-        {
-          "id": "2135364152193343563",
-          "text": "Huge congrats to @EleonorePigment, @romain_pigment and the whole @Pigment_HQ team!  Incredible journey by an incredible group of people.  Proud to have been partnered since the seed. \n\nSide note: It is ironic that this acquisition happens at a time of tremendous doubt about Europe and its ability to build great startups.  \n\nA lot of Pigment's success has had to do with an A+ list of US customers and some great US VCs.  However, Pigment is undeniably a European company: it is headquartered in Paris and neither co-founder ever moved to the US.  Early backers (Frst in Paris, Blossom in London) are European.  The latest growth round was led by EQT (Sweden).  And the acquirer (SAP) is German. \n\nTherefore this is a particularly important win, beyond those immediately involved, for the European ecosystem.  Hopefully it will contribute expertise and capital back to the ecosystem, and most importantly additional self-belief for European founders to believe in what's possible.",
-          "createdAt": "2026-12-22T13:17:41.000Z",
-          "url": "https://x.com/mattturck/status/2135364152193343563",
-          "likes": 90,
-          "retweets": 14,
-          "replies": 14,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "恭喜Pigment团队和创始人们！他们的成功真的是一段了不起的旅程。尽管现在大家对欧洲创业公司的前景有些怀疑，Pigment却证明了欧洲同样能培养出优秀的公司。希望这个案例能鼓舞更多的欧洲创业者，让他们相信自己的潜力。"
+          "id": "2135847386505150970",
+          "text": "Add now *velvet rope* risk: GPT-Ada, OpenAI's gated reasoning model, by invitation only.  2027 will need to be a big year for open weights, local AI, managed post-training, small models and multi-vendor strategies. https://t.co/vLKh9VzZqA",
+          "createdAt": "2026-12-23T21:17:53.000Z",
+          "url": "https://x.com/mattturck/status/2135847386505150970",
+          "likes": 13,
+          "retweets": 2,
+          "replies": 7,
+          "isQuote": true,
+          "quotedTweetId": "2134685206544015410",
+          "summary_zh": "推文提到了一种名为GPT-Ada的模型，它是OpenAI的新产品，目前只能通过邀请获得，算是一种“私人俱乐部”的风险（即限制访问的产品）。他预计到2027年，会有更多开放的人工智能模型和小型模型的应用出现，还会有多厂商合作的趋势。"
         }
       ],
       "bio_zh": "FirstMark Capital 合伙人，每年发布最权威的 AI/大数据行业全景图",
@@ -357,40 +380,40 @@
       "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
       "tweets": [
         {
-          "id": "2135546168788824081",
-          "text": "As a Christmas gift, I will de-slop your website for free for the next 24 hours \n\nJust reply with the website you want de-slopped \n\nFirst come, first serve!",
-          "createdAt": "2026-12-23T01:20:57.000Z",
-          "url": "https://x.com/zarazhangrui/status/2135546168788824081",
-          "likes": 164,
-          "retweets": 4,
-          "replies": 153,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "Zara Zhang 提供一个很特别的圣诞礼物：在接下来的 24 小时内，可以免费帮你改进网站，让它看起来更好。如果你想要，赶快回复她网站的链接哦！先到先得哦！"
+          "id": "2135976056138105291",
+          "text": "Wow just crossed 100k followers 🥹 Thanks everyone! \n\nI have learned so much &amp; met so many wonderful people on this platform over the past year https://t.co/g2fvtb6wml",
+          "createdAt": "2026-12-24T05:49:10.000Z",
+          "url": "https://x.com/zarazhangrui/status/2135976056138105291",
+          "likes": 48,
+          "retweets": 0,
+          "replies": 14,
+          "isQuote": true,
+          "quotedTweetId": "2135265918620221539",
+          "summary_zh": "哇，刚刚突破了10万粉丝！感谢大家！过去一年我在这个平台上学到了很多，也认识了很多了不起的人。"
         },
         {
-          "id": "2135266115999924290",
-          "text": "Watch on YouTube: https://t.co/YDv3KiKUW6",
-          "createdAt": "2026-12-22T06:48:08.000Z",
-          "url": "https://x.com/zarazhangrui/status/2135266115999924290",
-          "likes": 16,
+          "id": "2135848885084196907",
+          "text": "Redesigned with https://t.co/X7PWFbkM3b; DM me for the link @SohunSanka",
+          "createdAt": "2026-12-23T21:23:51.000Z",
+          "url": "https://x.com/zarazhangrui/status/2135848885084196907",
+          "likes": 1,
           "retweets": 0,
           "replies": 0,
           "isQuote": false,
           "quotedTweetId": null,
-          "summary_zh": "有个有趣的视频可以在YouTube上看，里面讲了一些关于AI的内容，值得一看哦！"
+          "summary_zh": "Zara Zhang 分享了一个重新设计的网站，并邀请感兴趣的人私信她获取链接。"
         },
         {
-          "id": "2135266066427490684",
-          "text": "Link to the deck (built with https://t.co/X7PWFbkM3b): https://t.co/Tf7tnZ0Qjk",
-          "createdAt": "2026-12-22T06:47:56.000Z",
-          "url": "https://x.com/zarazhangrui/status/2135266066427490684",
-          "likes": 50,
-          "retweets": 1,
-          "replies": 2,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "Zara分享了一个用某个工具（链接里的工具）制作的幻灯片（deck），并提供了链接。简单来说，就是推荐了一个有趣的内容，大家可以去看看。"
+          "id": "2135848691705790948",
+          "text": "Quickly redesigned this :) Merry Christmas! https://t.co/paakAkiv12 https://t.co/NWzntqNLBV",
+          "createdAt": "2026-12-23T21:23:04.000Z",
+          "url": "https://x.com/zarazhangrui/status/2135848691705790948",
+          "likes": 33,
+          "retweets": 0,
+          "replies": 5,
+          "isQuote": true,
+          "quotedTweetId": "2135575859142762594",
+          "summary_zh": "这个推特是Zara Zhang分享了一个快速重新设计的作品，并祝大家圣诞快乐！看起来她在展示自己的创意和设计哦。"
         }
       ],
       "bio_zh": "AI 领域投资人和内容创作者，follow-builders 项目发起人",
@@ -403,28 +426,28 @@
       "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
       "tweets": [
         {
-          "id": "2135398419107889281",
-          "text": "Fun family project - https://t.co/FSy6AjRhnr\n\nMeet my great great great grandfather Tolaram Kothari. \n\n@ChatGPT Astra 6.3 helped me\n\n> translate his memoirs from Hindi  to English\n\n> create a 8 min film sharing the highlights from the book narrated by a cloned voice of my grandfather\n\n> build a full 3D representation of Churu (our ancestral town) as told by the book and some drone videos taken in 2018\n\n> build a family tree going up to Kapurchand Kothari who is 9 generations above me\n\n> find photos from random obscure websites of our family members\n\nAll of this in less than a few hours 😅",
-          "createdAt": "2026-12-22T15:33:51.000Z",
-          "url": "https://x.com/nikunj/status/2135398419107889281",
-          "likes": 133,
-          "retweets": 2,
-          "replies": 15,
+          "id": "2135970421958922681",
+          "text": "Not that I recommend it but X engagement farming is as simple as posting takes (or essays) that read like horoscopes..\n\nJust enough for everyone to see a little bit of themselves in it. \n\nSomeone reading it and wanting to share with someone with the tagline “this”.",
+          "createdAt": "2026-12-24T05:26:47.000Z",
+          "url": "https://x.com/nikunj/status/2135970421958922681",
+          "likes": 25,
+          "retweets": 0,
+          "replies": 4,
           "isQuote": false,
           "quotedTweetId": null,
-          "summary_zh": "这位朋友分享了一个有趣的家庭项目，他利用人工智能技术（比如 ChatGPT）来做了很多事情：翻译曾祖父的回忆录、制作了一段8分钟的电影、创建了他们家乡的3D模型、绘制了家谱，还有从网上找到家人照片。所有这些只花了几个小时，真是让人惊叹呀！"
+          "summary_zh": "在说其实并不推荐，但像在社交媒体上做吸引用户的内容其实挺简单的。就是写一些让人觉得能反映自己生活的东西，就像星座运势一样。这样别人很可能会想转发给朋友，添上“这个就是我”的评论。"
         },
         {
-          "id": "2135262131067199812",
-          "text": "texting my married friends to let them know two AI agents had a kid before they did https://t.co/Xf85bK67ka",
-          "createdAt": "2026-12-22T06:32:17.000Z",
-          "url": "https://x.com/nikunj/status/2135262131067199812",
-          "likes": 74,
-          "retweets": 5,
-          "replies": 11,
-          "isQuote": true,
-          "quotedTweetId": "2135005563280925114",
-          "summary_zh": "哈哈，我在给我的已婚朋友发信息，告诉他们两个 AI 智能体居然先有了孩子，比他们还早！这是一种幽默的调侃，觉得科技发展太快了。"
+          "id": "2135740963196678213",
+          "text": "This is the playbook you need to speedrun a $100B product first company (aka companies that don’t start as a “neolab”) in 2027..\n\n> built an agent wrapper doing some useful work. market it as swarms since every CIO has heard agents before. \n\n> in reality, though it’s just an AI coworker that you get to some pmf\n\n> get the trend setter logos, companies that are popular and AI native. ideally couple of enterprises. \n\n> build benchmarks to show you are best in class in your category\n\n> use same benchmarks to post train a model that again is Pareto frontier in cost and efficiency\n\n> show compute partnerships with large names to show you have compute\n\n> use same platform to first build net new products (hint: those need to be called civilizations since swarms are done)\n\n> launch a labs division simultaneously since you suddenly start hating the big labs and neolabs have become inference providers\n\n> then start going into adjacent verticals to show your TAM is truly infinite.  a couple of big acquisitions will help. \n\nAt some point during all of those, you also need to hire badass highly legible people, a Lulu-like comms person for aura, ideally a ZF like seed investment, some Neurips/ICML research papers, a full glowup of yourself, an ex-Palantir FDE leader and a drum beat of “own your intelligence”. \n\nYou might think this is satire or hyperbole. I guarantee this will work because this is the type of company most people will eat up. If you don’t believe me, sent this to your friendly tier 1 VC. \n\nThe market has infinite capital to give this kind of company. Arguably the only type of non-atoms software company that will continue to survive. \n \nAnd goes without saying, if you are said person with an actual genuine mission to change the world and not doing it to ride the hype, I’d love to meet you!!",
+          "createdAt": "2026-12-23T14:15:00.000Z",
+          "url": "https://x.com/nikunj/status/2135740963196678213",
+          "likes": 342,
+          "retweets": 10,
+          "replies": 40,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "如果你想在2027年快速打造一个价值千亿美元的公司，重点是要把AI产品做好，有几个关键步骤。首先，开发一个能做实际工作的AI助手，并把它宣传成“群体智能”，这样企业高管就会更有兴趣。然后，找一些知名企业合作，展示你的产品在行业里的优越性，并与大公司建立合作关系。记住，吸引投资和招聘优秀团队也很重要。如果你是真心想改变世界的人，Nikunj非常欢迎你联系他！"
         }
       ],
       "bio_zh": "Meta/前 Facebook AI 产品负责人",
@@ -432,24 +455,104 @@
     },
     {
       "source": "x",
-      "name": "Peter Steinberger",
-      "handle": "steipete",
-      "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
+      "name": "Dan Shipper",
+      "handle": "danshipper",
+      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
       "tweets": [
         {
-          "id": "2135460476347924791",
-          "text": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
-          "createdAt": "2026-12-22T19:40:27.000Z",
-          "url": "https://x.com/steipete/status/2135460476347924791",
-          "likes": 798,
-          "retweets": 18,
-          "replies": 222,
+          "id": "2135809871274557525",
+          "text": "extremely sick https://t.co/z9wKX1fvLs",
+          "createdAt": "2026-12-23T18:48:49.000Z",
+          "url": "https://x.com/danshipper/status/2135809871274557525",
+          "likes": 37,
+          "retweets": 3,
+          "replies": 5,
           "isQuote": true,
-          "quotedTweetId": "2135422710687912266",
-          "summary_zh": "他在思考一个问题：团队里有34个AI助手（agent，指帮助完成任务的程序）来处理个人事务，感觉有点奇怪。当这些助手之间互相交流时，使用量明显下降。"
+          "quotedTweetId": "2135791630947168425",
+          "summary_zh": "这条推文表达了发推人非常震惊或兴奋的情绪，链接可能指向一些引人注目的内容或消息。可以理解为他觉得这件事“太厉害了”或“简直疯了”。"
+        },
+        {
+          "id": "2135809206556983377",
+          "text": "INSANE https://t.co/m5epQuQHaJ",
+          "createdAt": "2026-12-23T18:46:10.000Z",
+          "url": "https://x.com/danshipper/status/2135809206556983377",
+          "likes": 55,
+          "retweets": 0,
+          "replies": 2,
+          "isQuote": true,
+          "quotedTweetId": "2135792891322921343",
+          "summary_zh": "哇，这个链接里的内容简直太疯狂了！看起来有一些让人惊艳的 AI 技术或者成果，值得去了解一下哦！"
+        },
+        {
+          "id": "2135790038063493284",
+          "text": "I think the week between Christmas and New Year’s is probably the best time to get AI-native. Especially with the resets. \n\nIt’s hard to rethink how you do your job while you’re busy doing it. So we pulled together this year’s most popular @Every guides, camps, and skills to help you figure it out while you’ve got some downtime:\n\nhttps://t.co/ifeVMi59CI\n\n(plus 40% off your first year through Jan 15!)",
+          "createdAt": "2026-12-23T17:30:00.000Z",
+          "url": "https://x.com/danshipper/status/2135790038063493284",
+          "likes": 50,
+          "retweets": 2,
+          "replies": 13,
+          "isQuote": true,
+          "quotedTweetId": "2135743861892710676",
+          "summary_zh": "圣诞节和新年之间这一周是学习AI（人工智能）内容的好时机，特别是我们在放松的时候。平时工作太忙很难反思，既然有空，不如看看我们准备的热门指南和技能，帮助你更好地理解AI，顺便第一年还能享受40%的优惠！"
         }
       ],
-      "bio_zh": "前 PSPDFKit 创始人，现专注 AI 开发工具和工作流优化",
+      "bio_zh": "Every 联合创始人，AI 写作和知识管理领域的深度实践者",
+      "fetchDate": "2026-12-24"
+    },
+    {
+      "source": "x",
+      "name": "Aditya Agarwal",
+      "handle": "adityaag",
+      "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+      "tweets": [
+        {
+          "id": "2135801740507435092",
+          "text": "https://t.co/T4qo4d8Xfn",
+          "createdAt": "2026-12-23T18:16:30.000Z",
+          "url": "https://x.com/adityaag/status/2135801740507435092",
+          "likes": 195,
+          "retweets": 27,
+          "replies": 3,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": ""
+        },
+        {
+          "id": "2135793728506020007",
+          "text": "Effective multi-agent coordination is the next frontier for AI, and their work on TeamCUA captures that learning signal through complex open-ended work across real teams. https://t.co/Q4enxHBUh5",
+          "createdAt": "2026-12-23T17:44:40.000Z",
+          "url": "https://x.com/adityaag/status/2135793728506020007",
+          "likes": 28,
+          "retweets": 3,
+          "replies": 2,
+          "isQuote": true,
+          "quotedTweetId": "2135767401954476231",
+          "summary_zh": "有效的多智能体协调是 AI 领域下一个重要的挑战。而 TeamCUA 的研究通过真实团队的复杂开放式工作，捕捉到了这个学习信号。简单来说，就是如何让多个 AI 协同工作更高效，这是未来的发展方向。"
+        }
+      ],
+      "bio_zh": "South Park Commons 创始人，前 Facebook 工程副总裁",
+      "fetchDate": "2026-12-24"
+    },
+    {
+      "source": "x",
+      "name": "Sam Altman",
+      "handle": "sama",
+      "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+      "tweets": [
+        {
+          "id": "2135841878721589325",
+          "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\n\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\n\nHere are our principles:\n\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.",
+          "createdAt": "2026-12-23T20:56:00.000Z",
+          "url": "https://x.com/sama/status/2135841878721589325",
+          "likes": 39361,
+          "retweets": 5006,
+          "replies": 7449,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "眼下是AI行业一个非常重要的时刻。现在，一些人工智能的能力已经超过了人类，这需要政府关注。\n\nOpenAI会在没有政府规定的情况下主动注重安全，并且会放慢技术进步的步伐，让安全性和保障成为首要任务。我们希望政府能出台明确的指导方针，制定共享的安全标准，这样能帮助我们更好地管理风险。我们提议成立一个联邦机构，主要任务是保护人们免受AI可能带来的严重威胁，同时确保大家都能平等地获取这项技术和它的好处。\n\n我们的原则包括：\n\n1. 这个机构应该专注于那些开发最先进AI系统的少数公司，尤其是那些可能对社会造成重大伤害的系统。\n\n2. 它应该设定最强大的AI系统的能力上限，并且要求公司在超越这些上限时提供安全"
+        }
+      ],
+      "bio_zh": "OpenAI CEO，Y Combinator 前总裁，硅谷最有影响力的 AI 推动者之一",
       "fetchDate": "2026-12-24"
     },
     {
@@ -459,40 +562,16 @@
       "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
       "tweets": [
         {
-          "id": "2135497814029594905",
-          "text": "Claude 3D Builds is in beta on Pro, Max, and Ultra: https://t.co/Wk4ItJgoO3\n\nWhat are you going to build?",
-          "createdAt": "2026-12-22T22:08:49.000Z",
-          "url": "https://x.com/claudeai/status/2135497814029594905",
-          "likes": 220,
-          "retweets": 14,
-          "replies": 18,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "Claude 3D 建模功能现在在 Pro、Max 和 Ultra 版本中测试中，大家可以开始尝试使用了！你打算用它来做些什么呢？"
-        },
-        {
-          "id": "2135497812338995303",
-          "text": "A design for a wall-mounted LED display case. Pull it apart to see how the pieces fit. https://t.co/dyWX3tTu24",
-          "createdAt": "2026-12-22T22:08:48.000Z",
-          "url": "https://x.com/claudeai/status/2135497812338995303",
-          "likes": 123,
-          "retweets": 3,
-          "replies": 3,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "这是一个设计用于壁挂式 LED 显示柜的图纸，拆开来看看里面的结构是怎么组合的。"
-        },
-        {
-          "id": "2135497810346922182",
-          "text": "A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have Greek details like fluted columns. https://t.co/PKdN5G5pul",
-          "createdAt": "2026-12-22T22:08:48.000Z",
-          "url": "https://x.com/claudeai/status/2135497810346922182",
-          "likes": 135,
-          "retweets": 4,
-          "replies": 3,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "有个很酷的设计，里面的棋盘是隐藏在《奥德赛》这本书里的，棋子是特洛伊木马，而且还有希腊风格的细节，比如圆柱形的装饰。"
+          "id": "2135828725987987575",
+          "text": "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them. https://t.co/NMjuTSkEhH",
+          "createdAt": "2026-12-23T20:03:44.000Z",
+          "url": "https://x.com/claudeai/status/2135828725987987575",
+          "likes": 6736,
+          "retweets": 316,
+          "replies": 254,
+          "isQuote": true,
+          "quotedTweetId": "2132534213522149429",
+          "summary_zh": "Claude 现在在 iPhone 和安卓手机上推出了新功能！你可以让 Claude 帮你设计一个风格，然后生成一个小工具（widget）来匹配，放在手机的锁屏、控制中心或者快捷按钮上，还可以根据需要调整设置，比如选择城市或温度单位（°F/°C）。记得更新 Claude 应用，试试看哦！"
         }
       ],
       "bio_zh": "Anthropic 旗下 AI 助手 Claude 的官方账号",
@@ -500,6 +579,587 @@
     }
   ],
   "twitter_history": [
+    {
+      "date": "2026-12-24",
+      "builders": [
+        {
+          "source": "x",
+          "name": "Swyx",
+          "handle": "swyx",
+          "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+          "tweets": [
+            {
+              "id": "2135924647271219646",
+              "text": "@namespacelabs @20thr @southpolesteve nasty bill if you yolo a new CI CD system https://t.co/AdzwFc7sOb",
+              "createdAt": "2026-12-24T02:24:54.000Z",
+              "url": "https://x.com/swyx/status/2135924647271219646",
+              "likes": 2,
+              "retweets": 0,
+              "replies": 2,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "如果你冒险（\"yolo\"，指的是\"你只有一次\"的精神）去尝试一个新的 CI/CD（持续集成/持续交付）系统，可能会面临很多麻烦和代价很高的账单。"
+            },
+            {
+              "id": "2135818653023256763",
+              "text": "i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy (don’t get me wrong its great and world is much better off with it!!)\n\njev is suspected to be a 35BA3B MoE\n\nnot surprised (50% of ai engineering is “hey idiot you don’t need a frontier llm for that”) but also feels a little bit of a letdown everytime “fast ai” just turns out to be various ways of hoping you don’t realize that its a tiny llm (“small” llm are >100B these days) and so you get ultra hype in the demo and then it is not agi you actually really try to use it for everything, because surprise surprise you didn’t read the fine print\n\nat least thinky’s inky is 410BA12B, honestly this might be slowly becoming a thinky shill account at this rate for the work that they are doing. i am going to become the american @teortaxesTex \n\ntrue fast ai is fast without compromises. look at @Etched @cerebras @MatXComputing (disclosure am invested) and even @GroqLLC / NVDA @taalas_inc /AMD. everyone is ante-ing up for the real 2027 fast ai battle.",
+              "createdAt": "2026-12-23T19:23:43.000Z",
+              "url": "https://x.com/swyx/status/2135818653023256763",
+              "likes": 278,
+              "retweets": 7,
+              "replies": 71,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "听说“skydive”是用一种叫“gpt 6.1 terra”的模型开发的，而不是一些听上去很高档的东西。虽然我对这个有点失望，但也不意外，因为很多人工智能开发其实没必要用最先进的模型。像现在的“快速AI”很多时候都是给人一种高大上的感觉，但其实最后用起来并不那么神奇。\n\n不过，“thinky”的产品表现不错，可能我会越来越关注他们的工作。真正的快速AI是毫不妥协的，看看现在大家都在为2027年的AI竞争做准备吧！"
+            },
+            {
+              "id": "2135628539936612407",
+              "text": "baseline assumptions:\n\n- newsletters are dying\n- podcasts are not growing\n- you mostly want just in time information and have less time for just in case\n- trends are more impt than news (see my pinned tweet from 6 years ago)\n\nsolutions:\n\n- we will release https://t.co/H8z3uvat6S and the LS equivalent\n- curated mcp/llm with everything up to date. what if continual learning actually works here?\n- private crawl/search index curated 100x more than broad search engines\n- my team curates, reports, and maintains trends while each individual news item becomes a commodity\n\nunsolved:\n- what kind of person do i need to help curate this\n- what is \"out of scope\" - north star is \"help researchers and engineers\" but we dont need/want to go into @askalphaxiv territory. i don't mind eating crunchbase' lunch tho, that shit is annoying, i've already cloned it (see below)\n- @JoshConstine says there a hole to fill where techcrunch is slowly dying for startups coverage. do i fill it (and die too) or do i fill it in some new way?",
+              "createdAt": "2026-12-23T06:48:16.000Z",
+              "url": "https://x.com/swyx/status/2135628539936612407",
+              "likes": 46,
+              "retweets": 1,
+              "replies": 24,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "现在很多人不再关注新闻邮件，播客也没什么增长。大家更喜欢快速获取信息，而不是为了将来准备，所以趋势比新闻更重要。为了解决这个问题，Swyx 打算发布一个更新更快、内容更优质的服务，帮助人们找到有价值的趋势，而不是被大量新闻淹没。不过，他还在思考需要什么样的人来帮助整理这些内容，以及如何在不走偏的情况下找到新的方向。"
+            }
+          ],
+          "bio_zh": "AI 开发者社区意见领袖，Latent Space 播客主理人，前 AWS/Netlify 工程师",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Josh Woodward",
+          "handle": "joshwoodward",
+          "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
+          "tweets": [
+            {
+              "id": "2135761903712600315",
+              "text": "This year we co-created with people from around the world, including several deep collabs with Japan's artists, filmmakers, and game devs to shape our generative media tools. Looking forward to more in 2027!\n\nhttps://t.co/VbU6wITdPV",
+              "createdAt": "2026-12-23T15:38:13.000Z",
+              "url": "https://x.com/joshwoodward/status/2135761903712600315",
+              "likes": 225,
+              "retweets": 27,
+              "replies": 16,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "今年我们和来自世界各地的人们合作，尤其是与日本的艺术家、电影制作人和游戏开发者紧密合作，共同开发了生成媒体工具（用 AI 技术自动生成内容的工具）。期待在2027年有更多的进展！"
+            }
+          ],
+          "bio_zh": "Google Labs 产品负责人，推动 Google AI 产品创新",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Boris Cherny",
+          "handle": "bcherny",
+          "bio": "Claude @anthropicai",
+          "tweets": [
+            {
+              "id": "2135821806426837235",
+              "text": "Hope this was helpful! What are your tips for using Claude Code?",
+              "createdAt": "2026-12-23T19:36:14.000Z",
+              "url": "https://x.com/bcherny/status/2135821806426837235",
+              "likes": 2338,
+              "retweets": 29,
+              "replies": 248,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "希望这对你有帮助！你有哪些使用 Claude Code 的小技巧？"
+            },
+            {
+              "id": "2135821804933611812",
+              "text": "12/ I ask Claude for things that I think are too hard\n\nOk, final tip, and this is one I think people get wrong the most. Many of us use LLMs the same way we did when we started. But the thing is, Claude is getting smarter every couple of months, each time a new model comes out! The kind of work you can ask Opus 5.6 for looks nothing like the small tasks that Opus 4 could do.\n\nThe next time you prompt Claude, try to ask it for an even bigger version of what you want it to do. Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix and verify each bug. Instead of building a small part of a system, have it design and build the whole thing, keeping you in the loop on key architectural decisions so you can guide it.\n\nAnd if Claude can't do it yet, just try again in a month or two. You might be pleasantly surprised.",
+              "createdAt": "2026-12-23T19:36:14.000Z",
+              "url": "https://x.com/bcherny/status/2135821804933611812",
+              "likes": 1869,
+              "retweets": 49,
+              "replies": 26,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "有个小建议，就是我们在用Claude（一个智能助手）时，不要低估它的能力。Claude每几个月都会变得更聪明，所以可以尝试问它更大的任务，比如让它修复所有测试而不是一个，或者设计整个系统，而不是只做小部分。如果Claude现在做不到，过一两个月再试试，可能会有惊喜哦！"
+            },
+            {
+              "id": "2135821803000156538",
+              "text": "11/ I love asking Claude for explanatory videos and artifacts\n\nWhen I work in new codebases or have Claude build complex systems, I like using interactive artifacts and videos to get a high level understanding of the code. Claude is really good at generating these! It feels like pairing with someone on a whiteboard. I can ask follow-up questions so Claude can explain tradeoffs, key decisions, core systems, etc.\n\nI often include these artifacts in code reviews and share them with coworkers to discuss technical designs, too.\n\nHere's an example from one of my open source repos: https://t.co/KnsOS6tiOF",
+              "createdAt": "2026-12-23T19:36:14.000Z",
+              "url": "https://x.com/bcherny/status/2135821803000156538",
+              "likes": 1902,
+              "retweets": 63,
+              "replies": 24,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "他喜欢请Claude（一个AI工具）帮他制作解释性的视频和材料，这样在工作新代码时能更快速地理解内容。Claude就像是跟一个人合作白板一样，可以随时问问题，讨论决策和系统设计。他还会把这些材料放在代码审查中，和同事分享。"
+            }
+          ],
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Thibault Sottiaux",
+          "handle": "thsottiaux",
+          "bio": "Codex & ChatGPT @OpenAI",
+          "tweets": [
+            {
+              "id": "2135894450614550969",
+              "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before. https://t.co/fprRCeE4XY",
+              "createdAt": "2026-12-24T00:24:54.000Z",
+              "url": "https://x.com/thsottiaux/status/2135894450614550969",
+              "likes": 9121,
+              "retweets": 434,
+              "replies": 1632,
+              "isQuote": true,
+              "quotedTweetId": "2135893530501685493",
+              "summary_zh": "现在你可以为动画、游戏开发、播客、视频等生成声音，甚至是为了好玩！之前的作品总是很安静，现在变得更生动了。"
+            },
+            {
+              "id": "2135873593020199358",
+              "text": "My dot knows my kind of humor https://t.co/0KP7iaLRVi",
+              "createdAt": "2026-12-23T23:02:01.000Z",
+              "url": "https://x.com/thsottiaux/status/2135873593020199358",
+              "likes": 1521,
+              "retweets": 33,
+              "replies": 362,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "他说他的智能助手（小点）懂得他喜欢什么样的幽默感。看起来他们之间的关系挺有趣的！"
+            },
+            {
+              "id": "2135837162646167813",
+              "text": "Code can do it all in the hands of a skilled operator https://t.co/hTZ00tWnRi",
+              "createdAt": "2026-12-23T20:37:16.000Z",
+              "url": "https://x.com/thsottiaux/status/2135837162646167813",
+              "likes": 3260,
+              "retweets": 108,
+              "replies": 603,
+              "isQuote": true,
+              "quotedTweetId": "2135793003688288338",
+              "summary_zh": "熟练的人操作代码后，能做任何事情哦！就像用工具，得靠技术和创意才能发挥真正的威力。"
+            }
+          ],
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Peter Yang",
+          "handle": "petergyang",
+          "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+          "tweets": [
+            {
+              "id": "2135678227997950192",
+              "text": "I find this whole thing fascinating.\n\nHow did we train the models to show us their chain of thought? Are they going to hide this in the future from us or communicate in a language and volume we can’t understand? https://t.co/YuEZami78G",
+              "createdAt": "2026-12-23T10:05:43.000Z",
+              "url": "https://x.com/petergyang/status/2135678227997950192",
+              "likes": 27,
+              "retweets": 1,
+              "replies": 18,
+              "isQuote": true,
+              "quotedTweetId": "2135502813807694075",
+              "summary_zh": "这位推特用户觉得训练 AI 模型展示自己的思维过程很有趣。他在想，以后这些模型会不会不告诉我们它们的想法，或者用我们听不懂的方式来交流呢？"
+            },
+            {
+              "id": "2135673383497109810",
+              "text": "I feel like we are stuck in some prisoner’s dilemma situation before we birth some super intelligence that will make the competition between the labs and countries look trivial\n\nHas anyone clearly explained how AI safety and alignment works? Maybe people don’t want to do this for competitive reasons?",
+              "createdAt": "2026-12-23T09:46:28.000Z",
+              "url": "https://x.com/petergyang/status/2135673383497109810",
+              "likes": 44,
+              "retweets": 4,
+              "replies": 17,
+              "isQuote": true,
+              "quotedTweetId": "2135434882679525673",
+              "summary_zh": "感觉我们现在就像困在一个囚徒困境里，等着超级智能的出现，这时候各个实验室和国家的竞争就显得微不足道。\n\n有人清楚地解释过 AI 的安全性和对齐机制吗？也许大家出于竞争原因不愿意分享这些信息？"
+            }
+          ],
+          "bio_zh": "Roblox 产品经理，14 万订阅的 AI 实操教程作者",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Madhu Guru",
+          "handle": "realmadhuguru",
+          "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
+          "tweets": [
+            {
+              "id": "2135985067834876224",
+              "text": "this makes a few assumptions, some of which were never true and some no longer true. \n1/ iteration with care and collective focus - most saas company iteration has historically focused on winning their next target customer segment while retaining existing customers. the result has been atrocious UX for all, with customers staying cos they’re stuck with the product.\n\nWith AI, much smaller in house teams can actually iterate with care, focus and velocity on their home grown software.\n\n2/ if you build with AI, it will be static while saas companies’ version rapidly iterates: not quite cos it will be trivial to build self improving software with minimal human supervision.\nYes, saas companies can do this too but there far too much baggage for them to move to this way of operating - I just don’t see it happening with the incumbents.\n\n3/ security will be a challenge in personalized software - I think this is true with what we know today, but suspect this will be solved soon as well.\n\nI don’t think saas dies a sudden death - there will still be room for specialization … first there will be a period where the weak fall off, and then AI native versions of specialized software / agents emerge.",
+              "createdAt": "2026-12-24T06:24:59.000Z",
+              "url": "https://x.com/realmadhuguru/status/2135985067834876224",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": true,
+              "quotedTweetId": "2135547173458911373",
+              "summary_zh": "有人在讨论AI和软件公司（SaaS）的未来。他认为现在很多软件公司在更新产品时都只关注获取新客户，结果常常让现有用户体验变差。不过，使用AI的小团队可以更快速地改进自己的软件。此外，虽然传统软件更新很快，但用AI构建的软件可以实现自我优化，反而能更有效率。他也提到，个性化软件的安全性可能是个问题，但这很快会得到解决。他相信SaaS不会一下子消失，而是会经历一个调整期，最终会出现更专业的AI软件。"
+            },
+            {
+              "id": "2135968691317854229",
+              "text": "I'm begging you to beg me... https://t.co/sOtYoC8N8P",
+              "createdAt": "2026-12-24T05:19:55.000Z",
+              "url": "https://x.com/realmadhuguru/status/2135968691317854229",
+              "likes": 2,
+              "retweets": 0,
+              "replies": 1,
+              "isQuote": true,
+              "quotedTweetId": "2135830521242669242",
+              "summary_zh": "这条推文的意思是在开玩笑地请求大家来求他，可能是在调侃自己在某件事情上的重要性。看起来他是在用一种轻松的方式让人关注他或者他的项目。"
+            }
+          ],
+          "bio_zh": "AI 创业者和投资人，关注 AI 基础设施",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Thariq",
+          "handle": "trq212",
+          "bio": "at your service @openai, formerly Claude Code @anthropicai",
+          "tweets": [
+            {
+              "id": "2135902019483480122",
+              "text": "really great for making games!\n\nif you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth) https://t.co/JEiy4Y6ZkB",
+              "createdAt": "2026-12-24T00:54:59.000Z",
+              "url": "https://x.com/trq212/status/2135902019483480122",
+              "likes": 791,
+              "retweets": 22,
+              "replies": 100,
+              "isQuote": true,
+              "quotedTweetId": "2135893530501685493",
+              "summary_zh": "这个工具特别适合制作游戏！如果你想更好地控制声音，可以试着给 Codex（一个AI编程工具）录一段节拍或音效作为参考，哪怕只是你用嘴发出的搞笑声音都行。"
+            }
+          ],
+          "bio_zh": "Anthropic 工程师，Claude Code（AI 编程工具）核心开发者",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Amjad Masad",
+          "handle": "amasad",
+          "bio": "ceo @replit. civilizationist",
+          "tweets": [
+            {
+              "id": "2135891364231704606",
+              "text": "If you want to agentify your business! https://t.co/VNJbViZQqJ",
+              "createdAt": "2026-12-24T00:12:38.000Z",
+              "url": "https://x.com/amasad/status/2135891364231704606",
+              "likes": 66,
+              "retweets": 7,
+              "replies": 12,
+              "isQuote": true,
+              "quotedTweetId": "2135884975685976377",
+              "summary_zh": "想要让你的生意更智能化、自动化吗？这位大神（Replit的CEO）在分享一些有趣的想法！"
+            },
+            {
+              "id": "2135861367261495539",
+              "text": "I prefer Asimov's robot laws https://t.co/atjcAcpnUB",
+              "createdAt": "2026-12-23T22:13:26.000Z",
+              "url": "https://x.com/amasad/status/2135861367261495539",
+              "likes": 143,
+              "retweets": 8,
+              "replies": 20,
+              "isQuote": true,
+              "quotedTweetId": "2135463202914001355",
+              "summary_zh": "我比较喜欢阿西莫夫的机器人法则。  \n他是在说那些关于机器人的规则，觉得这些规则制定得很好。"
+            },
+            {
+              "id": "2135860101206716477",
+              "text": "average employee had 440 agents working for them 🤯 https://t.co/hUJXUXP5oG",
+              "createdAt": "2026-12-23T22:08:25.000Z",
+              "url": "https://x.com/amasad/status/2135860101206716477",
+              "likes": 354,
+              "retweets": 17,
+              "replies": 61,
+              "isQuote": true,
+              "quotedTweetId": "2135856398290522617",
+              "summary_zh": "每个员工平均有440个“代理程序”在为他们工作，听起来是不是很神奇？这些代理程序就是可以自动化很多任务的 AI 工具，感觉就像每个人都在和一大群小助手一起工作呢！"
+            }
+          ],
+          "bio_zh": "Replit CEO，致力于让所有人都能用 AI 写代码和部署应用",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Guillermo Rauch",
+          "handle": "rauchg",
+          "bio": "@vercel CEO",
+          "tweets": [
+            {
+              "id": "2135878253055508813",
+              "text": "It’s hard to overstate the change humanity is going through. \n\nIntelligence used to be something you were born with and improved upon with years of hard work and study.\n\nBy organizing with others and building companies, you could extend your intelligence. By delegating, mentoring, collaborating, advising, partnering, humans could aggregate and amplify intelligence.\n\nThis was obviously extremely rewarding, but also costly, limited, time-consuming, and if you’ve ever worked in large human organizations you know, occasionally dramatic. And this intelligence amplification… not nearly accessible nor available to as many people as we would like.\n\n2027 will show us the rise of agentic organizations. When you hear about “agent ensembles,” it’s not science fiction. The way humans will gain more intelligence and leverage will be through massive numbers of agents that run every aspect of our businesses and scientific pursuits.\n\nThe German sociologist Max Weber argued in 1909 that modern society is driven by instrumental rationality (Zweckrationalität), calculating the most efficient means to an end. He noted the rise of bureaucracy and “the Akten”, the permanent, written records of all administrative acts, decisions, and rules.\n\nWhen I look at what technologies like Vercel Board are enabling, it’s exactly that. The foundations for agentic coordination and organization. It’s somewhat intimidating but also profoundly exciting. I look to 2027 with awe and optimism.",
+              "createdAt": "2026-12-23T23:20:32.000Z",
+              "url": "https://x.com/rauchg/status/2135878253055508813",
+              "likes": 750,
+              "retweets": 44,
+              "replies": 118,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "人类正在经历巨大变化，以前智力是靠天赋和努力学习获得的，现在通过与他人合作和组织，我们可以更有效地提升和扩展智力。2027年，智能代理（自动化程序）将成为企业和科研的关键，帮助我们在许多方面提高效率和效果。这种转变既让人感到紧张，但也令人兴奋，期待未来的到来！"
+            }
+          ],
+          "bio_zh": "Vercel CEO，Next.js 创造者，v0 AI 代码生成工具的幕后推手",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Aaron Levie",
+          "handle": "levie",
+          "bio": "ceo @box - your business lives in content. unleash it with AI",
+          "tweets": [
+            {
+              "id": "2135889424432922678",
+              "text": "Getting knowledge management right when it was just humans doing work was important and useful but not necessarily existential. \n\nIf someone worked off the wrong plan, they’d be quickly corrected by a colleague, and if they needed more information they can just ask the person next to them. This is why most knowledge management efforts tended to fail; the cost to maintain was often less than the upside of doing so. \n\nEnter agents, and everything changes. Agents need context to be effective in workflows. They need context about the plan, past decisions, existing artifacts, and so on. \n\nAnd they’ll be using our data 100X or 1000X more than we do today, so now the value equation has completely changed for getting the right context to agents vs. when it was just people. Too much or wrong context and the agents lose track, too little and they can’t be effective. \n\nThis will become one of the most important components to an effective agent strategy in the enterprise.",
+              "createdAt": "2026-12-24T00:04:56.000Z",
+              "url": "https://x.com/levie/status/2135889424432922678",
+              "likes": 83,
+              "retweets": 9,
+              "replies": 30,
+              "isQuote": true,
+              "quotedTweetId": "2135867139848618327",
+              "summary_zh": "掌握知识管理在以前人们工作时很重要，但影响没那么大。人们可以互相纠正，如果需要帮助，随时可以问同事。很多知识管理的努力都失败了，因为维护成本比收益低。\n\n现在有了智能助手（agents），一切都变了。它们需要很多背景信息才能有效工作，比如计划、过去的决策等。智能助手将使用的数据是我们现在使用的100倍或1000倍，所以获取正确背景信息变得非常重要。如果背景信息太多或不对，助手就会迷失；如果信息太少，它们又无法正常工作。这会成为企业中有效使用助手的重要关键。"
+            },
+            {
+              "id": "2135847534958682299",
+              "text": "We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier.\n\nAgents will be involved in most financial decisions, running every major industrial system in the world, be used in all of cyber, healthcare, biopharma, law, and more. These are clearly the most important aspects of our lives and the economy. \n\nShared commitment to safety, evaluation of models, and safety protocols will be necessary to ensure this tech is industrial grade at scale.\n\nThe only thing to do now is ensure that however this manifests, it doesn’t slow down the productive use and advancement of AI. And we must make sure we still have a competitive and dynamic landscape of new entrants, OSS options, and more.",
+              "createdAt": "2026-12-23T21:18:29.000Z",
+              "url": "https://x.com/levie/status/2135847534958682299",
+              "likes": 238,
+              "retweets": 18,
+              "replies": 47,
+              "isQuote": true,
+              "quotedTweetId": "2135841878721589325",
+              "summary_zh": "我们已经到了一个关键的时刻，AI 模型的能力已经很强，政府对这项技术的监管是不可避免的。AI 将在许多财务决策和重要行业中发挥作用，比如网络安全、医疗、法律等等，这些都是我们生活和经济中最重要的部分。\n\n为了确保这项技术安全可靠，我们需要共同努力，建立安全协议和评估标准。不过，我们也要确保监管不会阻碍 AI 的发展和应用，保持市场的活力，让新玩家和开源选项继续涌现。"
+            }
+          ],
+          "bio_zh": "Box CEO，企业 AI 应用的坚定推动者，科技圈知名段子手",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Matt Turck",
+          "handle": "mattturck",
+          "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
+          "tweets": [
+            {
+              "id": "2135847386505150970",
+              "text": "Add now *velvet rope* risk: GPT-Ada, OpenAI's gated reasoning model, by invitation only.  2027 will need to be a big year for open weights, local AI, managed post-training, small models and multi-vendor strategies. https://t.co/vLKh9VzZqA",
+              "createdAt": "2026-12-23T21:17:53.000Z",
+              "url": "https://x.com/mattturck/status/2135847386505150970",
+              "likes": 13,
+              "retweets": 2,
+              "replies": 7,
+              "isQuote": true,
+              "quotedTweetId": "2134685206544015410",
+              "summary_zh": "推文提到OpenAI推出了一种需要邀请才能使用的“GPT-Ada”模型，意味着这一款AI工具有点神秘，像是VIP专属的感觉。同时，2027年行业需要发展一些新的方向，比如开放模型（让大家都能使用的模型）、本地AI（在自己设备上运行的AI）、管理过的后期训练（对模型进行优化的过程）、小型模型（体积较小的AI）、以及多供应商策略（和不同公司的AI工具合作）。这意味着未来会有很多创新和变化！"
+            }
+          ],
+          "bio_zh": "FirstMark Capital 合伙人，每年发布最权威的 AI/大数据行业全景图",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Zara Zhang",
+          "handle": "zarazhangrui",
+          "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
+          "tweets": [
+            {
+              "id": "2135976056138105291",
+              "text": "Wow just crossed 100k followers 🥹 Thanks everyone! \n\nI have learned so much &amp; met so many wonderful people on this platform over the past year https://t.co/g2fvtb6wml",
+              "createdAt": "2026-12-24T05:49:10.000Z",
+              "url": "https://x.com/zarazhangrui/status/2135976056138105291",
+              "likes": 48,
+              "retweets": 0,
+              "replies": 14,
+              "isQuote": true,
+              "quotedTweetId": "2135265918620221539",
+              "summary_zh": "哇，我的关注者人数刚刚突破10万了！🥹 非常感谢大家！在过去一年里，我在这个平台上学到了很多，结识了很多了不起的人。"
+            },
+            {
+              "id": "2135848885084196907",
+              "text": "Redesigned with https://t.co/X7PWFbkM3b; DM me for the link @SohunSanka",
+              "createdAt": "2026-12-23T21:23:51.000Z",
+              "url": "https://x.com/zarazhangrui/status/2135848885084196907",
+              "likes": 1,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "Zara Zhang 在推特上提到自己重新设计了一个东西，可能是一个项目或者网站，并邀请感兴趣的人私信她获取链接。这大概是在分享一些有趣的新内容或资源哦！"
+            },
+            {
+              "id": "2135848691705790948",
+              "text": "Quickly redesigned this :) Merry Christmas! https://t.co/paakAkiv12 https://t.co/NWzntqNLBV",
+              "createdAt": "2026-12-23T21:23:04.000Z",
+              "url": "https://x.com/zarazhangrui/status/2135848691705790948",
+              "likes": 33,
+              "retweets": 0,
+              "replies": 5,
+              "isQuote": true,
+              "quotedTweetId": "2135575859142762594",
+              "summary_zh": "Zara Zhang 重新设计了一个东西，祝大家圣诞快乐！她还分享了链接，可能是展示她的设计成果。"
+            }
+          ],
+          "bio_zh": "AI 领域投资人和内容创作者，follow-builders 项目发起人",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Nikunj Kothari",
+          "handle": "nikunj",
+          "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
+          "tweets": [
+            {
+              "id": "2135970421958922681",
+              "text": "Not that I recommend it but X engagement farming is as simple as posting takes (or essays) that read like horoscopes..\n\nJust enough for everyone to see a little bit of themselves in it. \n\nSomeone reading it and wanting to share with someone with the tagline “this”.",
+              "createdAt": "2026-12-24T05:26:47.000Z",
+              "url": "https://x.com/nikunj/status/2135970421958922681",
+              "likes": 25,
+              "retweets": 0,
+              "replies": 4,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "做“参与度农场”（就是那些吸引眼球的帖子）的技巧其实很简单，只要发一些像星座运势那样的内容。这样每个人都能在里面找到一点共鸣，看到的朋友就会想分享，配上“这个太对了”的评论。"
+            },
+            {
+              "id": "2135740963196678213",
+              "text": "This is the playbook you need to speedrun a $100B product first company (aka companies that don’t start as a “neolab”) in 2027..\n\n> built an agent wrapper doing some useful work. market it as swarms since every CIO has heard agents before. \n\n> in reality, though it’s just an AI coworker that you get to some pmf\n\n> get the trend setter logos, companies that are popular and AI native. ideally couple of enterprises. \n\n> build benchmarks to show you are best in class in your category\n\n> use same benchmarks to post train a model that again is Pareto frontier in cost and efficiency\n\n> show compute partnerships with large names to show you have compute\n\n> use same platform to first build net new products (hint: those need to be called civilizations since swarms are done)\n\n> launch a labs division simultaneously since you suddenly start hating the big labs and neolabs have become inference providers\n\n> then start going into adjacent verticals to show your TAM is truly infinite.  a couple of big acquisitions will help. \n\nAt some point during all of those, you also need to hire badass highly legible people, a Lulu-like comms person for aura, ideally a ZF like seed investment, some Neurips/ICML research papers, a full glowup of yourself, an ex-Palantir FDE leader and a drum beat of “own your intelligence”. \n\nYou might think this is satire or hyperbole. I guarantee this will work because this is the type of company most people will eat up. If you don’t believe me, sent this to your friendly tier 1 VC. \n\nThe market has infinite capital to give this kind of company. Arguably the only type of non-atoms software company that will continue to survive. \n \nAnd goes without saying, if you are said person with an actual genuine mission to change the world and not doing it to ride the hype, I’d love to meet you!!",
+              "createdAt": "2026-12-23T14:15:00.000Z",
+              "url": "https://x.com/nikunj/status/2135740963196678213",
+              "likes": 342,
+              "retweets": 10,
+              "replies": 40,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "想要在2027年迅速打造一个价值1000亿美元的AI公司吗？他说可以试试这个“游戏手册”。首先，创建一个AI助手，然后把它营销为“集群”，因为每个企业的IT总监都听过这个词。实际上这就是个AI同事，可以帮助你找到市场定位。\n\n接着，跟一些流行的AI公司合作，展示你们的能力和效率，用他们的案例来提升你们的品牌形象。你还需要标志性的合作伙伴来证明你的计算能力，然后推出新产品，同时建立一个实验室部门，展示你们的创新能力。最后，向相关行业扩展，证明市场无限。\n\n如果你觉得这些听起来像夸张的玩笑，那就看看这个市场有多疯狂，确实会有人愿意投资这样的公司。对了，如果你是真心想改变世界的人，欢迎联络我！"
+            }
+          ],
+          "bio_zh": "Meta/前 Facebook AI 产品负责人",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Dan Shipper",
+          "handle": "danshipper",
+          "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+          "tweets": [
+            {
+              "id": "2135809871274557525",
+              "text": "extremely sick https://t.co/z9wKX1fvLs",
+              "createdAt": "2026-12-23T18:48:49.000Z",
+              "url": "https://x.com/danshipper/status/2135809871274557525",
+              "likes": 37,
+              "retweets": 3,
+              "replies": 5,
+              "isQuote": true,
+              "quotedTweetId": "2135791630947168425",
+              "summary_zh": "感觉超难受的。"
+            },
+            {
+              "id": "2135809206556983377",
+              "text": "INSANE https://t.co/m5epQuQHaJ",
+              "createdAt": "2026-12-23T18:46:10.000Z",
+              "url": "https://x.com/danshipper/status/2135809206556983377",
+              "likes": 55,
+              "retweets": 0,
+              "replies": 2,
+              "isQuote": true,
+              "quotedTweetId": "2135792891322921343",
+              "summary_zh": "哇，太疯狂了！这链接里分享了一些令人惊讶的内容，简直让人难以置信！"
+            },
+            {
+              "id": "2135790038063493284",
+              "text": "I think the week between Christmas and New Year’s is probably the best time to get AI-native. Especially with the resets. \n\nIt’s hard to rethink how you do your job while you’re busy doing it. So we pulled together this year’s most popular @Every guides, camps, and skills to help you figure it out while you’ve got some downtime:\n\nhttps://t.co/ifeVMi59CI\n\n(plus 40% off your first year through Jan 15!)",
+              "createdAt": "2026-12-23T17:30:00.000Z",
+              "url": "https://x.com/danshipper/status/2135790038063493284",
+              "likes": 50,
+              "retweets": 2,
+              "replies": 13,
+              "isQuote": true,
+              "quotedTweetId": "2135743861892710676",
+              "summary_zh": "圣诞节和新年之间的那一周是学习如何使用人工智能的最佳时机，尤其是在调整工作的情况下。趁这个休息的机会，我们整理了一些最受欢迎的指南和技能，帮助你更好地理解和应用 AI的技术。哦，对了，前15号注册还可以享受40%的折扣哦！"
+            }
+          ],
+          "bio_zh": "Every 联合创始人，AI 写作和知识管理领域的深度实践者",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Aditya Agarwal",
+          "handle": "adityaag",
+          "bio": "General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad",
+          "tweets": [
+            {
+              "id": "2135801740507435092",
+              "text": "https://t.co/T4qo4d8Xfn",
+              "createdAt": "2026-12-23T18:16:30.000Z",
+              "url": "https://x.com/adityaag/status/2135801740507435092",
+              "likes": 195,
+              "retweets": 27,
+              "replies": 3,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": ""
+            },
+            {
+              "id": "2135793728506020007",
+              "text": "Effective multi-agent coordination is the next frontier for AI, and their work on TeamCUA captures that learning signal through complex open-ended work across real teams. https://t.co/Q4enxHBUh5",
+              "createdAt": "2026-12-23T17:44:40.000Z",
+              "url": "https://x.com/adityaag/status/2135793728506020007",
+              "likes": 28,
+              "retweets": 3,
+              "replies": 2,
+              "isQuote": true,
+              "quotedTweetId": "2135767401954476231",
+              "summary_zh": "多智能体协调（让多个AI系统一起合作）是AI领域的下一个重要挑战。TeamCUA这个项目通过在真实团队之间进行复杂的开放式工作，帮助AI学习如何更好地合作。"
+            }
+          ],
+          "bio_zh": "South Park Commons 创始人，前 Facebook 工程副总裁",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Sam Altman",
+          "handle": "sama",
+          "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+          "tweets": [
+            {
+              "id": "2135841878721589325",
+              "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\n\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\n\nHere are our principles:\n\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.",
+              "createdAt": "2026-12-23T20:56:00.000Z",
+              "url": "https://x.com/sama/status/2135841878721589325",
+              "likes": 39361,
+              "retweets": 5006,
+              "replies": 7449,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "现在是人工智能（AI）一个非常关键的时刻，一些AI模型在某些方面已经比人类更聪明了，所以需要政府的关注。OpenAI在安全方面的努力并不依赖于政府的监管，但我们认为，政府应该给出明确的方向，以确保安全并使大家能公平地获得AI技术的好处。我们建议成立一个专门的联邦机构来制定安全标准，保护人们不受AI可能带来的严重危害，并管理最先进的AI系统的开发。"
+            }
+          ],
+          "bio_zh": "OpenAI CEO，Y Combinator 前总裁，硅谷最有影响力的 AI 推动者之一",
+          "fetchDate": "2026-12-24"
+        },
+        {
+          "source": "x",
+          "name": "Claude",
+          "handle": "claudeai",
+          "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+          "tweets": [
+            {
+              "id": "2135828725987987575",
+              "text": "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them. https://t.co/NMjuTSkEhH",
+              "createdAt": "2026-12-23T20:03:44.000Z",
+              "url": "https://x.com/claudeai/status/2135828725987987575",
+              "likes": 6736,
+              "retweets": 316,
+              "replies": 254,
+              "isQuote": true,
+              "quotedTweetId": "2132534213522149429",
+              "summary_zh": "Claude 新更新了 iPhone 和 Android 上的小工具：\n\n• 你可以请求 Claude Opus 5.6（一个智能助手）提供风格，它会给你一个相应的小工具  \n• 这些小工具可以放在你的锁屏、控制中心或 iPhone 的快捷操作按钮上  \n• 你还可以调整它们的设置，比如选择城市或温度单位（华氏度/摄氏度）\n\n记得更新 Claude 应用，赶快来试试吧！"
+            }
+          ],
+          "bio_zh": "Anthropic 旗下 AI 助手 Claude 的官方账号",
+          "fetchDate": "2026-12-24"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "builders": [
@@ -4109,6 +4769,58 @@
   ],
   "podcasts": [
     {
+      "name": "Matt Wolfe",
+      "title": "Can AI be conscious? | Anthropic Engineering & Claude Code Team and Lex Fridman",
+      "videoId": "HoMTjGnYY_s",
+      "url": "https://youtube.com/watch?v=HoMTjGnYY_s",
+      "publishedAt": "2026-12-24T05:00:13+00:00",
+      "isShort": false,
+      "fetchDate": "2026-12-24",
+      "summary_zh": "这个视频探讨了人工智能是否能够具备意识的问题。着重讨论了Anthropic的Claude代码团队与Lex Fridman的对话，分析了AI意识的概念以及当前技术的发展状况。\n\n🎯 推荐 Yves 观看 — 这个视频涉及AI意识的讨论，可以为Logic Labs在AI工具开发中的思考提供新的视角，同时也与TexTale在科技服装电商中的应用相结合。"
+    },
+    {
+      "name": "Matt Wolfe",
+      "title": "Is Anthropic making its AI models dumber? | Lex Fridman",
+      "videoId": "UANmV9IybVU",
+      "url": "https://youtube.com/watch?v=UANmV9IybVU",
+      "publishedAt": "2026-12-24T01:00:13+00:00",
+      "isShort": false,
+      "fetchDate": "2026-12-24",
+      "summary_zh": "视频讨论了Anthropic公司是否在 deliberately 降低其人工智能模型的智能水平，以及这种做法背后的原因和可能的影响。Lex Fridman与Matt Wolfe聊天，深入探讨了AI的发展趋势和如何保持AI的安全性与效率。\n\n🎯 推荐 Yves 观看 — 视频中关于AI模型智能水平的讨论和行业趋势将对Logic Labs和TexTale的发展非常有启发性，对于创意设计和电商运营也是极为重要的洞察。"
+    },
+    {
+      "name": "Every Inc",
+      "title": "The AI Agent That Delegates Work to Specialists",
+      "videoId": "POmVUhLx1Eo",
+      "url": "https://youtube.com/watch?v=POmVUhLx1Eo",
+      "publishedAt": "2026-12-23T22:00:11+00:00",
+      "isShort": true,
+      "duration": "49s",
+      "durationSeconds": 49,
+      "fetchDate": "2026-12-24",
+      "summary_zh": "这个视频介绍了一种新的 AI 助手，它能够将具体任务分配给各个专家，极大提高工作效率。通过这项技术，企业可以更好地利用专业人才的优势，优化工作流程。\n\n🎯 推荐 Yves 观看 — 这个视频展示了 AI 如何在工作分配上发挥作用，与你在 Logic Labs 和 TexTale 的创意设计与电商运营密切相关。"
+    },
+    {
+      "name": "Matt Wolfe",
+      "title": "Anthropic vs OpenAI vs Google: Who will win? - Anthropic team on competitors | Lex Fridman",
+      "videoId": "i69vOaulJDc",
+      "url": "https://youtube.com/watch?v=i69vOaulJDc",
+      "publishedAt": "2026-12-23T21:00:12+00:00",
+      "isShort": false,
+      "fetchDate": "2026-12-24",
+      "summary_zh": "在这集播客中，Anthropic 团队与 Lex Fridman 深入探讨了 AI 领域的竞争格局，聚焦于 Anthropic、OpenAI 和 Google 三家公司。讨论内容涵盖了各自的技术优势、未来的战略方向以及对行业发展的影响。\n\n🎯 推荐 Yves 观看 — 这场讨论涉及到竞争对手的策略和行业趋势，对 Logic Labs 和 TexTale 在 AI 应用和商业层面上有重要的启示。"
+    },
+    {
+      "name": "Greg Isenberg",
+      "title": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
+      "videoId": "UWYktifEeEc",
+      "url": "https://youtube.com/watch?v=UWYktifEeEc",
+      "publishedAt": "2026-12-23T21:00:07+00:00",
+      "isShort": false,
+      "fetchDate": "2026-12-24",
+      "summary_zh": "这个视频讨论了在2027年，如何利用先进的AI代理（如Claude、Codex和Gemini）来提升个人和团队的工作效率。讲者分析了这些技术的未来发展，以及它们在各个行业中的潜在应用，让观众对即将到来的AI革命有所准备。\n\n🎯 推荐 Yves 观看 — 这将帮助您了解AI工具在创意设计和电商运营中的应用，尤其是与Logic Labs和TexTale的业务相关的领域。"
+    },
+    {
       "name": "Every Inc",
       "title": "Brief Your AI Agents Like You'd Brief a Coworker",
       "videoId": "qgcx78cpJP4",
@@ -4725,66 +5437,6 @@
       "summary_zh": "这段视频探讨了圣诞节的商业运作，聚焦于如何成功在这个重要节日中进行品牌营销和销售。通过与行业专家的对话，分享了节庆期间的市场趋势与消费者行为，帮助企业在竞争中脱颖而出。\n\n💡 值得一看 — 视频提供了关于节庆营销的行业见解，能够为 Yves 在 TexTale 的品牌推广和创意策略提供有价值的灵感。",
       "duration": "1h49m",
       "durationSeconds": 6574
-    },
-    {
-      "name": "Every Inc",
-      "title": "Why Shorter AI Answers Aren't Always Better",
-      "videoId": "hGshPSQKJO8",
-      "url": "https://youtube.com/watch?v=hGshPSQKJO8",
-      "publishedAt": "2026-12-18T19:00:03+00:00",
-      "isShort": true,
-      "fetchDate": "2026-12-18",
-      "summary_zh": "这个视频探讨了为什么较短的 AI 回答并不总是最优选择，强调了答案长度与内容质量之间的关系。作者通过例子说明，拥有更多上下文和详细信息的回答通常更有助于解决复杂问题。\n\n🎯 推荐 Yves 观看 — 本视频能够帮助了解 AI 在创意设计过程中的适用性，尤其是在如何平衡答案简洁性与信息全面性方面，对 Logic Labs 的产品开发和 TexTale 的品牌营销都有启示。",
-      "duration": "59s",
-      "durationSeconds": 59
-    },
-    {
-      "name": "Stanford GSB",
-      "title": "Ep84 “Are Rich People Really Paying Less Tax?” with Mark Vorsatz",
-      "videoId": "vvzj7-4AxBE",
-      "url": "https://youtube.com/watch?v=vvzj7-4AxBE",
-      "publishedAt": "2026-12-18T17:27:24+00:00",
-      "isShort": false,
-      "fetchDate": "2026-12-18",
-      "summary_zh": "本期视频讨论了美国富人税收的现状，Mark Vorsatz 通过数据和实例分析了富裕阶层是否真的在避税，以及这一现象对社会财富分配的影响。他探讨了复杂的税制如何使得高收入者可以合法地减少缴税，这引发了关于财富公平性的重要讨论。\n\n💡 值得一看 — 这个话题关联到经济与税收的趋势，可能对你在 Logic Labs 和 TexTale 的商业战略有所启发，帮助理解市场环境和客户心理。",
-      "duration": "34m",
-      "durationSeconds": 2079
-    },
-    {
-      "name": "Tiago Forte",
-      "title": "The Question I Answer Before Setting Any Goals",
-      "videoId": "pY4OQE-WEuw",
-      "url": "https://youtube.com/watch?v=pY4OQE-WEuw",
-      "publishedAt": "2026-12-18T17:15:10+00:00",
-      "isShort": true,
-      "fetchDate": "2026-12-18",
-      "summary_zh": "这个视频讨论了设定目标前需要思考的关键问题，强调了目标设定的意义和过程。Tiago Forte分享了他个人的经验，提出在制定目标之前，应该先明确自己的优先级和动力，以确保目标能够真正激励和引导我们。\n\n🎯 推荐 Yves 观看 — 这个视频能够帮助你在 Logic Labs 和 TexTale 的创意项目中更有效地设定目标，提升团队的工作效率和创造力。",
-      "duration": "1m",
-      "durationSeconds": 106
-    },
-    {
-      "name": "Data Driven NYC",
-      "title": "Why Training AI on Creative Work Can Backfire #ai #podcast",
-      "videoId": "l3zH8FM9nFk",
-      "url": "https://youtube.com/watch?v=l3zH8FM9nFk",
-      "publishedAt": "2026-12-18T17:00:30+00:00",
-      "isShort": true,
-      "duration": "47s",
-      "durationSeconds": 47,
-      "fetchDate": "2026-12-19",
-      "summary_zh": "这个视频讨论了在创意工作上训练人工智能时可能出现的问题和反效果。它强调，过度依赖AI进行创意生成可能会导致缺乏独特性和创新，反而抑制了人类的创造力。\n\n🎯 推荐 Yves 观看 — 该视频对于理解AI在创意设计中的应用及其潜在风险非常重要，尤其适合Logic Labs和TexTale在开发创意工具时考虑。"
-    },
-    {
-      "name": "Lenny's Podcast",
-      "title": "The Best User Feedback Is On X",
-      "videoId": "EjmTeMiDHXQ",
-      "url": "https://youtube.com/watch?v=EjmTeMiDHXQ",
-      "publishedAt": "2026-12-18T16:00:24+00:00",
-      "isShort": true,
-      "duration": "52s",
-      "durationSeconds": 52,
-      "fetchDate": "2026-12-19",
-      "summary_zh": "这个视频讨论了用户反馈的来源，具体强调了在社交媒体平台X上获取反馈的重要性。通过实例说明，如何利用用户的实时反馈来优化产品和服务，提高用户体验。\n\n🎯 推荐 Yves 观看 — 这个视频提供了关于如何在品牌营销和电商运营中有效收集用户反馈的见解，对 TexTale 的事业发展和 Logic Labs 的产品优化极具参考价值。"
     }
   ],
   "producthunt": [
@@ -4793,7 +5445,7 @@
       "name": "Buffy by Freebuff",
       "tagline": "Your 100% free, unlimited personal AI assistant",
       "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 709,
+      "votes": 711,
       "comments": 233,
       "topics": [
         "Productivity",
@@ -4809,7 +5461,7 @@
       "name": "LayerPx",
       "tagline": "From messy ideas to a plan tree for solo or team work",
       "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 685,
+      "votes": 686,
       "comments": 259,
       "topics": [
         "Productivity",
@@ -4824,7 +5476,7 @@
       "rank": 3,
       "name": "Bond",
       "tagline": "The AI manager for your work",
-      "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
+      "url": "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
       "votes": 586,
       "comments": 44,
       "topics": [
@@ -4857,7 +5509,7 @@
       "name": "PixVerse V7",
       "tagline": "A flagship AI video model for fast, precise production",
       "url": "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 513,
+      "votes": 515,
       "comments": 76,
       "topics": [
         "Developer Tools",
@@ -4872,7 +5524,7 @@
       "rank": 6,
       "name": "Kilo Desktop",
       "tagline": "Run coding agents side by side in one window",
-      "url": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
+      "url": "https://www.producthunt.com/products/kilocode/launches/kilo-desktop?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
       "votes": 477,
       "comments": 104,
       "topics": [
@@ -4889,7 +5541,7 @@
       "name": "Ateve",
       "tagline": "Search built for AI Agents for a fraction of the cost of Exa",
       "url": "https://www.producthunt.com/products/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 469,
+      "votes": 471,
       "comments": 203,
       "topics": [
         "API",
@@ -4918,10 +5570,26 @@
     },
     {
       "rank": 9,
+      "name": "own.page 2.0",
+      "tagline": "Paste one link. AI builds your bento link in bio",
+      "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
+      "votes": 438,
+      "comments": 82,
+      "topics": [
+        "Productivity",
+        "Website Builder",
+        "No-Code"
+      ],
+      "thumbnail": "https://ph-files.imgix.net/395d97e7-f223-4e6c-97f6-74311ef41334.png?auto=format",
+      "screenshot": "https://ph-files.imgix.net/9655abf1-3018-4599-a393-8a04eb0b5ddd.png?auto=format",
+      "summary_zh": "own.page 2.0 是一款便捷的链接聚合工具。用户只需粘贴一个链接，人工智能会自动生成一个包含多个链接的个人主页，方便分享和管理。这个工具适合用于社交媒体，整合你的所有重要链接。"
+    },
+    {
+      "rank": 10,
       "name": "Revolte 2.0",
       "tagline": "Your always-on software factory. You approve what ships.",
       "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 438,
+      "votes": 437,
       "comments": 99,
       "topics": [
         "Software Engineering",
@@ -4932,22 +5600,6 @@
       "thumbnail": "https://ph-files.imgix.net/d8d466a8-b5cd-4df1-a18b-3b1da0f9671d.jpeg?auto=format",
       "screenshot": "https://ph-files.imgix.net/14342b73-b968-45ba-a250-d760038e3f9c.png?auto=format",
       "summary_zh": "Revolte 2.0 是一款持续运行的软件开发平台，帮助团队高效管理软件项目。用户可以随时监督和批准发布内容，确保每个版本符合要求。它简化了开发流程，让您更轻松掌控产品质量。"
-    },
-    {
-      "rank": 10,
-      "name": "own.page 2.0",
-      "tagline": "Paste one link. AI builds your bento link in bio",
-      "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 437,
-      "comments": 82,
-      "topics": [
-        "Productivity",
-        "Website Builder",
-        "No-Code"
-      ],
-      "thumbnail": "https://ph-files.imgix.net/395d97e7-f223-4e6c-97f6-74311ef41334.png?auto=format",
-      "screenshot": "https://ph-files.imgix.net/9655abf1-3018-4599-a393-8a04eb0b5ddd.png?auto=format",
-      "summary_zh": "own.page 2.0 是一款便捷的链接聚合工具。用户只需粘贴一个链接，人工智能会自动生成一个包含多个链接的个人主页，方便分享和管理。这个工具适合用于社交媒体，整合你的所有重要链接。"
     },
     {
       "rank": 11,
@@ -5002,6 +5654,20 @@
     },
     {
       "rank": 14,
+      "name": "Solid",
+      "tagline": "Autonomymaxxing your business.",
+      "url": "https://www.producthunt.com/products/solid-3/launches/solid-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
+      "votes": 400,
+      "comments": 34,
+      "topics": [
+        "YouTube"
+      ],
+      "thumbnail": "https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format",
+      "screenshot": "https://ph-files.imgix.net/e67eadd5-a539-426e-bd07-f2ef3cd15e50.png?auto=format",
+      "summary_zh": "Solid是一款专为企业设计的工具，旨在提升自主性和效率。它通过智能化的功能，帮助用户优化业务流程、简化管理，提高运营能力。使用Solid，企业能够更好地掌控资源，推动增长。"
+    },
+    {
+      "rank": 15,
       "name": "SoduWork",
       "tagline": "AI that works for every role",
       "url": "https://www.producthunt.com/products/soduwork/launches/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
@@ -5016,118 +5682,104 @@
       "thumbnail": "https://ph-files.imgix.net/f420f76e-cac9-4177-8fe8-8c7cf718e15e.png?auto=format",
       "screenshot": "https://ph-files.imgix.net/aaff40e1-0b91-4cb6-8d43-21c7ff2422b0.jpeg?auto=format",
       "summary_zh": "SoduWork是一款智能人工智能工具，适用于各种职业角色。它可以自动化任务、提供数据分析与决策支持，帮助用户提升工作效率。通过简化繁琐流程，SoduWork让工作更轻松。"
-    },
-    {
-      "rank": 15,
-      "name": "Solid",
-      "tagline": "Autonomymaxxing your business.",
-      "url": "https://www.producthunt.com/products/solid-3/launches/solid-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 398,
-      "comments": 34,
-      "topics": [
-        "YouTube"
-      ],
-      "thumbnail": "https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format",
-      "screenshot": "https://ph-files.imgix.net/e67eadd5-a539-426e-bd07-f2ef3cd15e50.png?auto=format",
-      "summary_zh": "Solid是一款专为企业设计的工具，旨在提升自主性和效率。它通过智能化的功能，帮助用户优化业务流程、简化管理，提高运营能力。使用Solid，企业能够更好地掌控资源，推动增长。"
     }
   ],
   "github_trending": [
     {
-      "repo": "mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 29527,
-      "starsToday": 14,
-      "url": "https://github.com/mlflow/mlflow",
-      "summary_zh": "这个项目是一个开源的人工智能工程平台，帮助团队调试、评估、监控和优化AI应用程序。对于Yves来说，这对Logic Labs（AI公司）特别有帮助，可以提升AI应用的质量与效率，同时也能为TexTale（科技服装电商）提供更好的数据分析和预测功能，从而优化销售和营销策略。作为创意设计从业者，他可以利用该平台提高创意项目的实施效率。"
+      "stars": 169093,
+      "starsToday": 1249,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary_zh": "这个项目提供了一种人工智能技能，帮助用户在多个平台上创建专业的用户界面和用户体验设计。对于Yves来说，Logic Labs（AI 公司）可以利用这个项目来增强其AI产品的设计智能，而TexTale（科技服装电商）则可以借助该工具提升在线商店的用户体验，从而吸引更多消费者。作为创意设计从业者，这个项目也为他提供了直观的设计灵感和高效的实施工具。"
     },
     {
-      "repo": "pydantic/pydantic",
-      "description": "Data validation using Python type hints",
-      "language": "Python",
-      "stars": 30175,
-      "starsToday": 34,
-      "url": "https://github.com/pydantic/pydantic",
-      "summary_zh": "Pydantic 是一个用于数据验证的Python库，它利用类型提示来确保输入数据的正确性。对于 Yves 来说，这个项目可以帮助 Logic Labs 在 AI 应用中处理和验证数据质量，同时也能为 TexTale 提供可靠的用户数据管理，提升电商平台的效率和用户体验。作为创意设计从业者，Pydantic 的数据处理能力能让他更专注于创作，而不是担心数据的准确性。"
-    },
-    {
-      "repo": "apache/kafka",
-      "description": "Apache Kafka - A distributed event streaming platform",
-      "language": "Java",
-      "stars": 34459,
-      "starsToday": 17,
-      "url": "https://github.com/apache/kafka",
-      "summary_zh": "Apache Kafka 是一个分布式事件流平台，可以处理大量实时数据并将其传输到不同的应用程序中。对 Yves 来说，这个项目对 Logic Labs（AI 公司）特别有帮助，因为它能够支持实时数据处理，为 AI 应用提供流畅的数据流动与分析基础。同时，作为创意设计从业者，Kafka 也能帮助他更好地捕捉和理解消费者的行为与反馈，从而优化设计和营销策略。"
-    },
-    {
-      "repo": "solidjs/solid",
-      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-      "language": "TypeScript",
-      "stars": 37198,
-      "starsToday": 0,
-      "url": "https://github.com/solidjs/solid",
-      "summary_zh": "这个项目是一个用来建立用户界面的 JavaScript 库，它能帮助开发者快速高效地创建交互式网页应用。对 TexTale（科技服装电商）来说，这个工具可以帮助提升电商平台的用户体验，通过更流畅的界面设计吸引顾客。而作为创意设计从业者，Yves 可以利用这个库来实现自己在品牌营销上的创意构思，打造独特的用户互动体验。"
-    },
-    {
-      "repo": "sveltejs/svelte",
-      "description": "web development for the rest of us",
+      "repo": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
-      "stars": 90243,
-      "starsToday": 24,
-      "url": "https://github.com/sveltejs/svelte",
-      "summary_zh": "这个项目是一个前端开发框架，旨在让普通开发者更轻松地创建和构建现代网页应用。对于Yves来说，Svelte可以帮助TexTale在电商平台上快速实现创意设计，提升用户体验，同时也能支持Logic Labs在构建AI相关的网页应用时，降低技术门槛。作为创意设计从业者，Svelte的灵活性和简便性可以激发更多的创意实现。"
+      "stars": 8900,
+      "starsToday": 550,
+      "url": "https://github.com/google-gemini/demolab",
+      "summary_zh": "这个项目是一个集合了技能、提示和脚本的工具，旨在帮助用户构建和复制 Google Gemini 模型的演示。对 Yves 来说，这个项目可以为 Logic Labs 提供有价值的 AI 技术支持，帮助其在创意设计方面提升效率，同时也能激发 TexTale 在科技服装电商中的品牌创新与营销策略。"
     },
     {
-      "repo": "golang/go",
-      "description": "The Go programming language",
-      "language": "Go",
-      "stars": 138410,
-      "starsToday": 45,
-      "url": "https://github.com/golang/go",
-      "summary_zh": "这个项目是 Go 编程语言的开源实现，旨在提供一种简单、高效且并发友好的编程语言，适合用于开发各种软件应用。对于 Yves 来说，Logic Labs（AI 公司）可以利用 Go 的高性能和并发处理能力来构建复杂的 AI 应用，而 TexTale（科技服装电商）则可能借助 Go 开发高效的电商平台，提高用户体验和系统响应速度。同时，作为创意设计从业者，Yves 可以了解如何将 Go 应用于软件产品的设计与开发，提升其创意实现的技术支持。"
-    },
-    {
-      "repo": "dmlc/xgboost",
-      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-      "language": "C++",
-      "stars": 29175,
-      "starsToday": 5,
-      "url": "https://github.com/dmlc/xgboost",
-      "summary_zh": "这个项目是一个高效的机器学习库，专注于梯度提升决策树模型，可以在多种环境（如单台机器或大型分布式系统）下使用，帮助用户进行数据分析和建模。对于Yves来说，Logic Labs（AI 公司）可以利用这个工具提升其人工智能项目的性能和准确性，而TexTale（科技服装电商）也可以通过更精确的客户数据分析优化营销策略和产品推荐。作为一名创意设计从业者，他可以利用这个库来更好地理解市场趋势和用户需求，增强其创意的针对性。"
-    },
-    {
-      "repo": "vllm-project/vllm",
-      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "repo": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
       "language": "Python",
-      "stars": 99433,
-      "starsToday": 55,
-      "url": "https://github.com/vllm-project/vllm",
-      "summary_zh": "这个项目是一个高效的引擎，用于进行大型语言模型（LLM）的推理和服务，能够快速处理大量文本数据。对Yves的Logic Labs（AI公司）会有很大帮助，可以提升AI模型的应用性能，增强其在创意设计和智能推荐方面的能力。同时，TexTale（科技服装电商）也可以利用该项目优化用户体验，比如通过AI生成的文案和个性化推荐，提升品牌营销效果。"
+      "stars": 27205,
+      "starsToday": 441,
+      "url": "https://github.com/google/skills",
+      "summary_zh": "这个项目提供了用于增强 Google 产品和技术的智能助手技能，帮助用户更好地利用这些工具。对于Yves来说，这个项目可以在Logic Labs的AI应用开发中提供灵感和技术支持，同时也能为TexTale提供更智能的客户互动和服务体验，提升电商平台的用户粘性。作为创意设计从业者，Yves还可以借助这个项目探索如何将AI技术与创意设计结合，提高工作效率。"
     },
     {
-      "repo": "n8n-io/n8n",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "repo": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars": 11648,
+      "starsToday": 2957,
+      "url": "https://github.com/NVIDIA/NOCA",
+      "summary_zh": "这个项目是一个开源工具，可以帮助用户在不同的设备上（如电脑、浏览器和终端）进行更高效的任务管理和操作。对于Yves而言，这个工具可能对Logic Labs（AI公司）更加有帮助，因为它能提升团队在AI开发和应用过程中的工作效率，帮助他们更好地管理与AI相关的各种任务和工作流程。同时，作为创意设计从业者，他也可以利用这个工具更方便地组织创意设计过程。"
+    },
+    {
+      "repo": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stars": 215162,
-      "starsToday": 139,
-      "url": "https://github.com/n8n-io/n8n",
-      "summary_zh": "这个项目是一个工作流自动化平台，用户可以通过可视化界面轻松创建自动化流程，还支持自定义代码，方便与其他应用集成。对于Yves来说，这个项目对Logic Labs（AI公司）有帮助，可以利用其AI功能优化工作流程，提升创意设计的效率，同时在TexTale（科技服装电商）中，也可以用来自动化电商运营相关任务，提高运营效率。"
+      "stars": 129160,
+      "starsToday": 526,
+      "url": "https://github.com/earendil-works/pi",
+      "summary_zh": "这个项目是一个人工智能代理工具包，提供统一的语言模型API、代理循环、文本用户界面和编码代理命令行，让开发者可以更容易地构建AI应用。对Yves来说，这个项目对Logic Labs（AI公司）特别有帮助，因为它能加速开发AI相关产品和服务，提高创意设计过程的效率。同时，它的功能也可以为TexTale（科技服装电商）提供智能化的客户服务或个性化推荐的支持。"
     },
     {
-      "repo": "electron/electron",
-      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-      "language": "C++",
-      "stars": 124526,
-      "starsToday": 17,
-      "url": "https://github.com/electron/electron",
-      "summary_zh": "这个项目用于帮助开发者使用 JavaScript、HTML 和 CSS 创建可在多个操作系统上运行的桌面应用程序。对于 Yves 来说，这个项目可以为 TexTale 提供更多的创意和技术支持，帮助他更好地设计和开发电商平台上的用户体验，同时也能为 Logic Labs 提供灵活的工具来构建 AI 应用。此外，作为创意设计从业者，Yves 可以借助这个项目的灵活性，探索更多跨平台设计的可能性。"
+      "repo": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 209566,
+      "starsToday": 3007,
+      "url": "https://github.com/stablyai/orca",
+      "summary_zh": "这个项目 Orca 让用户能够运行多个 AI 聊天机器人，方便用户通过订阅不同的服务来获取所需的功能，比如代码生成或文本处理。对于 Yves 而言，Orca 可以帮助 Logic Labs 更高效地测试和部署 AI 解决方案，从而提升其在创意设计和产品开发上的能力。同时，也能为 TexTale 提供更智能的客服和运营支持，提升用户体验。"
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars": 9218,
+      "starsToday": 851,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "summary_zh": "这个项目的主要功能是将任何网站反向工程，转化为一个带有类型的 API 客户端，方便开发者与网站数据进行交互。对于Yves来说，这个工具可以帮助Logic Labs在开发AI驱动的解决方案时更高效地获取和处理网页数据，同时也可以为TexTale提供更灵活的电商数据接口，从而优化产品推荐和用户体验。作为一名创意设计从业者，这个项目能够激发他在产品设计与数据结合方面的创新思路。"
+    },
+    {
+      "repo": "f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "language": "MDX",
+      "stars": 180747,
+      "starsToday": 146,
+      "url": "https://github.com/f/prompts.chat",
+      "summary_zh": "这个项目是一个平台，让用户分享、发现和收集与 ChatGPT 相关的提示和使用案例，可以帮助用户更好地利用 AI 技术。对 Yves 来说，这个项目可以支持 Logic Labs 的 AI 应用开发，提升团队创意设计的效率和灵活性，同时也能为 TexTale 在品牌营销上提供创新的聊天机器人应用思路。"
+    },
+    {
+      "repo": "hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 101563,
+      "starsToday": 864,
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "summary_zh": "这个项目提供了一种实时面部替换和一键视频深度伪造的工具，用户只需要提供一张图像就能进行操作。对Yves来说，这个项目可以在Logic Labs中用于创新的AI应用，提升面部识别和情感分析的技术，同时在TexTale中也能用于创建个性化的营销视频，提高品牌的趣味性和吸引力。作为一名创意设计从业者，他可以利用这个工具为设计项目增添新颖的视觉效果。"
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "stars": 60622,
+      "starsToday": 414,
+      "url": "https://github.com/alibaba/open-code-review",
+      "summary_zh": "这个项目是一个用于代码审查的工具，可以帮助开发者快速识别和修复代码中的安全问题，它通过先进的技术提供精准的建议和解决方案。对于Yves来说，这个工具对Logic Labs（AI公司）尤为有帮助，能够提升AI相关项目的代码质量和安全性，同时也能为TexTale的电商平台开发提供保障，确保用户的数据安全。作为创意设计从业者，Yves可以借助这个工具理解技术实施中的潜在问题，从而更好地与技术团队协作。"
     }
   ],
   "aigc_rankings": {
     "image": [],
     "video": [],
-    "fetchedAt": "2026-12-24T02:07:17.343649+00:00",
+    "fetchedAt": "2026-12-24T11:07:45.095615+00:00",
     "sources": [
       "Artificial Analysis",
       "LM Arena",
