@@ -1,345 +1,93 @@
 {
-  "generatedAt": "2026-12-31T11:49:43.879020+00:00",
+  "generatedAt": "2026-12-31T21:52:05.505514+00:00",
   "twitter": [
     {
       "source": "x",
-      "name": "Swyx",
-      "handle": "swyx",
-      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+      "name": "Op7418",
+      "handle": "op7418",
+      "bio": "",
       "tweets": [
         {
-          "id": "2138456364330443216",
-          "text": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a \"100%\" confidence its written by ai*?\n\ni can't believe you guys want to believe so hard that you buy that bullshit and bully this poor man into submission over a faulty** tool. Have you considered that some people write so much that AI SOUNDS LIKE THEM rather than other way around?\n\nyes, there's ways to Write Like A Human, which I have taught in my writing retreat. but many don't, and thats fine. Back the fuck off and address the actual harms done, don't nitpick messaging like a bunch of peanut gallerians.\n\n*and that's IF you know the model in advance\n\n**it's probably a good business as a16z thinks, and it may even be SOTA. but you guys are buying the marketing way way too much man",
-          "createdAt": "2026-12-31T02:05:02.000Z",
-          "url": "https://x.com/swyx/status/2138456364330443216",
-          "likes": 211,
-          "retweets": 7,
-          "replies": 89,
-          "isQuote": true,
-          "quotedTweetId": "2138409491297394762",
-          "summary_zh": "Pangram这个工具的错误警报率高得惊人，却还在宣传可以准确检测句子的来源。有人对它的效果充满信心，结果反而在欺负一个无辜的人。其实，有些人写的内容和AI很接近，并不是AI抄袭他们。大家应该关注真正的问题，而不是在这上面挑剔琐事。"
-        },
-        {
-          "id": "2138431656059109403",
-          "text": "track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering:\n\n• Evals\n• Graphs\n• Security\n• Frontier AI\n• Sovereign AI\n• Context (MCP)\n• Outcome Engines\n• Verifiable Systems\n• System One models\n• Product Engineering\n• Technical Leadership\n\nCFP closes TOMORROW.\nlast min discounts for subscribers within\n\nsee you in London!",
-          "createdAt": "2026-12-31T00:26:51.000Z",
-          "url": "https://x.com/swyx/status/2138431656059109403",
-          "likes": 75,
-          "retweets": 3,
-          "replies": 43,
-          "isQuote": true,
-          "quotedTweetId": "2138224800896307510",
-          "summary_zh": "2027 年 AI 会议的主题已经确定了，主要有评估、图形、网络安全、前沿人工智能和主权 AI 等内容。这些都是讨论未来 AI 发展方向的热门话题。"
-        },
-        {
-          "id": "2138376846370885756",
-          "text": "@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspace has full slides and the talk at aie sydney https://t.co/mi7xHpHYij",
-          "createdAt": "2026-12-30T20:49:03.000Z",
-          "url": "https://x.com/swyx/status/2138376846370885756",
-          "likes": 5,
+          "id": "2138581224855834645",
+          "text": "这个用 6.3 Astra 做的游戏可以啊 只有在角色手电筒照到的地方才会运动，物理效果相当顶",
+          "createdAt": "Thu, 31 Dec 2026 10:21:11 GMT",
+          "url": "https://x.com/op7418/status/2138581224855834645",
+          "likes": 0,
           "retweets": 0,
           "replies": 0,
           "isQuote": false,
           "quotedTweetId": null,
-          "summary_zh": "在悉尼的 AIE 会议上，有一场关于 AI 的精彩讲座，相关的幻灯片和视频全都在 Latent Space 的网页上可以找到。"
-        }
-      ],
-      "bio_zh": "AI 开发者社区意见领袖，Latent Space 播客主理人，前 AWS/Netlify 工程师",
-      "fetchDate": "2026-12-31"
-    },
-    {
-      "source": "x",
-      "name": "Thibault Sottiaux",
-      "handle": "thsottiaux",
-      "bio": "Codex & ChatGPT @OpenAI",
-      "tweets": [
+          "summary_zh": "这个用6.3 Astra（一个游戏引擎）做的游戏挺不错的，只有在角色用手电筒照到的地方，物体才会动，物理效果非常真实。"
+        },
         {
-          "id": "2138488687654748540",
-          "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
-          "createdAt": "2026-12-31T04:13:28.000Z",
-          "url": "https://x.com/thsottiaux/status/2138488687654748540",
-          "likes": 28781,
-          "retweets": 1582,
-          "replies": 4043,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "我们感到抱歉。在十二月，我们推出了一些新功能和更新，但没有跟大家说明清楚，导致一些困扰。比如，使用 Astra 的次数增加到原来的三倍，但后来的使用量却下降了，这是因为我个人在操作上导致了限制。很多人都在问这些情况是怎么发生的，其实是我当时做出的决定。虽然我知道这让一些人对我失去了信任，但我会尽量让大家得到更好的体验。"
-        }
-      ],
-      "fetchDate": "2026-12-31"
-    },
-    {
-      "source": "x",
-      "name": "Peter Yang",
-      "handle": "petergyang",
-      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
-      "tweets": [
-        {
-          "id": "2138490568531669016",
-          "text": "If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides.\n\nJoin 110,000+ subscribers here:\nhttps://t.co/yz9xcsfrhF",
-          "createdAt": "2026-12-31T04:20:57.000Z",
-          "url": "https://x.com/petergyang/status/2138490568531669016",
-          "likes": 1,
+          "id": "2138489756262756372",
+          "text": "哈哈 就知道，为了庆祝新年，Codex 肯定还有一次重置。 Tibo 刚才说，他在宣布最后一次重置的时候，其实已经安排好了另一次重置。 那感觉就是美国时间的 31 号白...",
+          "createdAt": "Thu, 31 Dec 2026 04:17:43 GMT",
+          "url": "https://x.com/op7418/status/2138489756262756372",
+          "likes": 0,
           "retweets": 0,
           "replies": 0,
           "isQuote": false,
           "quotedTweetId": null,
-          "summary_zh": "如果你觉得这条信息不错，可以免费订阅我的新闻邮件，会分享我最好的人工智能和产品指南哦！目前已经有超过11万人订阅了呢。"
+          "summary_zh": "哈哈，果然为了庆祝新年，Codex（一个编程助手）又要重置一次了。Tibo（一个团队成员）刚刚提到，他在宣布最后一次重置时，其实已经计划好了这次重置，感觉就是美国时间的12月31日白天会发生的事。"
         },
         {
-          "id": "2138460521330598397",
-          "text": "I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (and they can't screw up the ending either since it's written already).\n\nIt's also great to have an HBO show that I can watch with my kids.",
-          "createdAt": "2026-12-31T02:21:33.000Z",
-          "url": "https://x.com/petergyang/status/2138460521330598397",
-          "likes": 1287,
-          "retweets": 34,
-          "replies": 34,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "我觉得新的《哈利·波特》剧集在HBO上播出后会比《权力的游戏》更受欢迎，因为结局已经写好了，不会搞砸。同时，这也是一部我可以和孩子们一起看的好剧！"
-        },
-        {
-          "id": "2138443332359700723",
-          "text": "For most normal people, I don't think intelligence is actually as important a model attribute as folks think. \n\nI think most people prefer an AI with good enough intelligence and an amazing personality.",
-          "createdAt": "2026-12-31T01:13:15.000Z",
-          "url": "https://x.com/petergyang/status/2138443332359700723",
-          "likes": 80,
-          "retweets": 0,
-          "replies": 67,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "大多数普通人其实并不觉得智能是 AI 最重要的特点。很多时候，我们更喜欢那些智能还不错但性格超赞的 AI。"
-        }
-      ],
-      "bio_zh": "Roblox 产品经理，14 万订阅的 AI 实操教程作者",
-      "fetchDate": "2026-12-31"
-    },
-    {
-      "source": "x",
-      "name": "Madhu Guru",
-      "handle": "realmadhuguru",
-      "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.",
-      "tweets": [
-        {
-          "id": "2138414517575107061",
-          "text": "A leading indicator of AI's impact on healthcare might be the quality of questions patients bring to their doctors after researching their conditions with AI.\n\nI wonder if doctors are already noticing an increase in the depth, breadth and rigor of these conversations - esp around hard to pin down health conditions.\n\nOn appointments with two different doctors recently, I brought my AI research and they found some unexpected hypotheses plausible and appreciated the creativity of the suggested tests. Both asked me to share my detailed notes and followed up on them.\n\nGiven how early we are in AI adoption, much of its impact is probably still playing out in the earlier stages of the healthcare journey - patient research, doctor conversations and diagnostic exploration. \n\nThe scaled impact on health outcomes will take longer to measure.\n\nCurious if anyone has seen data on this or if physicians are observing this broadly in their practice.",
-          "createdAt": "2026-12-30T23:18:45.000Z",
-          "url": "https://x.com/realmadhuguru/status/2138414517575107061",
-          "likes": 8,
-          "retweets": 0,
-          "replies": 2,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "在医疗领域，人工智能（AI）可能改变患者与医生之间的对话质量。很多患者在就医前使用AI进行研究，因此他们提出的问题可能更深入和细致。最近，我和两位医生的交流中，他们都很欣赏我用AI研究的想法，并询问我的详细笔记。虽然现在AI的普及还处于初期，真正对健康结果的影响还需要时间观察。有没有人发现类似的数据，或者医生们在工作中是否也观察到了这种现象呢？"
-        }
-      ],
-      "bio_zh": "AI 创业者和投资人，关注 AI 基础设施",
-      "fetchDate": "2026-12-31"
-    },
-    {
-      "source": "x",
-      "name": "Amjad Masad",
-      "handle": "amasad",
-      "bio": "ceo @replit. civilizationist",
-      "tweets": [
-        {
-          "id": "2138187559565971732",
-          "text": "It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything you hold dear.\n\nThis is partly why I came to the defense of Jensen Huang. Strikes me as one of the few leaders that believes that AI can and should be a tool under human control, accessible to everyone. And that AI safety is a solvable technical problem. Especially if you didn’t wake up a loser.\n\nIt’s also no surprise that he’s the one who was scapegoated because the political establishment is also misanthropically aligned.",
-          "createdAt": "2026-12-30T08:16:54.000Z",
-          "url": "https://x.com/amasad/status/2138187559565971732",
-          "likes": 2597,
-          "retweets": 206,
-          "replies": 108,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "很多从事 AI 的人其实对人类不太友好，甚至想要摧毁我们珍视的东西。这可能也是我……"
-        }
-      ],
-      "bio_zh": "Replit CEO，致力于让所有人都能用 AI 写代码和部署应用",
-      "fetchDate": "2026-12-31"
-    },
-    {
-      "source": "x",
-      "name": "Guillermo Rauch",
-      "handle": "rauchg",
-      "bio": "@vercel CEO",
-      "tweets": [
-        {
-          "id": "2138481898263556439",
-          "text": "Updated https://t.co/HGcPB1iDyM with the latest guidance. P-256/Ed25519 now officially deprecated.",
-          "createdAt": "2026-12-31T03:46:30.000Z",
-          "url": "https://x.com/rauchg/status/2138481898263556439",
-          "likes": 14,
-          "retweets": 0,
-          "replies": 9,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "最新更新了说明文档，P-256 和 Ed25519 这两个算法现在正式被弃用了。简单说，就是对以前的加密方法做了调整，换成新的了。"
-        },
-        {
-          "id": "2138454083388518872",
-          "text": "Vercel’s got your back 🔒 https://t.co/iJljdYiky5",
-          "createdAt": "2026-12-31T01:55:58.000Z",
-          "url": "https://x.com/rauchg/status/2138454083388518872",
-          "likes": 294,
-          "retweets": 5,
-          "replies": 15,
-          "isQuote": true,
-          "quotedTweetId": "2138453428569362532",
-          "summary_zh": "Vercel会为你保驾护航，确保你的网站安全。🔒"
-        },
-        {
-          "id": "2138451554386813098",
-          "text": "Each grain of sand is a merged PR.\n2026 saw a massive acceleration.\n2027 will be even faster. https://t.co/iB97ZKO3Ls",
-          "createdAt": "2026-12-31T01:45:55.000Z",
-          "url": "https://x.com/rauchg/status/2138451554386813098",
-          "likes": 201,
-          "retweets": 10,
-          "replies": 68,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "每一粒沙子就像一个合并的代码请求（PR是\"Pull Request\"，就是软件开发中提交代码更改的请求）。2026年进展很快，2027年将会更快速，感觉明年我们会看到更多的变化和进步！"
-        }
-      ],
-      "bio_zh": "Vercel CEO，Next.js 创造者，v0 AI 代码生成工具的幕后推手",
-      "fetchDate": "2026-12-31"
-    },
-    {
-      "source": "x",
-      "name": "Aaron Levie",
-      "handle": "levie",
-      "bio": "ceo @box - your business lives in content. unleash it with AI",
-      "tweets": [
-        {
-          "id": "2138161568659677228",
-          "text": "It’s not immediately obvious which professions have this same type of experience, but coding is one area where it’s hard to find a lot of experts that want to go back to the way things were. \n\nThe majority of the time you spend coding is not on the glamorous parts that are about solving interesting problems, but often tedious yet necessary work that the customer eventually gets very little direct value from.\n\nThe time now is almost entirely inverted and you get to spend a much larger chunk of energy on then fun parts, plus you get to actually get software to customers far faster so you see the value of your work quicker. The feedback loop that used to be measured in months can now be days.\n\nAgain not every job category will have these same benefits. But anecdotally I’ve heard of plenty of similar stories from doctors, architects, lawyers, and other jobs that have tons of rote and long tail work that isn’t why you get into the profession.",
-          "createdAt": "2026-12-30T06:33:37.000Z",
-          "url": "https://x.com/levie/status/2138161568659677228",
-          "likes": 450,
-          "retweets": 21,
-          "replies": 145,
-          "isQuote": true,
-          "quotedTweetId": "2138032323748929607",
-          "summary_zh": "有些职业的经验不太容易一眼看出来，但编程这个领域真的很难找到非常多的专家。简单说就是，编程行业的人才相对稀缺。"
-        }
-      ],
-      "bio_zh": "Box CEO，企业 AI 应用的坚定推动者，科技圈知名段子手",
-      "fetchDate": "2026-12-31"
-    },
-    {
-      "source": "x",
-      "name": "Matt Turck",
-      "handle": "mattturck",
-      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
-      "tweets": [
-        {
-          "id": "2138332816811450601",
-          "text": "The self-reinforcing loop of top institutions:\n\n* Ivy league schools admit the most pre-validated kids\n\n* Top VCs pick the most legible founders\n\n* Top investment banks select the companies most likely to be acquired\n\nPre-ordained success reinforces the brand\n\nRinse &amp; repeat",
-          "createdAt": "2026-12-30T17:54:06.000Z",
-          "url": "https://x.com/mattturck/status/2138332816811450601",
-          "likes": 41,
-          "retweets": 3,
-          "replies": 11,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "顶级学校吸引那些已经证明自己优秀的学生，顶尖投资公司则选择那些最容易理解的创业者，这样形成了一个自我加强的循环。简单来说，就是越优秀的学校和投资者，越倾向于吸引和支持已经被认可的人，导致这种良性循环。"
-        }
-      ],
-      "bio_zh": "FirstMark Capital 合伙人，每年发布最权威的 AI/大数据行业全景图",
-      "fetchDate": "2026-12-31"
-    },
-    {
-      "source": "x",
-      "name": "Zara Zhang",
-      "handle": "zarazhangrui",
-      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
-      "tweets": [
-        {
-          "id": "2138455042109985173",
-          "text": "We redesigned 20+ people's website as a Christmas gift! All were done in just 48 hours https://t.co/JGlHMfD2kq",
-          "createdAt": "2026-12-31T01:59:47.000Z",
-          "url": "https://x.com/zarazhangrui/status/2138455042109985173",
-          "likes": 27,
-          "retweets": 0,
-          "replies": 7,
-          "isQuote": true,
-          "quotedTweetId": "2138448513528979910",
-          "summary_zh": "我们在圣诞节送出了特别的礼物，给20多个人重新设计了他们的网站，全部在48小时内搞定！"
-        },
-        {
-          "id": "2138401420961546547",
-          "text": "Link: https://t.co/YrV83bWo1K",
-          "createdAt": "2026-12-30T22:26:42.000Z",
-          "url": "https://x.com/zarazhangrui/status/2138401420961546547",
-          "likes": 3,
+          "id": "2138276777273483394",
+          "text": "刚在微博刷到字节公关刘星辟谣说他们拿升腾 950 主要用来跑 Seedance 推理这个事情。 昇腾 950 有 144G 的 HBM 显存和 4.0T 的显存带宽，支持 8192 卡的直连，所...",
+          "createdAt": "Wed, 30 Dec 2026 14:11:25 GMT",
+          "url": "https://x.com/op7418/status/2138276777273483394",
+          "likes": 0,
           "retweets": 0,
           "replies": 0,
           "isQuote": false,
           "quotedTweetId": null,
-          "summary_zh": "Zara 分享了一个链接，可能是关于 AI 领域的新动态或者投资机会。想了解最新的 AI 信息，可以点进链接看看哦！"
-        },
-        {
-          "id": "2138401350375633297",
-          "text": "Made some cute printable calendars for 2027! https://t.co/GKXQEaC0iN",
-          "createdAt": "2026-12-30T22:26:26.000Z",
-          "url": "https://x.com/zarazhangrui/status/2138401350375633297",
-          "likes": 42,
-          "retweets": 3,
-          "replies": 2,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "做了些可爱的2027年可打印日历哦！"
+          "summary_zh": "刚看到字节跳动的公关刘星澄清，说他们用昇腾950这一款芯片主要是为了跑Seedance的推理功能。昇腾950的显存（用于存储数据和计算的部分）非常大，有144G，而且数据传输速度也很快，支持多达8192块卡直接连接。"
         }
       ],
-      "bio_zh": "AI 领域投资人和内容创作者，follow-builders 项目发起人",
-      "fetchDate": "2026-12-31"
-    },
-    {
-      "source": "x",
-      "name": "Nikunj Kothari",
-      "handle": "nikunj",
-      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
-      "tweets": [
-        {
-          "id": "2138301538154291267",
-          "text": "See you next time Udaipur. Thankful to get the chance to have the four generations together  👋 https://t.co/zbgFGA1UGT",
-          "createdAt": "2026-12-30T15:49:49.000Z",
-          "url": "https://x.com/nikunj/status/2138301538154291267",
-          "likes": 226,
-          "retweets": 0,
-          "replies": 4,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "下次见，乌代浦尔！很感激能有机会让四代人齐聚在一起。👋"
-        }
-      ],
-      "bio_zh": "Meta/前 Facebook AI 产品负责人",
-      "fetchDate": "2026-12-31"
-    },
-    {
-      "source": "x",
-      "name": "Dan Shipper",
-      "handle": "danshipper",
-      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
-      "tweets": [
-        {
-          "id": "2138273921585774879",
-          "text": "One year ago, I made a bunch of predictions for 2026 in AI. \n\nWe graded what I got right and what I got wrong:\n\n0:00 Introduction\n1:32 Dan's case for 2026 as the year of agent-native software\n9:22 AI subscriptions as the new phone data plan\n11:24 The Cursor prediction Dan got wrong\n15:49 Knowledge workers leave the terminal behind\n22:33 Proof goes viral, crashes, and becomes an Every benchmark\n30:09 The two-slice team: one pirate and one architect\n34:13 One company agent beats a personal agent for everyone\n38:54 AI creates more work, not mass unemployment\n44:06 The occasions where Dan would rather read AI writing",
-          "createdAt": "2026-12-30T14:00:04.000Z",
-          "url": "https://x.com/danshipper/status/2138273921585774879",
-          "likes": 46,
-          "retweets": 2,
-          "replies": 42,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "一年前我对2026年的人工智能做了一些预测，现在我们来看看哪些预测是对的，哪些是错的。"
-        }
-      ],
-      "bio_zh": "Every 联合创始人，AI 写作和知识管理领域的深度实践者",
+      "bio_zh": "歸藏，AIGC 周刊主理人，专注 AI 绘画/视频生成，信息密度极高",
       "fetchDate": "2026-12-31"
     }
   ],
   "twitter_history": [
+    {
+      "date": "2026-12-31",
+      "builders": [
+        {
+          "source": "x",
+          "name": "Op7418",
+          "handle": "op7418",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2138581224855834645",
+              "text": "这个用 6.3 Astra 做的游戏可以啊 只有在角色手电筒照到的地方才会运动，物理效果相当顶",
+              "createdAt": "Thu, 31 Dec 2026 10:21:11 GMT",
+              "url": "https://x.com/op7418/status/2138581224855834645",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "这个用6.3 Astra引擎做的游戏真不错，只有在角色手电筒照到的地方，物体才会移动，物理效果做得很棒！"
+            },
+            {
+              "id": "2138489756262756372",
+              "text": "哈哈 就知道，为了庆祝新年，Codex 肯定还有一次重置。 Tibo 刚才说，他在宣布最后一次重置的时候，其实已经安排好了另一次重置。 那感觉就是美国时间的 31 号白...",
+              "createdAt": "Thu, 31 Dec 2026 04:17:43 GMT",
+              "url": "https://x.com/op7418/status/2138489756262756372",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "看来为了庆祝新年，Codex（一个AI程序）又要进行新的重置了！Tibo（可能是Codex的相关人士）提到他已经秘密准备好了这次重置，感觉就像是美国时间的31号晚上一样热闹。"
+            }
+          ],
+          "bio_zh": "歸藏，AIGC 周刊主理人，专注 AI 绘画/视频生成，信息密度极高",
+          "fetchDate": "2026-12-31"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "builders": [
@@ -5291,6 +5039,70 @@
   "podcasts": [
     {
       "name": "Greg Isenberg",
+      "title": "Sell local AI to businesses",
+      "videoId": "LMwuGYBamsE",
+      "url": "https://youtube.com/watch?v=LMwuGYBamsE",
+      "publishedAt": "2026-12-31T21:30:25+00:00",
+      "isShort": true,
+      "duration": "49s",
+      "durationSeconds": 49,
+      "fetchDate": "2026-12-31",
+      "summary_zh": "这个视频讲述了如何将本地的人工智能解决方案销售给企业。Greg分享了几个实用的技巧，强调了了解客户需求和展示AI如何提升业务效率的重要性。\n\n🎯 推荐 Yves 观看 — 这对于Logic Labs和TexTale的商业模式都具有参考价值，帮助提升企业销售和品牌竞争力。"
+    },
+    {
+      "name": "Greg Isenberg",
+      "title": "Start a data brokering businesses",
+      "videoId": "RvuCK8t9o7Y",
+      "url": "https://youtube.com/watch?v=RvuCK8t9o7Y",
+      "publishedAt": "2026-12-31T19:00:22+00:00",
+      "isShort": false,
+      "fetchDate": "2026-12-31",
+      "summary_zh": "这个视频讨论了如何创办数据交易业务，它解释了数据如何成为一种新兴的资产，并探讨了如何从中获利。视频中分享了关于数据收集、处理，以及合法合规的重要性，适合想要了解数据行业的人士。\n\n🎯 推荐 Yves 观看 — 该视频可以帮助 Yves 掌握数据驱动业务的基础，结合Logic Labs在AI领域的创新，提升对电商运营及品牌营销的理解。"
+    },
+    {
+      "name": "Greg Isenberg",
+      "title": "Build apps for normal people",
+      "videoId": "FmCkfcsKK74",
+      "url": "https://youtube.com/watch?v=FmCkfcsKK74",
+      "publishedAt": "2026-12-31T17:31:56+00:00",
+      "isShort": false,
+      "fetchDate": "2026-12-31",
+      "summary_zh": "这个视频讨论了如何为普通人建立应用程序，强调用户友好的设计和操作界面的重要性，以及简化技术的必要性。Greg Isenberg 提出，通过理解用户需求，可以创造出更易用且更具吸引力的产品。\n\n🎯 推荐 Yves 观看 — 这个视频的内容与 Logic Labs 和 TexTale 在 AI 工具和科技产品开发上的应用息息相关，能够激发您的创意设计灵感。"
+    },
+    {
+      "name": "Data Driven NYC",
+      "title": "“I Didn’t Run Into That Guy.” When the Dashcam Defends the Driver #ai #podcast",
+      "videoId": "p5oLRsHqVCc",
+      "url": "https://youtube.com/watch?v=p5oLRsHqVCc",
+      "publishedAt": "2026-12-31T17:00:05+00:00",
+      "isShort": true,
+      "duration": "22s",
+      "durationSeconds": 22,
+      "fetchDate": "2026-12-31",
+      "summary_zh": "这个视频探讨了车载摄像头如何帮助司机在事故中证明自己是无辜的，强调了人工智能监控技术在交通安全中的潜在影响。短暂的片段反映了数据如何在法律与责任之间扮演关键角色。\n\n🎯 推荐 Yves 观看 — 这个话题与 Logic Labs 的 AI 技术应用密切相关，且涉及到创意设计中如何提升安全性及用户体验。"
+    },
+    {
+      "name": "Every Inc",
+      "title": "Air’s CEO on the Creative Work AI Won’t Finish",
+      "videoId": "Zdzbz6fCfo8",
+      "url": "https://youtube.com/watch?v=Zdzbz6fCfo8",
+      "publishedAt": "2026-12-31T14:00:16+00:00",
+      "isShort": false,
+      "fetchDate": "2026-12-31",
+      "summary_zh": "视频讨论了Air公司首席执行官关于AI在创意工作中的局限性，以及AI无法完成的创意任务。他探讨了尽管AI能够提高效率，但人类的独特创意和情感仍然是不可替代的，尤其是在设计和创作领域。\n\n🎯 推荐 Yves 观看 — 视频内容与创意设计中的AI应用密切相关，能够为Logic Labs和TexTale在品牌营销和产品开发上提供重要洞察。"
+    },
+    {
+      "name": "The AI Daily Brief",
+      "title": "A 2027 AI Plan for Your Company",
+      "videoId": "V0F-nY5TC-8",
+      "url": "https://youtube.com/watch?v=V0F-nY5TC-8",
+      "publishedAt": "2026-12-31T13:32:16+00:00",
+      "isShort": false,
+      "fetchDate": "2026-12-31",
+      "summary_zh": "这个视频探讨了为公司制定一个到2027年的人工智能战略计划。内容包括如何将AI技术与商业目标相结合，以提高运营效率、创新和市场竞争力。\n\n🎯 推荐 Yves 观看 — 视频中的AI战略对Logic Labs的产品开发及TexTale的电商运营有直接启发，能够帮助提升品牌的市场定位与运营效率。"
+    },
+    {
+      "name": "Greg Isenberg",
       "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
       "videoId": "HXrD7kddf9A",
       "url": "https://youtube.com/watch?v=HXrD7kddf9A",
@@ -5764,54 +5576,6 @@
       "summary_zh": "视频讨论了OpenAI的一次意外事件，以及Anthropic团队对此的反应，Lex Fridman与嘉宾探讨了这一事件对AI行业的潜在影响和未来发展方向，涉及到技术的风险与伦理问题。\n\n💡 值得一看 — 对于关注AI行业趋势和潜在风险的Yves，这段对话提供了对AI伦理和社交影响的重要见解，能够激发创意设计中的思考。",
       "duration": "7m",
       "durationSeconds": 428
-    },
-    {
-      "name": "Matt Wolfe",
-      "title": "Best programming language for AI - Claude Code creator explains | Anthropic Engineering Team",
-      "videoId": "8Kr3vTXwLxQ",
-      "url": "https://youtube.com/watch?v=8Kr3vTXwLxQ",
-      "publishedAt": "2026-12-24T21:00:10+00:00",
-      "isShort": false,
-      "fetchDate": "2026-12-25",
-      "summary_zh": "这段视频探讨了在人工智能领域最适合的编程语言。Claude Code的创作者和Anthropic工程团队分享了他们的观点，帮助观看者理解不同编程语言的特点和适用场景，以及如何选择适合自己项目的语言。\n\n🎯 推荐 Yves 观看 — 这个视频有助于深入了解AI工具的开发，尤其是对Logic Labs和TexTale在产品创新和技术实施方面的启发。",
-      "duration": "6m",
-      "durationSeconds": 416
-    },
-    {
-      "name": "Latent Space",
-      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "videoId": "-qR0XiuQCDo",
-      "url": "https://youtube.com/watch?v=-qR0XiuQCDo",
-      "publishedAt": "2026-12-24T19:22:18+00:00",
-      "isShort": false,
-      "fetchDate": "2026-12-24",
-      "summary_zh": "这段视频讨论了 Greptile 首席执行官 Daksh Gupta 对人类代码审查未来的看法，以及 AI 在提高代码质量和审核效率方面的潜力。随着 AI 技术的发展，可能会导致代码审查过程的根本性变革，从而改变开发团队的工作方式。\n\n🎯 推荐 Yves 观看 — 该视频深入探讨了 AI 如何影响软件开发流程，这与 Logic Labs 的 AI 产品开发及 TexTale 的电商平台创造密切相关。",
-      "duration": "1h24m",
-      "durationSeconds": 5093
-    },
-    {
-      "name": "Data Driven NYC",
-      "title": "The Bitter Lesson, Explained in 30 Seconds #ai #podcast",
-      "videoId": "X6k6T_0e2n8",
-      "url": "https://youtube.com/watch?v=X6k6T_0e2n8",
-      "publishedAt": "2026-12-24T17:00:29+00:00",
-      "isShort": true,
-      "fetchDate": "2026-12-24",
-      "summary_zh": "视频讨论了“苦涩的教训”这一概念，强调在人工智能领域，成功的模型往往依赖于简单有效的策略，而非过于复杂的设计。这一观点让人反思如何在工作和创新中关注实用性而非盲目追求复杂性。\n\n🎯 推荐 Yves 观看 — 该视频提供了有关 AI 工具开发中应重视简洁有效策略的见解，对 Logic Labs 和 TexTale 的产品创意和设计具有直接启发意义。",
-      "duration": "27s",
-      "durationSeconds": 27
-    },
-    {
-      "name": "Matt Wolfe",
-      "title": "What do the best programmers do in this new AI era? | Anthropic Engineering Team and Lex Fridman",
-      "videoId": "ZrDGSZnxB0U",
-      "url": "https://youtube.com/watch?v=ZrDGSZnxB0U",
-      "publishedAt": "2026-12-24T17:00:13+00:00",
-      "isShort": false,
-      "fetchDate": "2026-12-24",
-      "summary_zh": "本视频讨论了最佳程序员在AI时代所采取的新策略和思维方式。Anthropic工程团队与Lex Fridman探讨了如何应对快速发展的AI技术，提升编程效率和创造力。\n\n🎯 推荐 Yves 观看 — 该视频提供了对AI工具和产品开发的深刻见解，与Logic Labs的AI应用和TexTale品牌创意设计有直接关系。",
-      "duration": "4m",
-      "durationSeconds": 290
     }
   ],
   "producthunt": [
@@ -5820,8 +5584,8 @@
       "name": "LayerPx",
       "tagline": "From messy ideas to a plan tree for solo or team work",
       "url": "https://www.producthunt.com/products/layer-4/launches/layerpx?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 788,
-      "comments": 262,
+      "votes": 791,
+      "comments": 272,
       "topics": [
         "Productivity",
         "SaaS",
@@ -5932,7 +5696,7 @@
       "name": "Shop Honestly",
       "tagline": "Honest reviews from social media, right where you shop",
       "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 468,
+      "votes": 472,
       "comments": 116,
       "topics": [
         "Chrome Extensions",
@@ -5996,22 +5760,6 @@
     },
     {
       "rank": 12,
-      "name": "Claude Duet",
-      "tagline": "Proactive AI agent for work",
-      "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 431,
-      "comments": 33,
-      "topics": [
-        "Messaging",
-        "Artificial Intelligence",
-        "Bots"
-      ],
-      "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
-      "screenshot": "https://ph-files.imgix.net/616f69a5-486c-475d-9330-ef7bbf0ed29c.png?auto=format",
-      "summary_zh": "Claude Duet 是一款主动式人工智能助手，专为工作环境设计。它能够自动处理任务、提供信息和协助决策，从而提高工作效率。通过智能对话，Claude Duet 可以简化日常工作流程，帮助用户更轻松地完成工作。"
-    },
-    {
-      "rank": 13,
       "name": "Rook for Agent Assurance",
       "tagline": "Test your AI agents across workflows, tools and actions",
       "url": "https://www.producthunt.com/products/lambdatest/launches/rook-for-agent-assurance?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
@@ -6028,11 +5776,27 @@
       "summary_zh": "Rook for Agent Assurance 是一款测试工具，专门用于评估和验证人工智能代理在不同工作流程、工具和操作中的表现。用户可以通过它确保AI代理运行顺畅，及时发现并修复潜在问题。"
     },
     {
+      "rank": 13,
+      "name": "Claude Duet",
+      "tagline": "Proactive AI agent for work",
+      "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
+      "votes": 431,
+      "comments": 33,
+      "topics": [
+        "Messaging",
+        "Artificial Intelligence",
+        "Bots"
+      ],
+      "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
+      "screenshot": "https://ph-files.imgix.net/616f69a5-486c-475d-9330-ef7bbf0ed29c.png?auto=format",
+      "summary_zh": "Claude Duet 是一款主动式人工智能助手，专为工作环境设计。它能够自动处理任务、提供信息和协助决策，从而提高工作效率。通过智能对话，Claude Duet 可以简化日常工作流程，帮助用户更轻松地完成工作。"
+    },
+    {
       "rank": 14,
       "name": "Inflow AI",
       "tagline": "Bring AI to every text field for context aware output",
       "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 403,
+      "votes": 405,
       "comments": 121,
       "topics": [
         "Productivity",
@@ -6063,7 +5827,7 @@
       "repo": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars": 15476,
+      "stars": 15881,
       "starsToday": 1251,
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "summary_zh": "这个项目利用人工智能技术，将用户的请求转化为2D游戏艺术，包括角色、动作和地图，甚至可以生成可以在浏览器中玩的完整游戏。对于Yves来说，这个项目可以为Logic Labs（AI 公司）提供创意设计灵感和工具，同时也能够激发TexTale（科技服装电商）在品牌营销中更具互动性和趣味性的展示方式。"
@@ -6072,7 +5836,7 @@
       "repo": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 363064,
+      "stars": 363522,
       "starsToday": 1482,
       "url": "https://github.com/mattpocock/skills",
       "summary_zh": "这个项目提供了一些实用的技能和工具，旨在帮助工程师在实际工作中更高效地解决问题。对于Yves来说，Logic Labs（AI 公司）可以从中获取技术上的支持，以提高AI项目的开发效率；而作为创意设计从业者，他也可以借助这些技能来优化在TexTale的科技服装电商运营中的技术方案。"
@@ -6081,7 +5845,7 @@
       "repo": "KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
-      "stars": 55756,
+      "stars": 55953,
       "starsToday": 178,
       "url": "https://github.com/KeygraphHQ/shannon",
       "summary_zh": "Shannon 是一个针对 web 应用程序和 API 的人工智能安全测试工具，它能够分析源代码，识别潜在的安全漏洞，并在生产前执行真实的攻击来验证这些漏洞的存在。对于 Yves 来说，这个项目对 Logic Labs（AI 公司）尤为有帮助，因为它可以提升AI产品的安全性，确保推出的解决方案在技术上是可靠和安全的。同时，了解安全漏洞的识别与防护也有助于他在创意设计领域中构建更安全的应用和服务。"
@@ -6090,7 +5854,7 @@
       "repo": "opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars": 90211,
+      "stars": 90505,
       "starsToday": 971,
       "url": "https://github.com/opendatalab/MinerU",
       "summary_zh": "这个项目可以将复杂的文档（比如PDF和Office文档）转化为适合大语言模型（LLM）处理的Markdown或JSON格式，方便用于各种智能工作流程。对于Yves来说，这个工具可以帮助Logic Labs更高效地处理和整理文档，同时在TexTale的电商运营中，也能更好地利用AI进行营销和客户互动。作为创意设计从业者，他可以借助这个工具提升工作效率，更专注于创意构思。"
@@ -6099,7 +5863,7 @@
       "repo": "soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "stars": 42598,
+      "stars": 42862,
       "starsToday": 134,
       "url": "https://github.com/soxoj/maigret",
       "summary_zh": "这个项目名为 Maigret，它能够通过用户名从三万多个网站收集关于某个人的各种信息，像是一个网络侦探。对于 Yves 来说，这个工具可以帮助他在 Logic Labs 中进行市场调研，分析用户行为和趋势，或者为 TexTale 提供有关潜在客户的洞察，以便更好地进行品牌定位和营销策略。作为一位创意设计从业者，他也可以利用这些数据来激发创意，提升设计的针对性和有效性。"
@@ -6108,7 +5872,7 @@
       "repo": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 226899,
+      "stars": 227274,
       "starsToday": 1192,
       "url": "https://github.com/firecrawl/firecrawl",
       "summary_zh": "Firecrawl 是一个知识基础设施，旨在通过连接智能代理与互联网及丰富的知识库，提升代理的智能水平。对于 Yves 来说，这个项目对 Logic Labs 的 AI 相关业务非常有帮助，因为它可以增强 AI 模型的学习能力和应用范围，同时也能为 TexTale 提供更精准的数据分析和客户洞察，提升电商运营和品牌营销效果。作为创意设计从业者，他可以利用这个工具获取最新行业趋势和资源，激发新的创意灵感。"
@@ -6117,8 +5881,8 @@
       "repo": "shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
-      "stars": 8957,
-      "starsToday": 1489,
+      "stars": 9442,
+      "starsToday": 430,
       "url": "https://github.com/shinyobjectz/raea",
       "summary_zh": "这个项目是一个强大的引擎，可以让用户用 AI 制作各种类型的内容，比如视频、动画、3D 模型和游戏，使用的技术是 TypeScript 和 Solid、Three.js，支持在个人 GPU 上渲染。对于 Yves 来说，这个项目对 Logic Labs（AI 公司）特别有帮助，因为它能够为产品开发提供创意内容的自动生成，提升AI应用的能力，同时也能用于 TexTale 的品牌营销，制作富有吸引力的视觉内容。作为创意设计从业者，这个工具将极大拓展他的创作可能性。"
     },
@@ -6126,7 +5890,7 @@
       "repo": "hatchet-dev/hatchet",
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
-      "stars": 8595,
+      "stars": 8723,
       "starsToday": 22,
       "url": "https://github.com/hatchet-dev/hatchet",
       "summary_zh": "这个项目是一个用于管理后台任务、AI 代理和持久工作流程的工具，可以帮助开发者更高效地组织和执行复杂的任务。对Yves来说，Logic Labs（AI 公司）可以利用这个项目来优化AI任务的运行和管理，从而提升工作效率。而作为创意设计从业者，这个工具也能帮助他更好地协调设计流程与AI技术的结合，推动创意灵感的实现。"
@@ -6135,8 +5899,8 @@
       "repo": "bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stars": 88009,
-      "starsToday": 329,
+      "stars": 88222,
+      "starsToday": 403,
       "url": "https://github.com/bytedance/deer-flow",
       "summary_zh": "这个项目是一个开源的智能代理系统，可以帮助进行长时间的研究、编程和创作，利用沙箱、记忆、工具和其他子代理来处理不同复杂程度的任务。对于Yves来说，这个项目对Logic Labs（AI公司）会更有帮助，因为它提供了强大的AI工具，可以提升创意设计的效率和能力。对于TexTale（科技服装电商），利用这样的系统能够更高效地进行市场分析和客户互动，提升电商运营的智能化水平。"
     },
@@ -6144,7 +5908,7 @@
       "repo": "physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
-      "stars": 6882,
+      "stars": 7660,
       "starsToday": 1777,
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "summary_zh": "这个项目是一个用于解锁 NVIDIA 显卡功能的工具，可以在多种操作系统上使用，帮助用户充分发挥显卡性能。对于 Yves 来说，这对 Logic Labs（AI 公司）可能更有帮助，因为可以提升 AI 计算的效率和性能，在创意设计和开发过程中带来更好的体验。"
@@ -6153,7 +5917,7 @@
   "aigc_rankings": {
     "image": [],
     "video": [],
-    "fetchedAt": "2026-12-31T11:49:36.876100+00:00",
+    "fetchedAt": "2026-12-31T21:51:53.860253+00:00",
     "sources": [
       "Artificial Analysis",
       "LM Arena",
