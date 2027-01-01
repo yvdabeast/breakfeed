@@ -1,519 +1,1217 @@
 {
-  "generatedAt": "2027-01-01T12:02:51.742326+00:00",
+  "generatedAt": "2027-01-01T22:03:19.596595+00:00",
   "twitter": [
     {
       "source": "x",
-      "name": "Swyx",
-      "handle": "swyx",
-      "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @AIE\n- @smol_ai\n- @cognition\n- @temporalio\n- @latentspace",
+      "name": "Karpathy",
+      "handle": "karpathy",
+      "bio": "",
       "tweets": [
         {
-          "id": "2138871308331160024",
-          "text": "today i was randomly reminded that i vibe named my own neighborhood of san francisco and the nytimes just rolled with it and made it official without crediting me lol https://t.co/AXP3MP70qo",
-          "createdAt": "2027-01-01T05:33:52.000Z",
-          "url": "https://x.com/swyx/status/2138871308331160024",
-          "likes": 37,
-          "retweets": 0,
-          "replies": 3,
-          "isQuote": true,
-          "quotedTweetId": "1952438203878969604",
-          "summary_zh": "今天突然想起我给自己住的旧金山社区起了个酷名字，没想到《纽约时报》居然直接用了，还没给我署名，真是有趣！"
-        },
-        {
-          "id": "2138862670401171589",
-          "text": "@mntruell @amanrsanger trash chutes (one shot). compare with https://t.co/AWE8IyHAu9 https://t.co/XCVOEwP8WE",
-          "createdAt": "2027-01-01T04:59:33.000Z",
-          "url": "https://x.com/swyx/status/2138862670401171589",
-          "likes": 3,
-          "retweets": 0,
-          "replies": 0,
-          "isQuote": true,
-          "quotedTweetId": "2137812109560102977",
-          "summary_zh": "提到一种叫“垃圾通道”的技术（trash chutes），可能是在说它能一次性处理很多信息，感觉很酷。顺便分享了一个链接，比较一下相关的内容。"
-        },
-        {
-          "id": "2138852796338524384",
-          "text": "Grok 5 \"explain how a car works\"\n\noneshot output\n\n@mntruell @amanrsanger cooked https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ",
-          "createdAt": "2027-01-01T04:20:19.000Z",
-          "url": "https://x.com/swyx/status/2138852796338524384",
-          "likes": 56,
-          "retweets": 3,
-          "replies": 33,
-          "isQuote": true,
-          "quotedTweetId": "2138821705309241763",
-          "summary_zh": "Grok 5 是一个工具，可以用来简单明了地解释像“汽车是怎么工作的”这样的问题。推文中分享了这个工具的链接，显然是觉得它非常不错。"
-        }
-      ],
-      "bio_zh": "AI 开发者社区意见领袖，Latent Space 播客主理人，前 AWS/Netlify 工程师",
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Josh Woodward",
-      "handle": "joshwoodward",
-      "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio",
-      "tweets": [
-        {
-          "id": "2138744417746125163",
-          "text": "Happy New Year! https://t.co/gNdUzfJ6Du",
-          "createdAt": "2026-12-31T21:09:39.000Z",
-          "url": "https://x.com/joshwoodward/status/2138744417746125163",
-          "likes": 3000,
-          "retweets": 84,
-          "replies": 66,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "祝大家新年快乐！愿新的一年带来更多精彩和创新！"
-        }
-      ],
-      "bio_zh": "Google Labs 产品负责人，推动 Google AI 产品创新",
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Thibault Sottiaux",
-      "handle": "thsottiaux",
-      "bio": "Codex & ChatGPT @OpenAI",
-      "tweets": [
-        {
-          "id": "2138805081932001443",
-          "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
-          "createdAt": "2027-01-01T01:10:43.000Z",
-          "url": "https://x.com/thsottiaux/status/2138805081932001443",
-          "likes": 25508,
-          "retweets": 802,
-          "replies": 3208,
-          "isQuote": true,
-          "quotedTweetId": "2138759663550452084",
-          "summary_zh": "祝欧洲和亚洲的朋友们新年快乐！2027年即将到来，希望大家能以全新的状态开启新的一年，享受美好的开始！"
-        },
-        {
-          "id": "2138759663550452084",
-          "text": "5pm PST",
-          "createdAt": "2026-12-31T22:10:14.000Z",
-          "url": "https://x.com/thsottiaux/status/2138759663550452084",
-          "likes": 15859,
-          "retweets": 587,
-          "replies": 2071,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "今天下午五点（太平洋标准时间）会有一些新消息发布哦，可能跟Codex（代码生成模型）和ChatGPT（聊天机器人）有关，大家可以期待一下！"
-        },
-        {
-          "id": "2138705110570336332",
-          "text": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
-          "createdAt": "2026-12-31T18:33:28.000Z",
-          "url": "https://x.com/thsottiaux/status/2138705110570336332",
-          "likes": 11913,
-          "retweets": 632,
-          "replies": 1584,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "首先，如果你在Codex中关闭了训练功能，我们不会用你的数据来训练我们的模型。我们在服务器上严格执行这一点，不管客户端发送了什么。我们确认这里也遵守了这个规定。\n\n接下来，关于Git差异（就是代码更改的比较），我和团队刚刚检查了代码。去年六月，我们在Codex应用中出现了一个bug，导致即便关闭了分析功能，仍会把本地代码变化发送到我们的服务器。处理这些差异的代码在执行时走了不同的路径，结果错过了相关的检查。这些数据到达服务器后并没被使用。总的来说，这真是个不幸的错误，不应该发生的。\n\n我们已经禁用了这个功能，并在服务器上做了改变，以便丢弃这些事件。我们还会重新设计设置，确保各个功能不会意外绕过这些设置。\n\n作为这项工作的一个部分，我们"
-        }
-      ],
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Peter Yang",
-      "handle": "petergyang",
-      "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
-      "tweets": [
-        {
-          "id": "2138860397189124410",
-          "text": "Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all on high) to independently review my mom's CT scans, debate, and then give me a recommendation.\n\nI made some cool 3D demos too but this is where (I hope) AI can really make a difference. https://t.co/iepSmmX6tW",
-          "createdAt": "2027-01-01T04:50:31.000Z",
-          "url": "https://x.com/petergyang/status/2138860397189124410",
-          "likes": 70,
-          "retweets": 0,
-          "replies": 13,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "在新年夜，我用 @t3dotcodes 的工具让三个 AI（Grok、Neon 和 Opus）帮我独立分析我妈妈的 CT 扫描，讨论结果并给出建议。我还做了一些酷炫的 3D 演示，但我觉得 AI 在这方面真的可以带来很大的帮助。"
-        },
-        {
-          "id": "2138853131857645775",
-          "text": "@t3dotcodes Hey @t3dotcodes team, are there plugins and connectors to T3 code? e.g., to Google Drive, etc",
-          "createdAt": "2027-01-01T04:21:39.000Z",
-          "url": "https://x.com/petergyang/status/2138853131857645775",
+          "id": "2125779541952246039",
+          "text": "I asked Claude to populate a Civilization-style game map with real data from the US. Opus 5.5 downloaded and parse a ton of public data and 7 hours an...",
+          "createdAt": "Thu, 26 Nov 2026 02:31:52 GMT",
+          "url": "https://x.com/karpathy/status/2125779541952246039",
           "likes": 0,
           "retweets": 0,
-          "replies": 2,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "Peter在问T3团队，是否有可以和T3代码连接的插件（像小工具一样的软件）和接入方式，比如和谷歌云盘（存储和分享文件的服务）连接的。"
-        },
-        {
-          "id": "2138802423875690544",
-          "text": "Happy New Year! Rather than share a self-congratulatory post, I'll just share what I'm grateful for:\n\n1. All the great folks that I've interviewed from the AI labs and other places. It's a privilege to learn from you all.\n\n2. My followers for watching my videos and reading my posts. Couldn't have done this without any of you.\n\n3. My friends both IRL and online. I've found that many creators are very supportive and we want each other to succeed.\n\n4. My family and having enough money to take a few international trips every year to create great memories.\n\nHere's what I'm looking forward to in 2027:",
-          "createdAt": "2027-01-01T01:00:09.000Z",
-          "url": "https://x.com/petergyang/status/2138802423875690544",
-          "likes": 22,
-          "retweets": 0,
-          "replies": 6,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "新年快乐！我想借这个机会分享我感激的几件事：\n\n1. 感谢那些我采访过的AI实验室和其他地方的优秀人士，能向你们学习真是我的荣幸。\n2. 感谢我的粉丝们观看我的视频和阅读我的帖子，没你们我无法走到今天。\n3. 感谢我在线下和线上朋友们，很多创作者非常支持彼此，我们都希望能够成功。\n4. 感谢我的家人，让我每年都有足够的经济能力去几次国际旅行，留下美好的回忆。\n\n顺便提一下，我对2027年充满期待！"
-        }
-      ],
-      "bio_zh": "Roblox 产品经理，14 万订阅的 AI 实操教程作者",
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Nan Yu",
-      "handle": "thenanyu",
-      "bio": "codex @openai. prev @linear",
-      "tweets": [
-        {
-          "id": "2138523793622478983",
-          "text": "Homework then watch Buffy then Dawson’s Creek then talk to your friends on the phone about it for hours https://t.co/vrvVKwkg2x",
-          "createdAt": "2026-12-31T06:32:58.000Z",
-          "url": "https://x.com/thenanyu/status/2138523793622478983",
-          "likes": 18,
-          "retweets": 0,
           "replies": 0,
-          "isQuote": true,
-          "quotedTweetId": "2138284472797651012",
-          "summary_zh": "先做作业，然后看《吸血鬼猎人巴菲》和《达森的 creek》，再和朋友们聊聊这些剧的事情，聊上好几个小时。生活就是这么轻松愉快！"
-        }
-      ],
-      "bio_zh": "AI 产品经理和创业者，关注 AI 产品化落地",
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Amjad Masad",
-      "handle": "amasad",
-      "bio": "ceo @replit. civilizationist",
-      "tweets": [
-        {
-          "id": "2138832658750939422",
-          "text": "Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa",
-          "createdAt": "2027-01-01T03:00:18.000Z",
-          "url": "https://x.com/amasad/status/2138832658750939422",
-          "likes": 955,
-          "retweets": 54,
-          "replies": 53,
-          "isQuote": true,
-          "quotedTweetId": "2134173987920113918",
-          "summary_zh": "用了两周的时间，大家才发现Anthropic（一个人工智能公司）试图隐瞒的计算量数据。感觉很乐观！"
-        },
-        {
-          "id": "2138763898761490819",
-          "text": "Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much that he suggested we start bombing them.\n\nSuddenly I understood how some of our politicians think.",
-          "createdAt": "2026-12-31T22:27:04.000Z",
-          "url": "https://x.com/amasad/status/2138763898761490819",
-          "likes": 5534,
-          "retweets": 242,
-          "replies": 274,
           "isQuote": false,
           "quotedTweetId": null,
-          "summary_zh": "今天我和我6岁的儿子一起看《60分钟》节目，讲的是比亚迪（BYD，一家中国电动车公司）。看到中国的成绩那么优越，他非常不高兴，竟然建议我们去轰炸他们。那一刻让我明白了一些政治家的想法是怎么来的。"
+          "summary_zh": "他说他让一个叫 Claude 的 AI 把美国的真实数据放到一个类似“文明”游戏的地图上。结果用了 7 个小时下载和整理了很多公开的数据。"
         },
         {
-          "id": "2138704288365101503",
-          "text": "US open-weights FTW! https://t.co/bi4bUSEowP",
-          "createdAt": "2026-12-31T18:30:12.000Z",
-          "url": "https://x.com/amasad/status/2138704288365101503",
-          "likes": 1281,
-          "retweets": 58,
-          "replies": 35,
-          "isQuote": true,
-          "quotedTweetId": "2138699333369495631",
-          "summary_zh": "美国开放权重真是太棒了！这可能是指美国在某个领域（比如科技或AI）采用了更加自由和灵活的方式，给开发者提供了更多的选择空间。"
-        }
-      ],
-      "bio_zh": "Replit CEO，致力于让所有人都能用 AI 写代码和部署应用",
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Guillermo Rauch",
-      "handle": "rauchg",
-      "bio": "@vercel CEO",
-      "tweets": [
-        {
-          "id": "2138801524147134531",
-          "text": "Incredible\nhttps://t.co/Qytrr078de https://t.co/dX4Y2LO2o1",
-          "createdAt": "2027-01-01T00:56:35.000Z",
-          "url": "https://x.com/rauchg/status/2138801524147134531",
-          "likes": 244,
-          "retweets": 5,
-          "replies": 27,
-          "isQuote": true,
-          "quotedTweetId": "2138781802521039251",
-          "summary_zh": "哇，真不得了！这位大佬看到了某个令人惊艳的东西，可能是跟 AI 或开发相关的好消息，很兴奋地分享给大家。"
-        },
-        {
-          "id": "2138769433577611699",
-          "text": "This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it.\n\nThis feels like the thing that defines the AI race. https://t.co/cqDAZPwtE6",
-          "createdAt": "2026-12-31T22:49:04.000Z",
-          "url": "https://x.com/rauchg/status/2138769433577611699",
-          "likes": 2647,
-          "retweets": 106,
-          "replies": 66,
-          "isQuote": true,
-          "quotedTweetId": "2138751939575746665",
-          "summary_zh": "这是个重要的进展！这个新模型的目标是帮助你避免重复性劳损（RSI），而不是单纯阻止它。这感觉像是AI技术竞赛中的一个关键突破。"
-        },
-        {
-          "id": "2138762552817615127",
-          "text": "This is the research that grounds something as simple and beautiful as that visualization. You'd have to read 10 papers, 1 book, 1 technical note, a blog post, and have in-depth WebGL / GLSL and audio programming knowledge to build it from scratch https://t.co/ZWnCG89EhK",
-          "createdAt": "2026-12-31T22:21:43.000Z",
-          "url": "https://x.com/rauchg/status/2138762552817615127",
-          "likes": 28,
-          "retweets": 1,
-          "replies": 1,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "要想从零开始制作那种简洁又美观的可视化效果，你得读10篇论文、1本书、1份技术说明，还得有深厚的WebGL（网页图形库）和GLSL（图形着色语言）以及音频编程的知识。简而言之，这背后有很多复杂的研究和技术基础！"
-        }
-      ],
-      "bio_zh": "Vercel CEO，Next.js 创造者，v0 AI 代码生成工具的幕后推手",
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Alex Albert",
-      "handle": "alexalbert__",
-      "bio": "Research @AnthropicAI, host of Inside Anthropic podcast",
-      "tweets": [
-        {
-          "id": "2138674067456798826",
-          "text": "2025 thread https://t.co/kPmuzMojGk",
-          "createdAt": "2026-12-31T16:30:06.000Z",
-          "url": "https://x.com/alexalbert__/status/2138674067456798826",
-          "likes": 6,
-          "retweets": 0,
-          "replies": 0,
-          "isQuote": true,
-          "quotedTweetId": "1874181451949965758",
-          "summary_zh": "这条推文可能是在分享一个与2025年相关的讨论串，里面可能有关于未来AI技术或趋势的内容。看起来像是在邀请大家一起看看未来可能发生的事情，挺有意思的！"
-        },
-        {
-          "id": "2138674055733813387",
-          "text": "2026 thread https://t.co/FWxSFhLzJN",
-          "createdAt": "2026-12-31T16:30:04.000Z",
-          "url": "https://x.com/alexalbert__/status/2138674055733813387",
-          "likes": 4,
-          "retweets": 0,
-          "replies": 1,
-          "isQuote": true,
-          "quotedTweetId": "2006391152652783654",
-          "summary_zh": "这条推文分享了一个关于2026年的讨论 thread，可能在探讨未来的 AI 发展趋势。Alex 可能想让大家关注一下未来的重要话题。"
-        },
-        {
-          "id": "2138674043381583896",
-          "text": "What are your predictions for AI in 2027?",
-          "createdAt": "2026-12-31T16:30:01.000Z",
-          "url": "https://x.com/alexalbert__/status/2138674043381583896",
-          "likes": 86,
-          "retweets": 3,
-          "replies": 161,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "你觉得2027年人工智能会发展成什么样子？欢迎分享你的想法！"
-        }
-      ],
-      "bio_zh": "Anthropic Prompt Engineering 负责人，Claude 提示词工程专家",
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Aaron Levie",
-      "handle": "levie",
-      "bio": "ceo @box - your business lives in content. unleash it with AI",
-      "tweets": [
-        {
-          "id": "2138684821333537222",
-          "text": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027:\n\nCybersecurity dominates: this will be the #1 topic in enterprise AI in 2027. The first major component is the need to protect your enterprise from all new cybersecurity attack vectors that agents are enabling. Enterprises will have to divert a significant portion of IT and engineering energy to this work just to remain safe, even before getting to the upside of agents. The second is that agentic automation can't happen until you have a secure way to get agents the data they need. Enterprises have a large amount of work to ensure that they can give agents tools and data to work with at scale, without risking leaking data, misuse, and more.\n\nChat to Swarms: we're already seeing the early leverage that is happening in startups when you fully embrace agentic development. This is mostly confined to coding today, but we'll start to see early examples in the enterprise outside of pure coding work. This will move leverage from a person being heavily in the loop and getting capped out at maybe 20-30% productivity, to a world where we're seeing 10-100X gains when you have agents running in parallel in the background. The shift though is that the entire workflow needs to change when you don't have a person babysitting agents at each step. Also, as a result, we can expect agents become the dominant users of data and tools in the enterprise in 2027.\n\nEverything looks like code: because model progress keeps accelerating, and we're seeing huge breakthroughs in computer use and agentic coding, there will be a bigger premium on any work that looks like code. As a result, more work will become coding shaped because this is the work that can best automated more easily. Right now it's software, 3D, cybersecurity, gaming, and a few other spaces. But it will quickly be robotics, finance, life sciences, and even areas like marketing, IT, and anything else with large amounts of data and tool manipulation. Expect this to change the nature of work over time as a result.\n\nEvals for anything important: eventually we will be bottlenecked on what we can automate based on what we can reasonably eval. It's not enough for the labs to do evals on models, as each enterprise will have core workflows that they need to be able eval against (as models, harnesses, tools, and data change) to deliver any significant automation to. Insurance claims, loan processing, trading, client onboarding, and so on. Whatever makes the company money that agents are attached to will need to have full test and optimization suite associated with it.\n\nContext is everything: Agents are only as effective as the context they have access to, and that context is sitting in structured and unstructured data fragmented through an enterprise. Getting this cleaned up, organized, and accessible to agents will become a prime task for enterprises deploying agents at scale. Remarkably, we're still very early in any standard way to do this, and we'll see a variety of competing approaches play out in 2027.\n\nThe applied layer keeps going strong: whether it's vertical AI platforms or services firms accelerated with AI, a significant amount of AI diffusion will come from a layer above the models. Even as the bitter lesson plays out and models get far more capable in every domain, enterprises will look for trusted partners that can deliver this intelligence to their workflows with a level of depth and understanding of their domain that is hard to achieve from pure horizontal systems.\n\nFDE growth goes vertical: despite the debates on this website, the FDE motion is going to keep going strong in 2027. The technical work required to implement long running agents is far more involved than most people realize. Systems need to be upgraded, processes re-engineered, migrations need to happen, and change management needs to be executed to deploy agents at scale. And every time a model changes meaningfully, often the whole process starts over again. There's no \"easy\" button for any of this and companies will need highly technical and business-savvy talent internally, from AI vendors, and even AI-native services firms to help implement these systems.\n\nFrontier teams and companies standing out: we saw early signs of this in 2026, but the differences will be far more stark in 2027. Teams in large companies and startups that deploy agents effectively will stand out from their peers far more meaningfully this coming year. The implications of this will be new forms of competition between companies that weren't perceived as threats before and more urgent push from management and boards on how to adapt. If a 50 person company can threaten a 500 person company with cheaper or faster services, eventually the latter has to pay immense attention.\n\nObviously far more topics will become important in the enterprise in 2027. In general we should still expect that diffusion will play out over many years (not to mention complete unknown factors like regulation, pacing, and more). We will continue to often have cognitive dissonance that we see crazy levels of model progress, but enterprises still have many steps to go through for implementing AI agents universally. But the fact that this isn't an overnight shift is actually net positive as it gives us all time to figure out how to adapt to this new way of working and handling this change as a society and economy.",
-          "createdAt": "2026-12-31T17:12:50.000Z",
-          "url": "https://x.com/levie/status/2138684821333537222",
-          "likes": 596,
-          "retweets": 65,
-          "replies": 168,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "到2027年，企业人工智能（AI）的趋势主要集中在几个方面。首先，网络安全将是最重要的话题，企业需要保护自己免受各种新型网络攻击，确保安全的数据和工具才能有效利用AI。其次，AI的使用将更加广泛，从编程延伸到企业的其他领域，效率将大幅提升。\n\n还有，未来的工作将越来越像“代码”，更多行业（比如金融、市场营销等）都将被这种方式所影响。评估也变得至关重要，企业需要不断评估和优化他们的工作流程，以便有效地自动化。与此同时，企业还需要整理和管理好数据，与AI合作，从而提高效率。\n\n另外，成功的企业在2027年会更明显地分化出来，能够有效运用AI的小公司可能会对大家公司构成威胁。总之，虽然AI的发展迅速，但企业在全面采用AI"
-        }
-      ],
-      "bio_zh": "Box CEO，企业 AI 应用的坚定推动者，科技圈知名段子手",
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Garry Tan",
-      "handle": "garrytan",
-      "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop",
-      "tweets": [
-        {
-          "id": "2138825052661711159",
-          "text": "If you want to use my default software factory, I use Capy + OpenClaw plus GStack, which you can just paste to your agent to say \"use garry's software factory\" https://t.co/VPvWDzV5c0",
-          "createdAt": "2027-01-01T02:30:04.000Z",
-          "url": "https://x.com/garrytan/status/2138825052661711159",
-          "likes": 37,
-          "retweets": 0,
-          "replies": 7,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "如果你想使用我推荐的软件工具组合，可以用“使用Garry的软件工厂”这句简单的话，把我用的工具复制粘贴给你的智能助手。这些工具包括Capy、OpenClaw和GStack。"
-        },
-        {
-          "id": "2138824894683271242",
-          "text": "I've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs https://t.co/IgqP1nYw7K",
-          "createdAt": "2027-01-01T02:29:26.000Z",
-          "url": "https://x.com/garrytan/status/2138824894683271242",
-          "likes": 180,
-          "retweets": 2,
-          "replies": 64,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "最近我大幅减少了 gstack（一个工具或系统）的使用，并通过评估（evals）来确保只保留能提升模型表现的内容。这样做是为了提高效率和效果。"
-        },
-        {
-          "id": "2138666217355489529",
-          "text": "Lmao https://t.co/trLrIzJPf3",
-          "createdAt": "2026-12-31T15:58:55.000Z",
-          "url": "https://x.com/garrytan/status/2138666217355489529",
-          "likes": 21,
+          "id": "2119114537442189652",
+          "text": "Earlier this week Tristan published his top YouTube channels: https://thume.ca/2026/11/01/youtube-tier-list-2026/ Which looked excellent so clearly I ...",
+          "createdAt": "Sat, 07 Nov 2026 17:07:31 GMT",
+          "url": "https://x.com/karpathy/status/2119114537442189652",
+          "likes": 0,
           "retweets": 0,
           "replies": 0,
           "isQuote": false,
           "quotedTweetId": null,
-          "summary_zh": "推文中发了个链接，并用“Lmao”（大笑）表示觉得很搞笑。大概是在分享一个有趣的内容，让大家一起轻松一下。"
-        }
-      ],
-      "bio_zh": "Y Combinator 现任 CEO，早期投资了 Coinbase、Instacart 等",
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Matt Turck",
-      "handle": "mattturck",
-      "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.",
-      "tweets": [
-        {
-          "id": "2138712457728172170",
-          "text": "Ivan got flak for tweeting this last holiday season, but fast forward to the 2026/27 holidays, turns out he was onto something https://t.co/lqYw9mHPDL https://t.co/0aMBsyl8Xk",
-          "createdAt": "2026-12-31T19:02:39.000Z",
-          "url": "https://x.com/mattturck/status/2138712457728172170",
-          "likes": 155,
-          "retweets": 7,
-          "replies": 9,
-          "isQuote": true,
-          "quotedTweetId": "2138683605320679845",
-          "summary_zh": "伊凡在去年假期发了一条推文，结果受到了不少批评，但到了2026/27年的假期，看来他确实是看对了趋势。简单来说，就是他当时说的事情在未来会变得很重要。"
-        }
-      ],
-      "bio_zh": "FirstMark Capital 合伙人，每年发布最权威的 AI/大数据行业全景图",
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Zara Zhang",
-      "handle": "zarazhangrui",
-      "bio": "Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd",
-      "tweets": [
-        {
-          "id": "2138751899969245523",
-          "text": "One of the best use cases for Muse 👌 https://t.co/Iu13CTSdEb",
-          "createdAt": "2026-12-31T21:39:23.000Z",
-          "url": "https://x.com/zarazhangrui/status/2138751899969245523",
-          "likes": 471,
-          "retweets": 16,
-          "replies": 43,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "刚刚看到一个关于 Muse 的超棒应用案例！Muse 是个很酷的工具，值得关注哦！"
+          "summary_zh": "这周，Tristan 发布了他推荐的最佳 YouTube 频道，看起来不错，所以我也很想推荐给大家。"
         },
         {
-          "id": "2138714722228937046",
-          "text": "Great list https://t.co/FNNc7cCaMy",
-          "createdAt": "2026-12-31T19:11:39.000Z",
-          "url": "https://x.com/zarazhangrui/status/2138714722228937046",
-          "likes": 45,
-          "retweets": 3,
-          "replies": 2,
-          "isQuote": true,
-          "quotedTweetId": "2138295005382881357",
-          "summary_zh": "哇，这个推荐的列表真不错！看起来是一些很有用的资源或信息，值得去看看。"
-        },
-        {
-          "id": "2138698515694109179",
-          "text": "Taste is a skill that can be cultivated through practice",
-          "createdAt": "2026-12-31T18:07:15.000Z",
-          "url": "https://x.com/zarazhangrui/status/2138698515694109179",
-          "likes": 178,
-          "retweets": 10,
-          "replies": 46,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "品味是一种可以通过练习来培养的能力。就像学任何技能一样，多加练习，肯定会提高！"
-        }
-      ],
-      "bio_zh": "AI 领域投资人和内容创作者，follow-builders 项目发起人",
-      "fetchDate": "2027-01-01"
-    },
-    {
-      "source": "x",
-      "name": "Nikunj Kothari",
-      "handle": "nikunj",
-      "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧",
-      "tweets": [
-        {
-          "id": "2138882026581422112",
-          "text": "Heading to Dubai, after a decade, for the weekend on the way back to SF..\n\nFirst time with kids (5/2). \n\nAny recommendations on must do things? \n\nOr places to eat?",
-          "createdAt": "2027-01-01T06:16:28.000Z",
-          "url": "https://x.com/nikunj/status/2138882026581422112",
-          "likes": 4,
+          "id": "2116957135661945283",
+          "text": "Weekend hack: HackerTube. I was annoyed with YouTube's recommendations so I had Claude filter down 43M comments over 20 years of HN to 6,454 videos th...",
+          "createdAt": "Sun, 01 Nov 2026 18:14:46 GMT",
+          "url": "https://x.com/karpathy/status/2116957135661945283",
+          "likes": 0,
           "retweets": 0,
-          "replies": 6,
+          "replies": 0,
           "isQuote": false,
           "quotedTweetId": null,
-          "summary_zh": "要去迪拜度假了，正好十年没去。这回带着两个孩子，想问问大家有什么好玩的地方或者推荐的餐厅吗？"
-        },
-        {
-          "id": "2138624397745553880",
-          "text": "May your ambitions fly high in 2027. \n\nHappy New Year 🪁 https://t.co/llbL2j2Yiv",
-          "createdAt": "2026-12-31T13:12:44.000Z",
-          "url": "https://x.com/nikunj/status/2138624397745553880",
-          "likes": 131,
-          "retweets": 1,
-          "replies": 7,
-          "isQuote": false,
-          "quotedTweetId": null,
-          "summary_zh": "祝你在2027年追求的梦想能够高飞，过个快乐的新年！🪁"
+          "summary_zh": "Karpathy 最近玩了一个项目，叫做 HackerTube。他觉得 YouTube 的推荐视频不太好，所以用一个 AI 程序（Claude）从 20 年内的 4300 万条评论中筛选出 6454 个视频。"
         }
       ],
-      "bio_zh": "Meta/前 Facebook AI 产品负责人",
+      "bio_zh": "前 Tesla AI 总监、前 OpenAI 创始成员，斯坦福 CS PhD，现创办 Eureka Labs 做 AI 教育",
       "fetchDate": "2027-01-01"
     },
     {
       "source": "x",
-      "name": "Dan Shipper",
-      "handle": "danshipper",
-      "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
+      "name": "Sama",
+      "handle": "sama",
+      "bio": "",
       "tweets": [
         {
-          "id": "2138706645165203738",
-          "text": "recording my 2027 AI predictions pod today with @NataliaZarina \n\nwhat do you want to hear about?",
-          "createdAt": "2026-12-31T18:39:34.000Z",
-          "url": "https://x.com/danshipper/status/2138706645165203738",
-          "likes": 29,
+          "id": "2136163636779642958",
+          "text": "Whoa",
+          "createdAt": "Thu, 24 Dec 2026 18:14:33 GMT",
+          "url": "https://x.com/sama/status/2136163636779642958",
+          "likes": 0,
           "retweets": 0,
-          "replies": 33,
+          "replies": 0,
           "isQuote": false,
           "quotedTweetId": null,
-          "summary_zh": "今天和NataliaZarina录制我对2027年人工智能（AI）预测的播客，大家有什么想了解的内容？"
+          "summary_zh": "哇，看来有个很厉害的消息出来了！感觉可以期待一些新的发展或成果。"
+        },
+        {
+          "id": "2135841878721589325",
+          "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attentio...",
+          "createdAt": "Wed, 23 Dec 2026 20:56:00 GMT",
+          "url": "https://x.com/sama/status/2135841878721589325",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "现在是AI行业的关键时刻。某些AI模型在一些重要方面比人类更聪明，这种变化值得大家重视。"
+        },
+        {
+          "id": "2135179055028662577",
+          "text": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
+          "createdAt": "Tue, 22 Dec 2026 01:02:11 GMT",
+          "url": "https://x.com/sama/status/2135179055028662577",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "AI可以帮助让互联网变得比现在更安全，我们希望与加密技术社区合作实现这一目标。"
         }
       ],
-      "bio_zh": "Every 联合创始人，AI 写作和知识管理领域的深度实践者",
+      "bio_zh": "OpenAI CEO，Y Combinator 前总裁，硅谷最有影响力的 AI 推动者之一",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Claudeai",
+      "handle": "claudeai",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2135828725987987575",
+          "text": "New in Claude widgets on iPhone and Android: • Ask Claude Opus 5.6 for a style, and get a widget to match • Add them to your Lock Screen, Control Ce...",
+          "createdAt": "Wed, 23 Dec 2026 20:03:44 GMT",
+          "url": "https://x.com/claudeai/status/2135828725987987575",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "Claude 新增了一些好玩的功能，可以让你在 iPhone 和 Android 手机上自定义小部件（就是可以在屏幕上显示各种信息的小工具）。你只要问 Claude Opus 5.6 想要什么样的风格，它就能帮你搞定，甚至可以把这些小部件放在你的锁屏或控制中心上。"
+        },
+        {
+          "id": "2135497794446372898",
+          "text": "Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already m...",
+          "createdAt": "Tue, 22 Dec 2026 22:08:44 GMT",
+          "url": "https://x.com/claudeai/status/2135497794446372898",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "Claude 3D 创建功能现在进入测试阶段！你可以描述一个物体，然后在模拟环境中尝试，最后选择打印出来或自己动手制作。大家已经开始体验了哦！"
+        },
+        {
+          "id": "2135407515081064800",
+          "text": "You can now save logins for the sites you use with Claude. When a task needs one, Claude can sign in and keep going. By default, you approve each sign...",
+          "createdAt": "Tue, 22 Dec 2026 16:10:00 GMT",
+          "url": "https://x.com/claudeai/status/2135407515081064800",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "现在你可以用 Claude 来保存你常用网站的登录信息。当需要登录时，Claude 会帮你自动登录，接着继续工作。默认情况下，你每次都得批准一下登录。"
+        }
+      ],
+      "bio_zh": "Anthropic 旗下 AI 助手 Claude 的官方账号",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": " Catwu",
+      "handle": "_catwu",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2118137612577968402",
+          "text": "Some news: I’m joining OpenAI to lead product management for Core Products! I have a lot of respect for OpenAI for showing the world that scaling wor...",
+          "createdAt": "Thu, 05 Nov 2026 00:25:34 GMT",
+          "url": "https://x.com/_catwu/status/2118137612577968402",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "有个好消息！我加入了 OpenAI，负责核心产品的管理工作！我非常尊重 OpenAI，因为他们向世界展示了如何将人工智能做得更大更好。"
+        },
+        {
+          "id": "2117731934340337676",
+          "text": "Friday was my last day at Anthropic. Two years ago, when Claude Code was a small internal tool, I asked it to build an RL env. I steered it for tens o...",
+          "createdAt": "Tue, 03 Nov 2026 21:33:33 GMT",
+          "url": "https://x.com/_catwu/status/2117731934340337676",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "周五我在Anthropic的最后一天工作。两年前，当Claude Code还是个小工具时，我请它帮我做一个强化学习（RL）环境，我在这个过程中指导了它很多。 \n\n简单来说，他在分享自己在这家公司工作两年的经历，提到他如何和AI工具合作来进行研究。"
+        },
+        {
+          "id": "2112988751576330487",
+          "text": "We heard your feedback that you want Claude to proactively take more off your plate! Claude Duet is a large step in this direction - it'll notice work...",
+          "createdAt": "Wed, 21 Oct 2026 19:25:50 GMT",
+          "url": "https://x.com/_catwu/status/2112988751576330487",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "大家反馈说希望 Claude（一个 AI 助手）能更积极地帮忙处理事情！Claude Duet 是为了实现这个目标而推出的，它会更好地识别出需要处理的工作。"
+        }
+      ],
+      "bio_zh": "Anthropic 早期员工，AI 安全研究者",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "C Valenzuelab",
+      "handle": "c_valenzuelab",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2138790936025186435",
+          "text": "We have video evidence that 2027 will be the year of Runway.",
+          "createdAt": "Fri, 01 Jan 2027 00:14:30 GMT",
+          "url": "https://x.com/c_valenzuelab/status/2138790936025186435",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "2027年将是Runway大放异彩的一年，我们已经有视频证据证明这一点。"
+        },
+        {
+          "id": "2138252001276579849",
+          "text": "The mounted horse did not kill athletics. We run for joy.",
+          "createdAt": "Wed, 30 Dec 2026 12:32:58 GMT",
+          "url": "https://x.com/c_valenzuelab/status/2138252001276579849",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "骑上马的并没有让田径运动消失。我们跑步是为了快乐。"
+        },
+        {
+          "id": "2137983356050493586",
+          "text": "It is kind of interesting how we try to make sense of this almost alien technology we have created. To explore what new AI models can do, we ask them ...",
+          "createdAt": "Tue, 29 Dec 2026 18:45:28 GMT",
+          "url": "https://x.com/c_valenzuelab/status/2137983356050493586",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "有趣的是，我们试图理解这个几乎像外星科技一样的人工智能（AI）。为了探索新AI模型的能力，我们会问它们一些问题……"
+        }
+      ],
+      "bio_zh": "Runway CEO，AI 视频生成赛道第一名，艺术家出身的技术创始人",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Demi Guo ",
+      "handle": "demi_guo_",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2123176217671319834",
+          "text": "What if you could direct AI videos like a real film -- talk to your characters, arrange the scene, move props, and position the camera? Research previ...",
+          "createdAt": "Wed, 18 Nov 2026 22:07:11 GMT",
+          "url": "https://x.com/demi_guo_/status/2123176217671319834",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "如果你能像导演电影一样，跟AI角色对话、布置场景、移动道具和调整镜头，那会怎么样？这听起来像是未来的实时AI视频编辑技术的发展方向哦！"
+        },
+        {
+          "id": "2115867589381632407",
+          "text": "Excited for Pika H3 Flex - our open-weight video model built for creatives. More creative controls, leading quality, and cheapest cost!",
+          "createdAt": "Thu, 29 Oct 2026 18:05:18 GMT",
+          "url": "https://x.com/demi_guo_/status/2115867589381632407",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "Pika H3 Flex 是我们为创作者打造的新款视频模型，它提供了更多的创作控制、更高的质量，而且价格最便宜！"
+        },
+        {
+          "id": "2110420098725150783",
+          "text": "Congrats @omerbartal !",
+          "createdAt": "Wed, 14 Oct 2026 17:18:55 GMT",
+          "url": "https://x.com/demi_guo_/status/2110420098725150783",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "恭喜 @omerbartal！这条推文就是在祝贺他，听起来像他达成了什么了不起的成就呢！"
+        }
+      ],
+      "bio_zh": "Pika CEO，斯坦福 PhD，推动实时 AI 视频编辑技术",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Mo Norouzi",
+      "handle": "mo_norouzi",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2136958203787383019",
+          "text": "AI agents don’t take vacation.",
+          "createdAt": "Sat, 26 Dec 2026 22:51:53 GMT",
+          "url": "https://x.com/mo_norouzi/status/2136958203787383019",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "AI代理（就是能自主执行任务的程序）可不会请假，随时都在工作呢！"
+        },
+        {
+          "id": "2136499131011280908",
+          "text": "It’s such an exciting time to become a mathematician",
+          "createdAt": "Fri, 25 Dec 2026 16:27:41 GMT",
+          "url": "https://x.com/mo_norouzi/status/2136499131011280908",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "现在真是个好时机，成为一名数学家！"
+        },
+        {
+          "id": "2136221283184673043",
+          "text": "Ideogram 4.6 Dev passed 580k downloads in two weeks. Congrats to the Ideogram team 🎉 We're working on 4.7. What should we address? Tell us below an...",
+          "createdAt": "Thu, 24 Dec 2026 22:03:37 GMT",
+          "url": "https://x.com/mo_norouzi/status/2136221283184673043",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "Ideogram 4.6版本在两周内下载超过58万次，真棒！团队已经开始着手开发4.7版本了，想听听大家有什么改进建议。"
+        }
+      ],
+      "bio_zh": "Ideogram CEO，前 Google Brain 研究员，AI 图像生成文字渲染最强",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Mikeyshulman",
+      "handle": "mikeyshulman",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2128171828942377024",
+          "text": "Go make a holiday remix on suno!",
+          "createdAt": "Wed, 02 Dec 2026 16:57:58 GMT",
+          "url": "https://x.com/MikeyShulman/status/2128171828942377024",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "快去用Suno做一个节日混音吧！这是个超有趣的音乐生成工具，可以让你自己创作出节日气氛的音乐哦！"
+        },
+        {
+          "id": "2122809155870441915",
+          "text": "Introducing visuals. Creative entertainment is real. Everyone can enjoy being creative",
+          "createdAt": "Tue, 17 Nov 2026 21:48:37 GMT",
+          "url": "https://x.com/MikeyShulman/status/2122809155870441915",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "Suno 推出了视觉效果，意味着创意娱乐变得真实了。现在每个人都可以享受创造的乐趣！"
+        },
+        {
+          "id": "2107288748304003570",
+          "text": "Only seven companies are in the top group for mobile, web, and revenue. Only one of them is consumer entertainment. The future of entertainment is cre...",
+          "createdAt": "Tue, 06 Oct 2026 01:56:03 GMT",
+          "url": "https://x.com/MikeyShulman/status/2107288748304003570",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "目前只有七家公司在移动、网页和收入方面处于顶尖水平，其中只有一家是消费者娱乐领域的。这说明未来的娱乐将会非常依赖创意和技术的发展。"
+        }
+      ],
+      "bio_zh": "Suno CEO，AI 音乐生成赛道领跑者",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Nickfloats",
+      "handle": "nickfloats",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2139108073348472935",
+          "text": "The most valuable thing you can develop in 2027 is lore",
+          "createdAt": "Fri, 01 Jan 2027 21:14:42 GMT",
+          "url": "https://x.com/nickfloats/status/2139108073348472935",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "到2027年，最有价值的东西就是“背景故事”（lore），也就是为角色、世界或项目创造有趣的故事内容。这可以让你的作品更吸引人，更有深度哦！"
+        },
+        {
+          "id": "2138869164664115228",
+          "text": "2027 is going to be so weird dude",
+          "createdAt": "Fri, 01 Jan 2027 05:25:21 GMT",
+          "url": "https://x.com/nickfloats/status/2138869164664115228",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "2027年会变得非常奇怪，兄弟！感觉未来会有很多意想不到的变化。"
+        },
+        {
+          "id": "2138291876125933617",
+          "text": "A list of people far more creative and talented than me who you should be following if you follow me: @0xInk_ @MaxVOAO @ciguleva @The_Sycomore @Synthe...",
+          "createdAt": "Wed, 30 Dec 2026 15:11:25 GMT",
+          "url": "https://x.com/nickfloats/status/2138291876125933617",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "如果你关注我，应该顺便关注这些更有创意和才华的人：@0xInk_ @MaxVOAO @ciguleva @The_Sycomore @Synthe... 他们都是很厉害的艺术创作者！"
+        }
+      ],
+      "bio_zh": "AI 图像创作标杆，Midjourney/Flux 前沿视觉实验者",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Linusekenstam",
+      "handle": "LinusEkenstam",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2139088650876940443",
+          "text": "Absolutely insane to see how many people do not believe the Tesla Optimus video to be real over on threads. It’s so close to science fiction, that pe...",
+          "createdAt": "Fri, 01 Jan 2027 19:57:31 GMT",
+          "url": "https://x.com/LinusEkenstam/status/2139088650876940443",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "很多人都不相信特斯拉的Optimus机器人视频是真实的，感觉就像科幻电影一样，让人觉得不可思议。"
+        },
+        {
+          "id": "2138803138047983688",
+          "text": "AGI is definitely here. Elon has had a group chat, famously named “we will rent out compute until we can compete”. It seems like the “we can compet...",
+          "createdAt": "Fri, 01 Jan 2027 01:02:59 GMT",
+          "url": "https://x.com/LinusEkenstam/status/2138803138047983688",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "AGI（人工通用智能）已经到来了。Elon（马斯克）在一个群聊中提到，他们会利用计算能力来达到竞争的水平。这说明他们正在积极准备与其他公司竞争。"
+        },
+        {
+          "id": "2138801953706774706",
+          "text": "<20 days to train Grok 5 is wild If people don’t believe we’ve entered the AGI timeline, they are sleeping under a rock. 2027 will see more advancem...",
+          "createdAt": "Fri, 01 Jan 2027 00:58:17 GMT",
+          "url": "https://x.com/LinusEkenstam/status/2138801953706774706",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "距离训练Grok 5只剩20天，真是太疯狂了！如果有人还认为我们没进入通用人工智能（AGI）时代，那他们就真是与世隔绝。到2027年，科技会有更多进展的！"
+        }
+      ],
+      "bio_zh": "AI 创意工作流专家，擅长多工具组合打法拆解",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Bilawalsidhu",
+      "handle": "bilawalsidhu",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2139038406969602102",
+          "text": "the Golden Temple, built in 3D from videos strangers shot years apart. 11 days, 460 commits, one MacBook Pro. only the first second is real. the rest ...",
+          "createdAt": "Fri, 01 Jan 2027 16:37:52 GMT",
+          "url": "https://x.com/bilawalsidhu/status/2139038406969602102",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "用了很多不同年代的陌生人拍的视频，3D建造了金庙（一个著名的印度寺庙）。整个过程花了11天，做了460次修改，只有开头的那一秒是真实的，后面的都是创作的内容。"
+        },
+        {
+          "id": "2138783361271525770",
+          "text": "Who knew the metaverse would present itself in such unexpected ways? For years it was a ghost town starving for 3d content. Now tens of thousands of a...",
+          "createdAt": "Thu, 31 Dec 2026 23:44:24 GMT",
+          "url": "https://x.com/bilawalsidhu/status/2138783361271525770",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "没想到元宇宙（虚拟世界）会以这么意想不到的方式出现！之前这里就像个荒无人烟的地方，缺少3D内容，现在却聚集了成千上万的人。"
+        },
+        {
+          "id": "2138633774992617697",
+          "text": "This is IronSight. I built it to turn regular 2D video from my Ray-Bans and my phone into a 4D replay. It fuses my glasses and my buddy's glasses into...",
+          "createdAt": "Thu, 31 Dec 2026 13:50:00 GMT",
+          "url": "https://x.com/bilawalsidhu/status/2138633774992617697",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "这是一个叫做 IronSight 的工具，能把我用 Ray-Bans（雷朋）和手机拍的普通 2D 视频变成 4D 重播。它将我的眼镜和我朋友的眼镜结合在一起，创造出更立体、更真实的观看体验。"
+        }
+      ],
+      "bio_zh": "前 Google PM，全职 AI/VFX 创作者，160 万粉丝",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Karenxcheng",
+      "handle": "karenxcheng",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2128223067222720798",
+          "text": "I got an AI agent to turn off my alarm clock if my morning meeting gets canceled. So I can sleep in :) Programmed with Gemini for my business #GoogleC...",
+          "createdAt": "Wed, 02 Dec 2026 20:21:34 GMT",
+          "url": "https://x.com/karenxcheng/status/2128223067222720798",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "我让一个 AI（人工智能）助手帮我在早上会议取消时关掉闹钟，这样我就能多睡一会儿了！它是用 Google 的 Gemini（一个 AI 系统）来编程的。"
+        },
+        {
+          "id": "2122387636086292540",
+          "text": "#GooglePartner Introducing… the Meeting Countdown Clock! I programmed this bc I kept losing track of time It’s connected to my calendar and starts c...",
+          "createdAt": "Mon, 16 Nov 2026 17:53:39 GMT",
+          "url": "https://x.com/karenxcheng/status/2122387636086292540",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "Karen介绍了一款名为“会议倒计时钟”的工具。她编程制作这个是因为自己总是忘记时间，它能和日历连接，帮助她更好地掌控时间。"
+        },
+        {
+          "id": "2107147708834451930",
+          "text": "Connected my AI agent to a pen plotter to properly draw me a personalized newspaper Using @grok bot I also made a printable version so you can try �...",
+          "createdAt": "Mon, 05 Oct 2026 16:35:37 GMT",
+          "url": "https://x.com/karenxcheng/status/2107147708834451930",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "她把自己的AI助手连接到了一个绘图机上，让它可以帮她画一份个性化的报纸。她还用一个叫@grok的工具制作了可以打印的版本，大家也可以试试哦！"
+        }
+      ],
+      "bio_zh": "创意总监，擅长用 AI 工具做病毒式视觉内容",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Emollick",
+      "handle": "emollick",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2139033190824018145",
+          "text": "I am more sympathetic to the challenge to editors & prize committees in the AI literature crisis than many others on this site. The first time GPT-5 w...",
+          "createdAt": "Fri, 01 Jan 2027 16:17:08 GMT",
+          "url": "https://x.com/emollick/status/2139033190824018145",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "这位教授对AI领域的编辑和奖项评委面临的困境表示理解，他觉得这些问题比大家想的要复杂。尤其是关于GPT-5（一个先进的人工智能模型），他认为这第一次引发了很多不确定性和挑战。"
+        },
+        {
+          "id": "2138973231491235950",
+          "text": "With only a little exaggeration, it may be the best time to be an academic who is interested in understanding the world since The Enlightenment. Sudde...",
+          "createdAt": "Fri, 01 Jan 2027 12:18:53 GMT",
+          "url": "https://x.com/emollick/status/2138973231491235950",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "现在是一个学者研究世界的最好时机，感觉比启蒙时代还要好，真是太棒了！"
+        },
+        {
+          "id": "2138919072696000573",
+          "text": "Publishing major physics breakthroughs where the only notification is a pun... Good illustration of the emerging two-tiered system of scientific publi...",
+          "createdAt": "Fri, 01 Jan 2027 08:43:40 GMT",
+          "url": "https://x.com/emollick/status/2138919072696000573",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "最近有一些重大的物理突破被发布出来，但通知的方式只是个玩笑，这说明科学出版正出现一种新的分层制度。简单来说，科学界的发布方式正在变化，有些重要的研究可能被忽视了。"
+        }
+      ],
+      "bio_zh": "沃顿商学院教授，最严谨的 AI 实践研究者，《Co-Intelligence》作者",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Mreflow",
+      "handle": "mreflow",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2139068358918275273",
+          "text": "2027 is the year we’ll all start asking this question about EVERYTHING! Not just chips and ram everything! “What if we think we can’t make it becau...",
+          "createdAt": "Fri, 01 Jan 2027 18:36:53 GMT",
+          "url": "https://x.com/mreflow/status/2139068358918275273",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "到2027年，我们会开始对所有事情都问一个问题，不只是关于电脑芯片和内存。这个问题大概是：“如果我们觉得做不到，那是不是就真的做不到呢？”感觉在说要打破自我设限，勇敢尝试一切！"
+        },
+        {
+          "id": "2139032652548329548",
+          "text": "Who needs a new car in 2027 when apparently you can add hands-free driving assistance to your old 10-year-old car you already have! 😂",
+          "createdAt": "Fri, 01 Jan 2027 16:15:00 GMT",
+          "url": "https://x.com/mreflow/status/2139032652548329548",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "2027年谁还需要新车呢？你可以给你那辆老旧的10年车加个自动驾驶助手，开车更轻松！哈哈！"
+        },
+        {
+          "id": "2138743857219277154",
+          "text": "All ready for CES. I build a custom iPhone app that tells me exactly where to be and when and routes me through the halls in order of what booth I nee...",
+          "createdAt": "Thu, 31 Dec 2026 21:07:26 GMT",
+          "url": "https://x.com/mreflow/status/2138743857219277154",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "他准备参加 CES（国际消费电子展）了。他开发了一个定制的 iPhone 应用，可以准确告诉他该在哪里、什么时候，并且按顺序规划好参观展位的路线。"
+        }
+      ],
+      "bio_zh": "FutureTools.io 创始人，AI 工具生态全景覆盖者，69 万 YouTube 订阅",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Dotey",
+      "handle": "dotey",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2138839447571669195",
+          "text": "这么快就被社区备注了： “Anthropic 将两起隐私事件描述为近期的失误，披露缓慢，但细节显示，自2024年6月起，聊天标题就通过隐蔽追踪与 Sift 共享，而设备检查...",
+          "createdAt": "Fri, 01 Jan 2027 03:27:16 GMT",
+          "url": "https://x.com/dotey/status/2138839447571669195",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "Anthropic（一个人工智能公司）最近因为隐私问题被社区讨论了起来，他们把两个事件当作“失误”来处理，但细节显示，从2024年6月开始，他们的聊天记录就通过隐蔽方式与一个叫 Sift 的公司分享了。这说明他们在处理用户数据方面的透明度有待提高。"
+        },
+        {
+          "id": "2138787146429288904",
+          "text": "建议定期检查一下自己的 ~/.agents/skills ~/.claude/skills ~/.codex/skills 一不小心，里面会有好多没必要的 skills，该删的删，不然浪费你的上下文空间",
+          "createdAt": "Thu, 31 Dec 2026 23:59:27 GMT",
+          "url": "https://x.com/dotey/status/2138787146429288904",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "定期检查一下自己的技能文件夹，在里面可能会发现很多没用的技能，要删除掉，不然会浪费存储空间。"
+        },
+        {
+          "id": "2138781706299879563",
+          "text": "开发 App 的太多，下载的变少（很多人都自己开发了，或者用 AI 搞定了）",
+          "createdAt": "Thu, 31 Dec 2026 23:37:50 GMT",
+          "url": "https://x.com/dotey/status/2138781706299879563",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "现在开发App的人越来越多，但大家下载的却越来越少。很多人干脆自己做，或者用AI来搞定，这让市场变得更竞争激烈了。"
+        }
+      ],
+      "bio_zh": "宝玉，中文圈最硬核 AI 博主，专注 LLM 课程翻译和一手资讯",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Op7418",
+      "handle": "op7418",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2139024376817447119",
+          "text": "知道为啥当时 Codex 要给我这个 Skill 取名叫营造了 我还以为他随便取的，原来是因为给的古建多，从梁思成和林徽因所在的营造学社拿了两个字 营造二字取自宋李诫...",
+          "createdAt": "Fri, 01 Jan 2027 15:42:07 GMT",
+          "url": "https://x.com/op7418/status/2139024376817447119",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "Codex 为这个技能取名“营造”，其实是因为它和古建筑有关，还特别向梁思成和林徽因的“营造学社”致敬，真是有意思！"
+        },
+        {
+          "id": "2138976311251267636",
+          "text": "谁能想到有一天看模型评测的时候，看的是 XQC 呢？",
+          "createdAt": "Fri, 01 Jan 2027 12:31:07 GMT",
+          "url": "https://x.com/op7418/status/2138976311251267636",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "有一天，我们居然能在看模型评测的时候，看到 XQC（一个知名的网络主播）出镜，真是太意外了！"
+        },
+        {
+          "id": "2138832275664146691",
+          "text": "用 6.3 Astra 帮我我桌上的手办动了起来 让凡人修仙传的韩立和温天仁在我的鼠标垫上打了一架 实拍素材 + Blender Cycles + Python + OpenCV 最后有彩蛋，祝大家 ...",
+          "createdAt": "Fri, 01 Jan 2027 02:58:46 GMT",
+          "url": "https://x.com/op7418/status/2138832275664146691",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "用6.3版本的Astra工具，让我桌上的手办（小摆件）动起来，韩立和温天仁在我的鼠标垫上打了一架。这个过程用到了实拍素材、Blender Cycles（一个3D建模软件）、Python（编程语言）和OpenCV（计算机视觉库）。最后还有个彩蛋，祝大家开心！"
+        }
+      ],
+      "bio_zh": "歸藏，AIGC 周刊主理人，专注 AI 绘画/视频生成，信息密度极高",
+      "fetchDate": "2027-01-01"
+    },
+    {
+      "source": "x",
+      "name": "Vista8",
+      "handle": "vista8",
+      "bio": "",
+      "tweets": [
+        {
+          "id": "2139084602140729603",
+          "text": "发语音的人想省时间，收语音的人也想。 做了个开源的 Mac 语音输入法 Voco。按住右 Option 说话，松手填好文字，看一眼再发。 试试中途改口，说「周四下午三点，...",
+          "createdAt": "Fri, 01 Jan 2027 19:41:26 GMT",
+          "url": "https://x.com/vista8/status/2139084602140729603",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "发语音的朋友们想节省时间，听语音的朋友们也希望更高效。于是他制作了一个免费的 Mac 语音输入法叫 Voco，使用时只需按住某个键说话，放开后系统会帮你把话转成文字，方便你检查再发送。如果需要调整，也能随时更改，比如说“周四下午三点”之类的。"
+        },
+        {
+          "id": "2139008185176617448",
+          "text": "感谢推荐，到目前为止做的自用工具都开源了。 1. Capwise 录屏 2. Rockshot 截图 3. Subcast 听播客 4. Sip 阅读+播客 下载：产品名+https://qiaomu.ai ，比如 h...",
+          "createdAt": "Fri, 01 Jan 2027 14:37:46 GMT",
+          "url": "https://x.com/vista8/status/2139008185176617448",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "感谢大家的推荐！我目前做的一些自用工具都已经开放给大家了，包括录屏（Capwise）、截图（Rockshot）、听播客（Subcast）和阅读加播客（Sip），大家可以去我的网站下载哦！"
+        },
+        {
+          "id": "2138929880989675563",
+          "text": "这个语音输入法的交互确实让人眼前一亮！ 而且还是 MIT 协议。 适合用它改造成你自己的语音输入法。 有鼠标更好用，如纯用触控板，还需要针对性优化。 https://g...",
+          "createdAt": "Fri, 01 Jan 2027 09:26:37 GMT",
+          "url": "https://x.com/vista8/status/2138929880989675563",
+          "likes": 0,
+          "retweets": 0,
+          "replies": 0,
+          "isQuote": false,
+          "quotedTweetId": null,
+          "summary_zh": "这个语音输入法的体验很不错，特别是它还允许大家根据 MIT 协议（开放源代码的使用协议）自己改造。如果用鼠标来操作会更好用，光用触控板的话还需要进一步优化。"
+        }
+      ],
+      "bio_zh": "向阳乔木，前字节员工，专注 AI 产品工作流和 Vibe Coding",
       "fetchDate": "2027-01-01"
     }
   ],
   "twitter_history": [
+    {
+      "date": "2027-01-01",
+      "builders": [
+        {
+          "source": "x",
+          "name": "Sama",
+          "handle": "sama",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2135841878721589325",
+              "text": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attentio...",
+              "createdAt": "Wed, 23 Dec 2026 20:56:00 GMT",
+              "url": "https://x.com/sama/status/2135841878721589325",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "现在是 AI 的一个紧急时刻。某些方面，AI 模型的智能已经超过人类，这种变化是非常重要的，大家都应该注意。"
+            }
+          ],
+          "bio_zh": "OpenAI CEO，Y Combinator 前总裁，硅谷最有影响力的 AI 推动者之一",
+          "fetchDate": "2027-01-01"
+        },
+        {
+          "source": "x",
+          "name": "Claudeai",
+          "handle": "claudeai",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2135828725987987575",
+              "text": "New in Claude widgets on iPhone and Android: • Ask Claude Opus 5.6 for a style, and get a widget to match • Add them to your Lock Screen, Control Ce...",
+              "createdAt": "Wed, 23 Dec 2026 20:03:44 GMT",
+              "url": "https://x.com/claudeai/status/2135828725987987575",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "Claude现在在iPhone和安卓手机上有新功能了！你可以告诉Claude Opus 5.6你想要的风格，它就会给你一个对应的小工具（widget）。你还可以把这些小工具放在锁屏或控制中心，真方便！"
+            }
+          ],
+          "bio_zh": "Anthropic 旗下 AI 助手 Claude 的官方账号",
+          "fetchDate": "2027-01-01"
+        },
+        {
+          "source": "x",
+          "name": "C Valenzuelab",
+          "handle": "c_valenzuelab",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2138790936025186435",
+              "text": "We have video evidence that 2027 will be the year of Runway.",
+              "createdAt": "Fri, 01 Jan 2027 00:14:30 GMT",
+              "url": "https://x.com/c_valenzuelab/status/2138790936025186435",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "有证据表明，2027年将是Runway的大年。简单来说，就是这位CEO对自己的公司未来充满信心，觉得到那时他们会非常成功。"
+            }
+          ],
+          "bio_zh": "Runway CEO，AI 视频生成赛道第一名，艺术家出身的技术创始人",
+          "fetchDate": "2027-01-01"
+        },
+        {
+          "source": "x",
+          "name": "Nickfloats",
+          "handle": "nickfloats",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2139108073348472935",
+              "text": "The most valuable thing you can develop in 2027 is lore",
+              "createdAt": "Fri, 01 Jan 2027 21:14:42 GMT",
+              "url": "https://x.com/nickfloats/status/2139108073348472935",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "到2027年，最宝贵的技能就是创造故事背景（也就是为角色或世界设定的详细背景）。简单来说，就是讲好故事很重要，特别是在 AI 和创作领域。"
+            },
+            {
+              "id": "2138869164664115228",
+              "text": "2027 is going to be so weird dude",
+              "createdAt": "Fri, 01 Jan 2027 05:25:21 GMT",
+              "url": "https://x.com/nickfloats/status/2138869164664115228",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "2027年会变得非常奇怪，伙计！未来的变化可能会让人感到意外或好玩。"
+            }
+          ],
+          "bio_zh": "AI 图像创作标杆，Midjourney/Flux 前沿视觉实验者",
+          "fetchDate": "2027-01-01"
+        },
+        {
+          "source": "x",
+          "name": "Linusekenstam",
+          "handle": "LinusEkenstam",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2139088650876940443",
+              "text": "Absolutely insane to see how many people do not believe the Tesla Optimus video to be real over on threads. It’s so close to science fiction, that pe...",
+              "createdAt": "Fri, 01 Jan 2027 19:57:31 GMT",
+              "url": "https://x.com/LinusEkenstam/status/2139088650876940443",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "很多人觉得特斯拉的Optimus机器人视频不是真的，简直让人震惊。这个技术看起来就像科幻电影里的东西，大家居然会质疑它的真实性。"
+            },
+            {
+              "id": "2138803138047983688",
+              "text": "AGI is definitely here. Elon has had a group chat, famously named “we will rent out compute until we can compete”. It seems like the “we can compet...",
+              "createdAt": "Fri, 01 Jan 2027 01:02:59 GMT",
+              "url": "https://x.com/LinusEkenstam/status/2138803138047983688",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "AGI（通用人工智能）确实已经来临了。Elon Musk 组了一个聊天群，里面讨论“我们会租用计算资源，直到我们能竞争”。这说明他觉得别人正在迅速追赶他们的技术。"
+            },
+            {
+              "id": "2138801953706774706",
+              "text": "<20 days to train Grok 5 is wild If people don’t believe we’ve entered the AGI timeline, they are sleeping under a rock. 2027 will see more advancem...",
+              "createdAt": "Fri, 01 Jan 2027 00:58:17 GMT",
+              "url": "https://x.com/LinusEkenstam/status/2138801953706774706",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "Grok 5 的训练只用了不到 20 天，真是太疯狂了！如果还有人不相信我们已经进入了人工通用智能（AGI）的时代，那他们真是太落后了。预计到 2027 年，科技将有更多进步。"
+            }
+          ],
+          "bio_zh": "AI 创意工作流专家，擅长多工具组合打法拆解",
+          "fetchDate": "2027-01-01"
+        },
+        {
+          "source": "x",
+          "name": "Bilawalsidhu",
+          "handle": "bilawalsidhu",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2139038406969602102",
+              "text": "the Golden Temple, built in 3D from videos strangers shot years apart. 11 days, 460 commits, one MacBook Pro. only the first second is real. the rest ...",
+              "createdAt": "Fri, 01 Jan 2027 16:37:52 GMT",
+              "url": "https://x.com/bilawalsidhu/status/2139038406969602102",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "用视频制作了金庙的3D模型，这个模型是从几年前陌生人拍摄的不同视频合成的。整个过程花了11天，做了460次修改，只有模型的第一秒是真实的，其余的都是合成的。"
+            },
+            {
+              "id": "2138783361271525770",
+              "text": "Who knew the metaverse would present itself in such unexpected ways? For years it was a ghost town starving for 3d content. Now tens of thousands of a...",
+              "createdAt": "Thu, 31 Dec 2026 23:44:24 GMT",
+              "url": "https://x.com/bilawalsidhu/status/2138783361271525770",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "没想到元宇宙（虚拟世界）居然会以这么意想不到的方式出现！之前它就像个空城，缺少3D（立体）内容，现在却一下子有成千上万的创作涌现出来。"
+            },
+            {
+              "id": "2138633774992617697",
+              "text": "This is IronSight. I built it to turn regular 2D video from my Ray-Bans and my phone into a 4D replay. It fuses my glasses and my buddy's glasses into...",
+              "createdAt": "Thu, 31 Dec 2026 13:50:00 GMT",
+              "url": "https://x.com/bilawalsidhu/status/2138633774992617697",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "这是一个叫 IronSight 的工具，可以把我用 Ray-Ban 眼镜和手机拍的普通 2D 视频变成 4D 回放（4D 是指有空间感和深度的观看体验）。它将我和我朋友的眼镜画面结合在一起，创造出新的视觉体验。"
+            }
+          ],
+          "bio_zh": "前 Google PM，全职 AI/VFX 创作者，160 万粉丝",
+          "fetchDate": "2027-01-01"
+        },
+        {
+          "source": "x",
+          "name": "Emollick",
+          "handle": "emollick",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2139033190824018145",
+              "text": "I am more sympathetic to the challenge to editors & prize committees in the AI literature crisis than many others on this site. The first time GPT-5 w...",
+              "createdAt": "Fri, 01 Jan 2027 16:17:08 GMT",
+              "url": "https://x.com/emollick/status/2139033190824018145",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "对编辑和奖项评审委员会在 AI 文献危机中的挑战感到更有同情心，特别是当 GPT-5 出现时，这个问题变得更加复杂。"
+            },
+            {
+              "id": "2138973231491235950",
+              "text": "With only a little exaggeration, it may be the best time to be an academic who is interested in understanding the world since The Enlightenment. Sudde...",
+              "createdAt": "Fri, 01 Jan 2027 12:18:53 GMT",
+              "url": "https://x.com/emollick/status/2138973231491235950",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "现在是一个研究学术，尤其是想要理解世界的学者们最好的时代之一，这种感觉就像是回到启蒙时代一样。"
+            },
+            {
+              "id": "2138919072696000573",
+              "text": "Publishing major physics breakthroughs where the only notification is a pun... Good illustration of the emerging two-tiered system of scientific publi...",
+              "createdAt": "Fri, 01 Jan 2027 08:43:40 GMT",
+              "url": "https://x.com/emollick/status/2138919072696000573",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "最近有些重大物理突破发表了，而他们的通知方式却只是个双关语（利用相似音词来表达幽默的意思）。这真是一个很好的例子，说明科学出版界正在形成一种新型的两级系统，可能是在说一些研究成果的曝光方式变得不同了。"
+            }
+          ],
+          "bio_zh": "沃顿商学院教授，最严谨的 AI 实践研究者，《Co-Intelligence》作者",
+          "fetchDate": "2027-01-01"
+        },
+        {
+          "source": "x",
+          "name": "Mreflow",
+          "handle": "mreflow",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2139068358918275273",
+              "text": "2027 is the year we’ll all start asking this question about EVERYTHING! Not just chips and ram everything! “What if we think we can’t make it becau...",
+              "createdAt": "Fri, 01 Jan 2027 18:36:53 GMT",
+              "url": "https://x.com/mreflow/status/2139068358918275273",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "2027年，我们可能会开始对所有事情问“如果我们觉得无法做到，会怎样呢？”这句话让人思考，无论是小事还是大事，我们总是能找到解决办法，只要愿意尝试。"
+            },
+            {
+              "id": "2139032652548329548",
+              "text": "Who needs a new car in 2027 when apparently you can add hands-free driving assistance to your old 10-year-old car you already have! 😂",
+              "createdAt": "Fri, 01 Jan 2027 16:15:00 GMT",
+              "url": "https://x.com/mreflow/status/2139032652548329548",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "2027年谁还需要新车啊？看来我们可以给十年前的老车加上无手驾驶助手，真是太有意思了！😂"
+            },
+            {
+              "id": "2138743857219277154",
+              "text": "All ready for CES. I build a custom iPhone app that tells me exactly where to be and when and routes me through the halls in order of what booth I nee...",
+              "createdAt": "Thu, 31 Dec 2026 21:07:26 GMT",
+              "url": "https://x.com/mreflow/status/2138743857219277154",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "准备好参加CES展会了！我做了一个特别的iPhone应用，可以精确告诉我该去哪里、什么时候去，并且按顺序给我推荐展位。这让逛展会变得更简单！"
+            }
+          ],
+          "bio_zh": "FutureTools.io 创始人，AI 工具生态全景覆盖者，69 万 YouTube 订阅",
+          "fetchDate": "2027-01-01"
+        },
+        {
+          "source": "x",
+          "name": "Dotey",
+          "handle": "dotey",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2138839447571669195",
+              "text": "这么快就被社区备注了： “Anthropic 将两起隐私事件描述为近期的失误，披露缓慢，但细节显示，自2024年6月起，聊天标题就通过隐蔽追踪与 Sift 共享，而设备检查...",
+              "createdAt": "Fri, 01 Jan 2027 03:27:16 GMT",
+              "url": "https://x.com/dotey/status/2138839447571669195",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "Anthropic 最近承认了两起隐私事件，说这些都是小失误，不过披露信息的速度有点慢。细节显示，从2024年6月起，他们的聊天内容通过某种隐蔽方式被跟踪，并且分享给了 Sift 这个公司。"
+            },
+            {
+              "id": "2138787146429288904",
+              "text": "建议定期检查一下自己的 ~/.agents/skills ~/.claude/skills ~/.codex/skills 一不小心，里面会有好多没必要的 skills，该删的删，不然浪费你的上下文空间",
+              "createdAt": "Thu, 31 Dec 2026 23:59:27 GMT",
+              "url": "https://x.com/dotey/status/2138787146429288904",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "定期检查一下你电脑里的这些“技能”文件夹，可能里面有很多不需要的内容，删除它们可以节省空间，避免浪费资源。"
+            },
+            {
+              "id": "2138781706299879563",
+              "text": "开发 App 的太多，下载的变少（很多人都自己开发了，或者用 AI 搞定了）",
+              "createdAt": "Thu, 31 Dec 2026 23:37:50 GMT",
+              "url": "https://x.com/dotey/status/2138781706299879563",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "现在有很多人自己开发应用程序，或者用 AI 来帮忙搞定，所以大家下载应用的数量反而变少了。"
+            }
+          ],
+          "bio_zh": "宝玉，中文圈最硬核 AI 博主，专注 LLM 课程翻译和一手资讯",
+          "fetchDate": "2027-01-01"
+        },
+        {
+          "source": "x",
+          "name": "Op7418",
+          "handle": "op7418",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2139024376817447119",
+              "text": "知道为啥当时 Codex 要给我这个 Skill 取名叫营造了 我还以为他随便取的，原来是因为给的古建多，从梁思成和林徽因所在的营造学社拿了两个字 营造二字取自宋李诫...",
+              "createdAt": "Fri, 01 Jan 2027 15:42:07 GMT",
+              "url": "https://x.com/op7418/status/2139024376817447119",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "Codex 给我这个技能取名叫“营造”，其实是因为它与古建筑有关，名字来源于梁思成和林徽因的学术团体，还借用了宋朝的一个人的名字。"
+            },
+            {
+              "id": "2138976311251267636",
+              "text": "谁能想到有一天看模型评测的时候，看的是 XQC 呢？",
+              "createdAt": "Fri, 01 Jan 2027 12:31:07 GMT",
+              "url": "https://x.com/op7418/status/2138976311251267636",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "谁能想到今天我们在看 AI 模型评测的时候，居然看到的是 XQC（一个知名的主播）呢？简直让人觉得非常意外！"
+            },
+            {
+              "id": "2138832275664146691",
+              "text": "用 6.3 Astra 帮我我桌上的手办动了起来 让凡人修仙传的韩立和温天仁在我的鼠标垫上打了一架 实拍素材 + Blender Cycles + Python + OpenCV 最后有彩蛋，祝大家 ...",
+              "createdAt": "Fri, 01 Jan 2027 02:58:46 GMT",
+              "url": "https://x.com/op7418/status/2138832275664146691",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "用一个工具让我的桌面手办动起来，展示了“凡人修仙传”中的角色打斗的场景。用到了一些技术，比如 Blender（一种3D建模软件）和 Python（编程语言），最后还有个小惊喜哦，祝大家开心！"
+            }
+          ],
+          "bio_zh": "歸藏，AIGC 周刊主理人，专注 AI 绘画/视频生成，信息密度极高",
+          "fetchDate": "2027-01-01"
+        },
+        {
+          "source": "x",
+          "name": "Vista8",
+          "handle": "vista8",
+          "bio": "",
+          "tweets": [
+            {
+              "id": "2139084602140729603",
+              "text": "发语音的人想省时间，收语音的人也想。 做了个开源的 Mac 语音输入法 Voco。按住右 Option 说话，松手填好文字，看一眼再发。 试试中途改口，说「周四下午三点，...",
+              "createdAt": "Fri, 01 Jan 2027 19:41:26 GMT",
+              "url": "https://x.com/vista8/status/2139084602140729603",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "有个新的开源语音输入法叫 Voco，可以在 Mac 上用。你只要按住右边的 Option 键说话，松手就能自动转成文字，方便又省时间。还可以改口语哦，比如说“周四下午三点，…”"
+            },
+            {
+              "id": "2139008185176617448",
+              "text": "感谢推荐，到目前为止做的自用工具都开源了。 1. Capwise 录屏 2. Rockshot 截图 3. Subcast 听播客 4. Sip 阅读+播客 下载：产品名+https://qiaomu.ai ，比如 h...",
+              "createdAt": "Fri, 01 Jan 2027 14:37:46 GMT",
+              "url": "https://x.com/vista8/status/2139008185176617448",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "推荐了一些自己开发的开源工具，都很实用哦！包括录屏的 Capwise、截图的 Rockshot、听播客的 Subcast，还有阅读和播客结合的 Sip，大家可以去下载试试！"
+            },
+            {
+              "id": "2138929880989675563",
+              "text": "这个语音输入法的交互确实让人眼前一亮！ 而且还是 MIT 协议。 适合用它改造成你自己的语音输入法。 有鼠标更好用，如纯用触控板，还需要针对性优化。 https://g...",
+              "createdAt": "Fri, 01 Jan 2027 09:26:37 GMT",
+              "url": "https://x.com/vista8/status/2138929880989675563",
+              "likes": 0,
+              "retweets": 0,
+              "replies": 0,
+              "isQuote": false,
+              "quotedTweetId": null,
+              "summary_zh": "这个语音输入法的使用体验很不错，而且它的代码是开放的（MIT 协议），大家可以根据自己的需要去改进它。不过如果用鼠标操作会更方便，如果只用触控板的话，还需要一些调整。"
+            }
+          ],
+          "bio_zh": "向阳乔木，前字节员工，专注 AI 产品工作流和 Vibe Coding",
+          "fetchDate": "2027-01-01"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "builders": [
@@ -5466,6 +6164,46 @@
   "podcasts": [
     {
       "name": "Matt Wolfe",
+      "title": "Software exploits vs Cryptography attacks | Bruce Schneier and Lex Fridman",
+      "videoId": "yp4bVhbmLpw",
+      "url": "https://youtube.com/watch?v=yp4bVhbmLpw",
+      "publishedAt": "2027-01-01T21:00:11+00:00",
+      "isShort": false,
+      "fetchDate": "2027-01-01",
+      "summary_zh": "本视频中，著名安全专家布鲁斯·施奈尔与Lex Fridman讨论了软件漏洞与加密攻击的区别，以及它们对安全性的影响。施奈尔深入分析了当前最为常见的网络安全威胁，分享了他的见解和解决方案。\n\n🎯 推荐 Yves 观看 — 这一讨论涉及网络安全与软件开发的挑战，能为Logic Labs的AI产品开发提供重要的安全视角，同时对TexTale在电商运营中的数据保护策略也有帮助。"
+    },
+    {
+      "name": "Data Driven NYC",
+      "title": "Training AI on a GPU in 2008? “People Thought I Was Crazy” #ai #podcast",
+      "videoId": "N2AUEJEAiFk",
+      "url": "https://youtube.com/watch?v=N2AUEJEAiFk",
+      "publishedAt": "2027-01-01T17:00:31+00:00",
+      "isShort": false,
+      "fetchDate": "2027-01-01",
+      "summary_zh": "在这个播客中，嘉宾分享了他在2008年使用GPU训练AI的经历，以及当时人们对这一想法的狂热和质疑。他谈到自己在当时的技术环境下，如何预见到AI的潜力并坚持自己的梦想，为后来的发展打下基础。\n\n🎯 推荐 Yves 观看 — 这个视频可以帮助你了解AI行业的早期发展，尤其是在技术工具方面的运用，这对Logic Labs和TexTale的未来发展具有启示意义。"
+    },
+    {
+      "name": "Matt Wolfe",
+      "title": "How AI is revolutionizing cybersecurity | Bruce Schneier and Lex Fridman",
+      "videoId": "5K5A9pQi-BA",
+      "url": "https://youtube.com/watch?v=5K5A9pQi-BA",
+      "publishedAt": "2027-01-01T17:00:12+00:00",
+      "isShort": false,
+      "fetchDate": "2027-01-01",
+      "summary_zh": "在这段视频中，Bruce Schneier 和 Lex Fridman 探讨了人工智能如何改变网络安全行业。他们讨论了 AI 技术在识别网络威胁、提升防御能力以及影响信息安全策略方面的巨大潜力，并分析了随之而来的挑战与风险。\n\n🎯 推荐 Yves 观看 — 这个视频深入剖析了 AI 在安全领域的应用，能够为 Logic Labs 在 AI 产品开发和电商安全策略上提供有价值的见解。"
+    },
+    {
+      "name": "Matt Wolfe",
+      "title": "Anthropic vs Chinese intelligence: Who wins? | Bruce Schneier and Lex Fridman",
+      "videoId": "ScpPMSSGa_o",
+      "url": "https://youtube.com/watch?v=ScpPMSSGa_o",
+      "publishedAt": "2027-01-01T13:00:12+00:00",
+      "isShort": false,
+      "fetchDate": "2027-01-01",
+      "summary_zh": "该视频探讨了人工智能领域的两位主要竞争者——Anthropic和中国的人工智能实力之间的对比。Bruce Schneier 和 Lex Fridman 讨论了各自的优势、技术差异、以及未来的发展趋势，并分析了这些因素对全球AI生态的影响。\n\n💡 值得一看 — 这个视频提供了对AI行业竞争格局的深刻见解，对你在 Logic Labs 和 TexTale 的运营以及创意设计中的战略规划会有启发。"
+    },
+    {
+      "name": "Matt Wolfe",
       "title": "NSA hacker on how they spy on people | Bruce Schneier and Lex Fridman",
       "videoId": "Yhj1oBJfQ2c",
       "url": "https://youtube.com/watch?v=Yhj1oBJfQ2c",
@@ -5524,9 +6262,11 @@
       "videoId": "FmCkfcsKK74",
       "url": "https://youtube.com/watch?v=FmCkfcsKK74",
       "publishedAt": "2026-12-31T17:31:56+00:00",
-      "isShort": false,
+      "isShort": true,
       "fetchDate": "2026-12-31",
-      "summary_zh": "这个视频讨论了如何为普通人建立应用程序，强调用户友好的设计和操作界面的重要性，以及简化技术的必要性。Greg Isenberg 提出，通过理解用户需求，可以创造出更易用且更具吸引力的产品。\n\n🎯 推荐 Yves 观看 — 这个视频的内容与 Logic Labs 和 TexTale 在 AI 工具和科技产品开发上的应用息息相关，能够激发您的创意设计灵感。"
+      "summary_zh": "这个视频讨论了如何为普通人建立应用程序，强调用户友好的设计和操作界面的重要性，以及简化技术的必要性。Greg Isenberg 提出，通过理解用户需求，可以创造出更易用且更具吸引力的产品。\n\n🎯 推荐 Yves 观看 — 这个视频的内容与 Logic Labs 和 TexTale 在 AI 工具和科技产品开发上的应用息息相关，能够激发您的创意设计灵感。",
+      "duration": "1m",
+      "durationSeconds": 63
     },
     {
       "name": "Data Driven NYC",
@@ -5963,54 +6703,6 @@
       "summary_zh": "这个视频讨论了在人工智能快速发展的时代，如何在Anthropic这样的公司找工作。Lex Fridman采访了从业者，分享了求职时的技巧、行业要求的变化以及如何展示个人创意以适应这一领域的需求。\n\n🎯 推荐 Yves 观看 — 这个视频能够帮助您了解AI公司招聘的标准，有助于Logic Labs和TexTale在寻找人才时获得更清晰的方向，同时也可以启发您在创意设计上的想法。",
       "duration": "6m",
       "durationSeconds": 380
-    },
-    {
-      "name": "Matt Wolfe",
-      "title": "How AI harness works | Anthropic Engineering & Claude Code Team and Lex Fridman",
-      "videoId": "81W_B4YVWoo",
-      "url": "https://youtube.com/watch?v=81W_B4YVWoo",
-      "publishedAt": "2026-12-25T21:00:11+00:00",
-      "isShort": false,
-      "fetchDate": "2026-12-26",
-      "summary_zh": "该视频探讨了人工智能如何运作，特别是Anthropic公司的Claude团队是如何开发出高效的AI模型的。通过与Lex Fridman的对话，观众可以了解到AI背后的技术深度以及团队在设计和实现方面的挑战。\n\n🎯 推荐 Yves 观看 — 这段对话深入探讨了AI产品开发的关键要素，对于Logic Labs和TexTale在创意设计及AI应用方面的实践将非常有启发性。",
-      "duration": "7m",
-      "durationSeconds": 474
-    },
-    {
-      "name": "Matt Wolfe",
-      "title": "Day in the life of an Anthropic engineer | Lex Fridman",
-      "videoId": "1d-y4dV4EGs",
-      "url": "https://youtube.com/watch?v=1d-y4dV4EGs",
-      "publishedAt": "2026-12-25T17:00:10+00:00",
-      "isShort": false,
-      "fetchDate": "2026-12-25",
-      "summary_zh": "视频展示了Anthropic公司的工程师日常工作，深入探讨了AI开发的过程和团队协作，以及工程师在项目中的角色和挑战。这段对话通过Lex Fridman的探访，让人了解到这一领域的技术细节和创新堆积的环境。\n\n💡 值得一看 — 了解AI技术开发的日常可能会激发你在Logic Labs和TexTale中的创意思维，同时也能帮助你把握AI行业的最新动态。",
-      "duration": "26m",
-      "durationSeconds": 1560
-    },
-    {
-      "name": "Data Driven NYC",
-      "title": "What Is Open-Endedness? \"Creativity on Steroids\" #ai #podcast",
-      "videoId": "Ag2Z7Jqbtio",
-      "url": "https://youtube.com/watch?v=Ag2Z7Jqbtio",
-      "publishedAt": "2026-12-25T17:00:07+00:00",
-      "isShort": true,
-      "fetchDate": "2026-12-25",
-      "summary_zh": "这个视频讨论了“开放性”的概念，称其为“创意的超强剂”。通过对这一概念的深入分析，节目探讨了开放性在人工智能和创意设计中的重要性，如何推动创新思维，以及这对未来产品和商业模式的影响。\n\n🎯 推荐 Yves 观看 — 这个主题与 Logic Labs 的 AI 应用和 TexTale 的创意设计理念息息相关，可以启发您在创意设计中的新思路。",
-      "duration": "33s",
-      "durationSeconds": 33
-    },
-    {
-      "name": "Matt Wolfe",
-      "title": "Most programmers don't read code anymore - Claude Code creator explains | Anthropic Engineering Team",
-      "videoId": "B6u8lH8Q6xc",
-      "url": "https://youtube.com/watch?v=B6u8lH8Q6xc",
-      "publishedAt": "2026-12-25T13:00:11+00:00",
-      "isShort": false,
-      "fetchDate": "2026-12-25",
-      "summary_zh": "在这个视频中，Claude Code的创始人分享了当前编程行业的变化，指出大多数程序员现在不太阅读代码，而是依赖于更高层次的工具和方法。视频探讨了这样的转变如何影响软件开发的效率和质量，并提供了对未来编程趋势的见解。\n\n🎯 推荐 Yves 观看 — 这个视频涉及到编程工具的演变和效率提升，与你在Logic Labs和TexTale的创意团队以及AI工具的使用息息相关。",
-      "duration": "4m",
-      "durationSeconds": 269
     }
   ],
   "producthunt": [
@@ -6019,7 +6711,7 @@
       "name": "LayerPx",
       "tagline": "From messy ideas to a plan tree for solo or team work",
       "url": "https://www.producthunt.com/products/layer-4/launches/layerpx?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 790,
+      "votes": 791,
       "comments": 272,
       "topics": [
         "Productivity",
@@ -6083,7 +6775,7 @@
       "name": "PixVerse V7",
       "tagline": "A flagship AI video model for fast, precise production",
       "url": "https://www.producthunt.com/products/pixverse/launches/pixverse-v7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 521,
+      "votes": 520,
       "comments": 76,
       "topics": [
         "Developer Tools",
@@ -6099,7 +6791,7 @@
       "name": "Ateve",
       "tagline": "Search built for AI Agents for a fraction of the cost of Exa",
       "url": "https://www.producthunt.com/products/ateve/launches/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 486,
+      "votes": 485,
       "comments": 205,
       "topics": [
         "API",
@@ -6131,7 +6823,7 @@
       "name": "Shop Honestly",
       "tagline": "Honest reviews from social media, right where you shop",
       "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Breakfeed+%28ID%3A+279433%29",
-      "votes": 474,
+      "votes": 475,
       "comments": 116,
       "topics": [
         "Chrome Extensions",
@@ -6262,7 +6954,7 @@
       "repo": "physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
-      "stars": 8440,
+      "stars": 9372,
       "starsToday": 1568,
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "summary_zh": "这个项目是一个用于解锁 NVIDIA 显卡功能的工具，可以在多种操作系统上使用，帮助用户充分发挥显卡性能。对于 Yves 来说，这对 Logic Labs（AI 公司）可能更有帮助，因为可以提升 AI 计算的效率和性能，在创意设计和开发过程中带来更好的体验。"
@@ -6271,7 +6963,7 @@
       "repo": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 364095,
+      "stars": 364684,
       "starsToday": 1052,
       "url": "https://github.com/mattpocock/skills",
       "summary_zh": "这个项目提供了一些实用的技能和工具，旨在帮助工程师在实际工作中更高效地解决问题。对于Yves来说，Logic Labs（AI 公司）可以从中获取技术上的支持，以提高AI项目的开发效率；而作为创意设计从业者，他也可以借助这些技能来优化在TexTale的科技服装电商运营中的技术方案。"
@@ -6280,7 +6972,7 @@
       "repo": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 227785,
+      "stars": 228247,
       "starsToday": 912,
       "url": "https://github.com/firecrawl/firecrawl",
       "summary_zh": "Firecrawl 是一个知识基础设施，旨在通过连接智能代理与互联网及丰富的知识库，提升代理的智能水平。对于 Yves 来说，这个项目对 Logic Labs 的 AI 相关业务非常有帮助，因为它可以增强 AI 模型的学习能力和应用范围，同时也能为 TexTale 提供更精准的数据分析和客户洞察，提升电商运营和品牌营销效果。作为创意设计从业者，他可以利用这个工具获取最新行业趋势和资源，激发新的创意灵感。"
@@ -6289,8 +6981,8 @@
       "repo": "t8y2/motty",
       "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
-      "stars": 6578,
-      "starsToday": 271,
+      "stars": 6861,
+      "starsToday": 160,
       "url": "https://github.com/t8y2/motty",
       "summary_zh": "这个项目是一个桌面应用程序，集成了多种远程连接工具，如SSH、SFTP、VNC等，同时还提供AI助手功能。对于Yves来说，这个工具可能对Logic Labs（AI公司）更有帮助，因为它能够提高远程工作的效率，便于团队协作和技术支持。对于作为创意设计从业者的他，这个集成化的工具也有助于快速访问和管理各种设计资源。"
     },
@@ -6298,7 +6990,7 @@
       "repo": "AlexsJones/llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
-      "stars": 42276,
+      "stars": 42436,
       "starsToday": 37,
       "url": "https://github.com/AlexsJones/llmfit",
       "summary_zh": "这个项目的主要功能是帮助用户找到适合他们硬件的各种人工智能模型和服务，只需输入一个简单的命令。对于Yves来说，这个工具可以帮助Logic Labs更便捷地集成和测试不同的AI模型，从而加速项目开发及创新。同时，了解这些模型也能为TexTale提供更智能的电商解决方案，提高客户体验。"
@@ -6307,7 +6999,7 @@
       "repo": "OpenBMB/MiniCPM-o",
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
-      "stars": 28200,
+      "stars": 28341,
       "starsToday": 365,
       "url": "https://github.com/OpenBMB/MiniCPM-o",
       "summary_zh": "这个项目是一个开源的多模态人工智能工具，可以通过视觉、听觉和语言处理，让用户在思考和行动的同时进行互动。对于Yves来说，这个项目能够在Logic Labs（AI公司）中帮助开发更智能的AI应用，也能为TexTale（科技服装电商）提供更创新的客户互动体验，提升品牌营销效果。作为创意设计从业者，这个工具可以激发新的创意灵感，帮助他探索设计与技术结合的新可能性。"
@@ -6316,7 +7008,7 @@
       "repo": "KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
-      "stars": 56198,
+      "stars": 56410,
       "starsToday": 450,
       "url": "https://github.com/KeygraphHQ/shannon",
       "summary_zh": "Shannon 是一个针对 web 应用程序和 API 的人工智能安全测试工具，它能够分析源代码，识别潜在的安全漏洞，并在生产前执行真实的攻击来验证这些漏洞的存在。对于 Yves 来说，这个项目对 Logic Labs（AI 公司）尤为有帮助，因为它可以提升AI产品的安全性，确保推出的解决方案在技术上是可靠和安全的。同时，了解安全漏洞的识别与防护也有助于他在创意设计领域中构建更安全的应用和服务。"
@@ -6325,7 +7017,7 @@
       "repo": "soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "stars": 43281,
+      "stars": 43669,
       "starsToday": 683,
       "url": "https://github.com/soxoj/maigret",
       "summary_zh": "这个项目名为 Maigret，它能够通过用户名从三万多个网站收集关于某个人的各种信息，像是一个网络侦探。对于 Yves 来说，这个工具可以帮助他在 Logic Labs 中进行市场调研，分析用户行为和趋势，或者为 TexTale 提供有关潜在客户的洞察，以便更好地进行品牌定位和营销策略。作为一位创意设计从业者，他也可以利用这些数据来激发创意，提升设计的针对性和有效性。"
@@ -6334,8 +7026,8 @@
       "repo": "google/osv-scanner",
       "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
       "language": "Go",
-      "stars": 12390,
-      "starsToday": 358,
+      "stars": 12584,
+      "starsToday": 160,
       "url": "https://github.com/google/osv-scanner",
       "summary_zh": "这个项目是一个用 Go 语言编写的漏洞扫描器，它能够检查软件中的安全漏洞，确保应用程序的安全性。对于Yves来说，这个工具能帮助Logic Labs在AI产品开发中确保软件安全性，从而增强产品的可信度和用户信任，另外也可以作为TexTale电商平台中使用的技术组件的安全保障，提升品牌形象。作为创意设计从业者，Yves还可以利用这个工具了解安全设计的重要性，增强产品设计中的安全性考量。"
     },
@@ -6343,8 +7035,8 @@
       "repo": "LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars": 73406,
-      "starsToday": 303,
+      "stars": 73577,
+      "starsToday": 168,
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "summary_zh": "这个项目是一个真正独立的网页浏览器，意味着它与传统浏览器不同，能够提供更加私密和安全的网络体验。对于Yves来说，这个项目可以帮助他在Logic Labs中探索建立更安全的AI应用，或者在TexTale中改进电商平台的用户体验，为顾客提供更优质的网上购物环境。同时，作为创意设计从业者，他也能从中获取关于用户界面设计和用户体验的灵感。"
     }
@@ -6352,7 +7044,7 @@
   "aigc_rankings": {
     "image": [],
     "video": [],
-    "fetchedAt": "2027-01-01T12:02:39.584707+00:00",
+    "fetchedAt": "2027-01-01T22:02:55.347658+00:00",
     "sources": [
       "Artificial Analysis",
       "LM Arena",
